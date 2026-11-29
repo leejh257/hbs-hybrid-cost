@@ -95,6 +95,16 @@ def spend_and(c: Scheme, q: Scheme) -> float:
     return p2mr_spend([q.sig, c.sig], leaf_and(c, q), 0)
 
 
+def input_vbytes(stack: list[int], leaf: int, depth: int) -> float:
+    """Marginal vB of one more P2MR script-path input in a transaction with many inputs."""
+    return INPUT + witness_bytes(stack + [leaf, control_block(depth)]) / WU_PER_VB
+
+
+def migration_input_vbytes(c: Scheme, q: Scheme) -> float:
+    """One input spent through the PQ leaf of a two-leaf {classical, pq} tree."""
+    return input_vbytes([q.sig], leaf_pq(q), 1)
+
+
 def spend_or(c: Scheme, q: Scheme, path: str) -> float:
     """Two-leaf tree {classical, pq}; the spender reveals one leaf and a 1-step proof."""
     if path == "classical":

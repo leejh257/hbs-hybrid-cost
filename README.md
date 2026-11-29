@@ -58,6 +58,7 @@ Verification gas uses the fit measured in hbs-workload `main/gasbench`
 ```sh
 pip install -r requirements.txt
 python run.py            # writes results/*.csv
+python run_transition.py # migration-period economics
 python -m pytest -q      # consistency checks
 ```
 
@@ -69,6 +70,35 @@ python -m pytest -q      # consistency checks
 | `results/fees.csv` | fees at p10, p50 and p90 prices (sat, gwei ETH, gwei POL) and fee premium |
 | `results/policy.csv` | expected cost of the policy-gated mode for rho = 0.01, 0.05, 0.2, 0.5 |
 | `results/security.csv` | security properties of each mode |
+
+## Migration-period economics (`run_transition.py`)
+
+Two strategies for one account until an activation event at T_a years (a BIP-361-style sunset
+or an EIP-8425-style freeze):
+
+* **AND-now**: every transaction uses the AND composition from today.
+* **dormant**: transactions stay classical; at activation the account migrates with one
+  PQ-signed transaction.
+
+| Quantity | Definition |
+|---|---|
+| Fee difference | dF = n T_a (C_and - C_dormant) - C_migration, n transactions per year |
+| Migration time | D = N u / (s K): N exposed accounts, u units per migration, share s of capacity K |
+| Dormant failure | P_fail = pi + (1 - pi) max(0, 1 - W / D): warning W years, surprise probability pi |
+| Break-even value | V* = dF / (p_q P_fail): p_q is the probability of a CRQC before activation |
+
+Inputs: transaction rates are the median, p90 and p99 annual signature counts of active keys
+(hbs-workload v1.5). Populations: Bitcoin 163,986,105 UTXOs (txoutset.info, 4 Nov 2026) and
+58.51 million addresses with a balance (Santiment, Mar 2026); Ethereum more than 200 million
+addresses with a balance (Santiment, Jul 2026). Capacity: 1,000,000 vB per Bitcoin block,
+60,000,000 gas per Ethereum block. Fees are at normal price levels (the fee spike of a mass
+migration is not modelled, which favours dormant) and undiscounted.
+
+| File | Content |
+|---|---|
+| `results/migration_capacity.csv` | years to migrate every exposed account, per set, population and share |
+| `results/transition_fees.csv` | per-account fee difference in units and native currency (p50, p90) |
+| `results/breakeven.csv` | P_fail and break-even account value over the scenario grid |
 
 ## Validation (`tests/`)
 

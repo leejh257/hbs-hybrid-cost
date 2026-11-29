@@ -1,0 +1,9 @@
+mode,secure_if_classical_broken,secure_if_pq_broken,resists_stripping,note
+classical,False,True,True,baseline
+wrapped,False,True,True,quantum-safe at rest only (key hidden until spend)
+pq,True,False,True,no fallback if the PQ scheme fails
+and,True,True,True,past ECDSA signatures stay public; forgery needs both
+or,False,False,False,downgrade to the weaker path; needs a sunset to become safe
+policy,False,True,False,protects only gated transactions
+dormant,False,True,True,"safe only if activation (sunset, freeze) happens in time"
+staged,True,True,True,security of the current phase

@@ -1,0 +1,102 @@
+"""Bitcoin transaction weight for classical, post-quantum and hybrid spends.
+
+Unit of account: virtual bytes (vB) of a 1-input, 1-output transaction (BIP 141 weight / 4).
+Fees are vB times the fee rate (sat/vB).
+
+Output type for every quantum-aware mode: BIP-360 Pay-to-Merkle-Root (P2MR, witness v2),
+a script-path-only Taproot. A spend reveals the leaf script and a control block of
+1 + 32*m bytes (leaf version byte, no internal key, m = Merkle depth).
+
+Assumptions (stated in the README):
+  * A future soft fork adds a tapscript opcode OP_CHECKSIGPQ (1 byte) that verifies an
+    SLH-DSA signature and lifts the 520-byte stack-element limit for its argument.
+  * Leaf scripts push 32-byte keys with a 1-byte push opcode.
+  * Fee-relevant witness bytes count 1 WU each; non-witness bytes count 4 WU.
+"""
+from .schemes import Scheme
+
+WU_PER_VB = 4
+
+# Non-witness bytes
+TX_OVERHEAD = 4 + 1 + 1 + 4          # version, input count, output count, locktime
+SEGWIT_MARKER_FLAG_WU = 2            # marker and flag, witness-discounted
+INPUT = 32 + 4 + 1 + 4               # outpoint, empty scriptSig length, sequence
+OUTPUT_P2TR = 8 + 1 + 34             # value, script length, OP_n <32-byte program> (P2TR, P2MR)
+OUTPUT_P2WPKH = 8 + 1 + 22
+
+ECDSA_DER_SIG = 72                   # DER signature with sighash byte (typical upper value)
+PUSH32 = 1 + 32                      # push opcode and a 32-byte key
+OP = 1                               # one opcode byte
+
+
+def varint(n: int) -> int:
+    """Size of a CompactSize integer."""
+    if n < 0xFD:
+        return 1
+    if n <= 0xFFFF:
+        return 3
+    if n <= 0xFFFFFFFF:
+        return 5
+    return 9
+
+
+def witness_bytes(items: list[int]) -> int:
+    """Serialized size of a witness stack whose elements have the given lengths."""
+    return varint(len(items)) + sum(varint(x) + x for x in items)
+
+
+def tx_vbytes(witness: int, output: int = OUTPUT_P2TR) -> float:
+    non_witness = TX_OVERHEAD + INPUT + output
+    weight = WU_PER_VB * non_witness + SEGWIT_MARKER_FLAG_WU + witness
+    return weight / WU_PER_VB
+
+
+def control_block(depth: int) -> int:
+    return 1 + 32 * depth
+
+
+# ---------------------------------------------------------------- leaf scripts
+def leaf_classical(c: Scheme) -> int:
+    return PUSH32 + OP                                  # <pk_c> OP_CHECKSIG
+
+
+def leaf_pq(q: Scheme) -> int:
+    return (1 + q.pk) + OP                              # <pk_q> OP_CHECKSIGPQ
+
+
+def leaf_and(c: Scheme, q: Scheme) -> int:
+    return PUSH32 + OP + (1 + q.pk) + OP                # <pk_c> CHECKSIGVERIFY <pk_q> CHECKSIGPQ
+
+
+# ---------------------------------------------------------------- spends
+def legacy_p2wpkh() -> float:
+    return tx_vbytes(witness_bytes([ECDSA_DER_SIG, 33]), OUTPUT_P2WPKH)
+
+
+def legacy_p2tr_keypath(c: Scheme) -> float:
+    return tx_vbytes(witness_bytes([c.sig]))
+
+
+def p2mr_spend(stack: list[int], leaf: int, depth: int) -> float:
+    return tx_vbytes(witness_bytes(stack + [leaf, control_block(depth)]))
+
+
+def spend_classical_only(c: Scheme) -> float:
+    """P2MR with a single classical leaf (quantum-safe at rest, not when spent)."""
+    return p2mr_spend([c.sig], leaf_classical(c), 0)
+
+
+def spend_pq_only(q: Scheme) -> float:
+    return p2mr_spend([q.sig], leaf_pq(q), 0)
+
+
+def spend_and(c: Scheme, q: Scheme) -> float:
+    """Single leaf that requires both signatures (stack: sig_q, sig_c)."""
+    return p2mr_spend([q.sig, c.sig], leaf_and(c, q), 0)
+
+
+def spend_or(c: Scheme, q: Scheme, path: str) -> float:
+    """Two-leaf tree {classical, pq}; the spender reveals one leaf and a 1-step proof."""
+    if path == "classical":
+        return p2mr_spend([c.sig], leaf_classical(c), 1)
+    return p2mr_spend([q.sig], leaf_pq(q), 1)

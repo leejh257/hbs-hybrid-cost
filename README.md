@@ -1,0 +1,82 @@
+# hbs-hybrid-cost
+
+On-chain cost of classical, post-quantum and hybrid (ECDSA + SLH-DSA) transaction signatures
+under the fee rules that blockchains enforce, for each way of combining the two signatures.
+
+The model answers one question per row: what does one transaction cost on chain X, under fee
+regime R, with parameter set P, when authorization uses composition mode M?
+
+## Composition modes
+
+| Mode | Rule | Notes |
+|---|---|---|
+| `classical` | today's spend (Bitcoin P2TR key path, EVM native EOA) | baseline |
+| `wrapped` | classical signature inside the quantum-aware wrapper (P2MR leaf, smart account) | cost of the wrapper alone |
+| `pq` | SLH-DSA only | no fallback |
+| `and` | both signatures over the same message, both verified | strict hybrid |
+| `or` | either signature accepted | downgrade risk until a sunset |
+| `policy` | AND for a fraction rho of transactions, wrapped classical otherwise | linear in rho |
+| `dormant` | classical until an activation event; PQ key committed in advance | Bitcoin: two-leaf P2MR tree; EVM: commitment plus migration transaction |
+| `staged` | classical, then AND, then PQ | each phase costs as the matching mode |
+
+`results/security.csv` lists the security properties of each mode.
+
+## Parameter sets
+
+Main comparison (published sets): SLH-DSA-SHA2-128s and -128f (FIPS 205) and
+SLH-DSA-SHA2-128-24 (NIST SP 800-230). Extension: two workload-aware sets for the EVM chains
+from [hbs-workload](https://github.com/leejh257/hbs-workload) release v1.5 (`WA-ordinary`,
+`WA-high`); the manuscript that describes them is under review.
+
+## Chains and fee rules
+
+| Chain | Unit | Rules modelled |
+|---|---|---|
+| Bitcoin | vB of a 1-input, 1-output transaction | BIP 141 weight; BIP-360 P2MR outputs (control block 1 + 32m bytes) |
+| Ethereum | transaction gas | EIP-7623 floor (Pectra, 40 gas per byte), EIP-7976 (Glamsterdam, 64), draft EIP-8311 (96) |
+| Polygon PoS | gas | EIP-7623 floor (PIP-61) |
+| OP Mainnet, Arbitrum One | L2 gas plus L1 data fee of the authorization bytes | Fjord/Jovian formula; Arbitrum data units |
+
+Verification gas uses the fit measured in hbs-workload `main/gasbench`
+(`exec = 37,906 + 363.2 * sv + 70.1 * chains`, SHA-256 precompile, max error 1.2%).
+
+## Assumptions
+
+* Bitcoin: a future soft fork adds a 1-byte tapscript opcode that verifies SLH-DSA and lifts the
+  520-byte stack-element limit for its argument. Classical leaves use BIP-340 Schnorr (64-byte
+  signature, 32-byte key). The P2WPKH row is a reference only.
+* EVM: the account is a smart account (ERC-4337, or an EOA delegated with EIP-7702); the PQ key is
+  kept in account storage (one cold SLOAD per verification) unless stated. ERC-4337 EntryPoint and
+  bundler overhead and the call payload are excluded because they are the same for every
+  smart-account mode; add them to `cost` if needed. Signature bytes are treated as nonzero.
+* Dormant mode on the EVM: a one-time 32-byte commitment (new storage slot) and, at activation,
+  one migration transaction that opens the commitment and verifies one PQ signature.
+* Prices: p10, p50 and p90 of the observation window in hbs-workload v1.5 (`data/`).
+
+## Usage
+
+```sh
+pip install -r requirements.txt
+python run.py            # writes results/*.csv
+python -m pytest -q      # consistency checks
+```
+
+## Outputs
+
+| File | Content |
+|---|---|
+| `results/units.csv` | cost in vB or gas, baseline, premium, authorization bytes, whether the calldata floor binds |
+| `results/fees.csv` | fees at p10, p50 and p90 prices (sat, gwei ETH, gwei POL) and fee premium |
+| `results/policy.csv` | expected cost of the policy-gated mode for rho = 0.01, 0.05, 0.2, 0.5 |
+| `results/security.csv` | security properties of each mode |
+
+## Validation (`tests/`)
+
+* PQ-only gas equals the hbs-workload cost model (`main/analysis/cost_model.py`) to the gas.
+* PQ-only gas is within 2% of the measured receipts of hbs-workload `main/gasbench` for
+  SLH-DSA-128s, -128f and both workload-aware sets.
+* Bitcoin reference sizes: P2WPKH 109.5 vB, P2TR key path 111 vB (1 input, 1 output).
+
+## License
+
+MIT

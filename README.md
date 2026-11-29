@@ -112,10 +112,16 @@ package), signs the message the account computes (chain id, account, nonce, call
 `execute` transactions on a local Prague chain (anvil). Five transactions per account; the first
 also creates the nonce slot and is excluded from the steady-state means.
 
-SLH-DSA-SHA2-128-24 (h = 22, d = 1) is too slow to sign with the pure-Python package. Its verifier
-is measured with a random signature of the right length (the full verification path runs and only
-the root comparison fails, so the gas equals that of a valid signature), and its account rows are
-composed from that measurement and the account overhead of the other sets (`source = composed`).
+SLH-DSA-SHA2-128-24 (h = 22, d = 1) has one XMSS tree of height 22, which the reference package
+rebuilds for every signature. `gasbench/tools/sign_single_tree.py` computes the subtree roots at
+height 10 once (about 12 minutes on two cores), keeps the upper levels in `cache/`, and signs with
+the package's own FORS, WOTS and XMSS routines (about 5 minutes per signature). Its self-test
+checks that root and signature are bit-identical to the reference implementation on a reduced
+set, and every signature is checked with the reference verifier.
+`gasbench/tools/measure_single_tree.py` then measures the 128-24 accounts (three transactions per
+account). Without that step, `measure.py` writes composed 128-24 rows (verifier path measured with
+a random signature plus the account overhead of the other sets, `source = composed`); the valid
+measurement differs from the composed value by 0.4%.
 
 Steady-state mean receipt gas (`gasbench/results/summary.csv`):
 
@@ -125,15 +131,16 @@ Steady-state mean receipt gas (`gasbench/results/summary.csv`):
 | SLH-DSA-SHA2-128f | 33,211 | 2,733,280 | 2,741,097 | -0.1%, -0.3% |
 | WA-ordinary | 33,211 | 398,961 | 405,810 | -0.5%, -1.1% |
 | WA-high | 33,214 | 331,717 | 338,380 | +0.4%, -0.3% |
-| SLH-DSA-SHA2-128-24 (composed) | - | 236,579 | 243,123 | +4.6%, +3.6% |
+| SLH-DSA-SHA2-128-24 | 33,600 (OR) | 237,633 | 244,080 | +4.1%, +3.1% |
 
 PQ gas varies by up to about 5% between messages because the WOTS chain lengths depend on the
-message digest.
+message digest. For 128-24 the model overestimates by about 4% (conservative).
 
 ```sh
 cd gasbench
 forge build                      # offline: forge build --offline --use $(which solc-0.8.28)
 python tools/measure.py          # starts anvil; writes results/account_gas.csv, verifier_gas.csv
+python tools/sign_single_tree.py keygen && python tools/measure_single_tree.py   # 128-24, ~40 min
 cd .. && python gasbench/tools/summarize.py
 ```
 

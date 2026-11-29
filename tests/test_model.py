@@ -19,14 +19,14 @@ MEASURED = {SLH_128S: 1_000_240.0, SLH_128F: 2_714_189.8,
 
 @pytest.mark.parametrize("q", list(HBS_WORKLOAD_ETH_GAS))
 def test_pq_gas_matches_hbs_workload(q):
-    b, e = evm.account_pq(q, pk_in_storage=False)
+    b, e = evm.verifier_direct(q)
     assert round(evm.tx_gas(b, e, "pectra") - evm.TX_BASE) == pytest.approx(
         HBS_WORKLOAD_ETH_GAS[q], abs=1)
 
 
 @pytest.mark.parametrize("q", list(MEASURED))
 def test_pq_gas_close_to_measured_receipts(q):
-    b, e = evm.account_pq(q, pk_in_storage=False)
+    b, e = evm.verifier_direct(q)
     assert evm.tx_gas(b, e, "pectra") == pytest.approx(MEASURED[q], rel=0.02)
 
 
@@ -51,7 +51,7 @@ def test_or_classical_path_costs_one_merkle_step():
 def test_and_adds_ecdsa_on_evm():
     b1, e1 = evm.account_pq(SLH_128S)
     b2, e2 = evm.account_and(ECDSA_EVM, SLH_128S)
-    assert (b2 - b1, e2 - e1) == (65, evm.ECRECOVER)
+    assert (b2 - b1, e2 - e1) == (65, evm.ECRECOVER + evm.SELECTOR)
 
 
 def test_floor_regimes_are_monotone():

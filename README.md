@@ -45,10 +45,13 @@ Verification gas uses the fit measured in hbs-workload `main/gasbench`
 * Bitcoin: a future soft fork adds a 1-byte tapscript opcode that verifies SLH-DSA and lifts the
   520-byte stack-element limit for its argument. Classical leaves use BIP-340 Schnorr (64-byte
   signature, 32-byte key). The P2WPKH row is a reference only.
-* EVM: the account is a smart account (ERC-4337, or an EOA delegated with EIP-7702); the PQ key is
-  kept in account storage (one cold SLOAD per verification) unless stated. ERC-4337 EntryPoint and
-  bundler overhead and the call payload are excluded because they are the same for every
-  smart-account mode; add them to `cost` if needed. Signature bytes are treated as nonzero.
+* EVM: the account is a smart account (ERC-4337, or an EOA delegated with EIP-7702) that keeps
+  the PQ key in one storage slot and calls a shared verifier. Its own overhead is measured
+  (`gasbench/`): 7,182 gas for nonce, message hash and decoding, plus 2,760 gas and 0.233 gas
+  per signature byte for the verifier call. ERC-4337 EntryPoint and bundler overhead and the call
+  payload are excluded because they are the same for every smart-account mode; add them to
+  `cost` if needed. Calldata counts signature bytes only (treated as nonzero); ABI framing adds
+  about 0.3k gas to every smart-account mode.
 * Dormant mode on the EVM: a one-time 32-byte commitment (new storage slot) and, at activation,
   one migration transaction that opens the commitment and verifies one PQ signature.
 * Prices: p10, p50 and p90 of the observation window in hbs-workload v1.5 (`data/`).
@@ -100,12 +103,48 @@ migration is not modelled, which favours dormant) and undiscounted.
 | `results/transition_fees.csv` | per-account fee difference in units and native currency (p50, p90) |
 | `results/breakeven.csv` | P_fail and break-even account value over the scenario grid |
 
+## Measured gas (`gasbench/`)
+
+`gasbench/src/HybridAccount.sol` is a minimal smart account with ECDSA, PQ, AND and OR
+authorization; `gasbench/src/SlhDsaVerifierSha.sol` is the optimized SHA-256 verifier of
+hbs-workload. `gasbench/tools/measure.py` generates a fresh SLH-DSA key per set (slhdsa reference
+package), signs the message the account computes (chain id, account, nonce, call), and sends real
+`execute` transactions on a local Prague chain (anvil). Five transactions per account; the first
+also creates the nonce slot and is excluded from the steady-state means.
+
+SLH-DSA-SHA2-128-24 (h = 22, d = 1) is too slow to sign with the pure-Python package. Its verifier
+is measured with a random signature of the right length (the full verification path runs and only
+the root comparison fails, so the gas equals that of a valid signature), and its account rows are
+composed from that measurement and the account overhead of the other sets (`source = composed`).
+
+Steady-state mean receipt gas (`gasbench/results/summary.csv`):
+
+| Set | ECDSA | PQ | AND | Model error (PQ, AND) |
+|---|---|---|---|---|
+| SLH-DSA-SHA2-128s | 33,211 | 1,017,174 | 1,022,214 | -0.4%, -0.5% |
+| SLH-DSA-SHA2-128f | 33,211 | 2,733,280 | 2,741,097 | -0.1%, -0.3% |
+| WA-ordinary | 33,211 | 398,961 | 405,810 | -0.5%, -1.1% |
+| WA-high | 33,214 | 331,717 | 338,380 | +0.4%, -0.3% |
+| SLH-DSA-SHA2-128-24 (composed) | - | 236,579 | 243,123 | +4.6%, +3.6% |
+
+PQ gas varies by up to about 5% between messages because the WOTS chain lengths depend on the
+message digest.
+
+```sh
+cd gasbench
+forge build                      # offline: forge build --offline --use $(which solc-0.8.28)
+python tools/measure.py          # starts anvil; writes results/account_gas.csv, verifier_gas.csv
+cd .. && python gasbench/tools/summarize.py
+```
+
 ## Validation (`tests/`)
 
 * PQ-only gas equals the hbs-workload cost model (`main/analysis/cost_model.py`) to the gas.
 * PQ-only gas is within 2% of the measured receipts of hbs-workload `main/gasbench` for
   SLH-DSA-128s, -128f and both workload-aware sets.
 * Bitcoin reference sizes: P2WPKH 109.5 vB, P2TR key path 111 vB (1 input, 1 output).
+* Smart-account modes against `gasbench/` receipts: classical paths exact, account overhead on
+  paired signatures within 1%, PQ and AND within 5%.
 
 ## License
 

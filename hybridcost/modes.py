@@ -52,15 +52,14 @@ def bitcoin_rows(q: Scheme, c: Scheme = SCHNORR_BTC) -> list[dict]:
             for m, p, v in rows]
 
 
-def evm_rows(q: Scheme, regime: str, chain: str = "ethereum", c: Scheme = ECDSA_EVM,
-             pk_in_storage: bool = True) -> list[dict]:
+def evm_rows(q: Scheme, regime: str, chain: str = "ethereum", c: Scheme = ECDSA_EVM) -> list[dict]:
     base = evm.native_eoa()
     acct = {
         ("wrapped", "account, ECDSA"): evm.account_classical(c),
-        ("pq", "account, PQ"): evm.account_pq(q, pk_in_storage),
-        ("and", "account, ECDSA and PQ"): evm.account_and(c, q, pk_in_storage),
-        ("or", "classical path"): evm.account_classical(c),
-        ("or", "pq path"): evm.account_pq(q, pk_in_storage),
+        ("pq", "account, PQ"): evm.account_pq(q),
+        ("and", "account, ECDSA and PQ"): evm.account_and(c, q),
+        ("or", "classical path"): evm.account_classical(c, or_path=True),
+        ("or", "pq path"): evm.account_pq(q, or_path=True),
     }
     rows = [{"mode": "classical", "path": "native EOA", "cost": base, "auth_bytes": c.sig,
              "floor_binds": False}]

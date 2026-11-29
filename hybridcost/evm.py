@@ -15,9 +15,11 @@ optimized Yul verifiers on a local Prague chain):
     exec = G0 + g * sv + c * chains     (SHA-256 precompile: G0 = 37,906, g = 363.2, c = 70.1)
 G0 was measured with the public key and the message passed in calldata.
 
-Not included (identical across smart-account modes): the ERC-4337 EntryPoint and bundler
-overhead, and the account's own call payload. Results report both total gas and the
-authorization gas above the 21,000 base so that this overhead can be added separately.
+The smart-account overhead (nonce, message hash, decoding, the call to a shared verifier) is
+measured with gasbench/src/HybridAccount.sol. Not included (identical across smart-account
+modes): the ERC-4337 EntryPoint and bundler overhead and the call payload. Calldata counts the
+signature bytes only; ABI framing adds about 230 mostly-zero bytes (about 0.3k gas) to every
+smart-account mode.
 """
 from .schemes import Scheme
 
@@ -31,6 +33,13 @@ SLOAD_COLD = 2_100
 SSTORE_NEW = 20_000 + 2_100          # zero to nonzero, cold slot
 SSTORE_UPDATE_WARM = 2_900           # nonzero to nonzero, slot already read
 SHA256_FIT = (37_906, 363.2, 70.1)   # G0, gas per compression, gas per WOTS chain
+
+# Smart-account overhead, measured with gasbench/src/HybridAccount.sol (receipts on a local Prague
+# chain, steady state with an existing nonce slot; gasbench/results/account_gas.csv):
+ACCOUNT_BASE = 7_182        # nonce read and update, message hash, ABI decoding (ECDSA exec - 3,000)
+PQ_CALL = 2_760             # call to the shared verifier (cold account access, ABI encoding)
+PQ_COPY_PER_BYTE = 0.233    # copying the signature into the verifier call
+SELECTOR = 386              # OR mode: reading the path byte and slicing the signature
 
 
 def tx_gas(nonzero_bytes: int, exec_gas: float, regime: str = "pectra") -> float:
@@ -55,24 +64,34 @@ def pq_calldata(q: Scheme, pk_in_storage: bool = True) -> int:
     return q.sig + (0 if pk_in_storage else q.pk)
 
 
+def verifier_direct(q: Scheme) -> tuple[int, float]:
+    """Transaction straight to the verifier with key and message in calldata (hbs-workload)."""
+    return pq_calldata(q, False), pq_exec(q, False)
+
+
+def pq_via_account(q: Scheme) -> float:
+    """Execution gas of the PQ check inside the account, without the account base."""
+    return pq_exec(q, True) + PQ_CALL + PQ_COPY_PER_BYTE * q.sig
+
+
 # ---------------------------------------------------------------- per-transaction costs
 def native_eoa() -> float:
     return TX_BASE
 
 
-def account_classical(c: Scheme) -> tuple[int, float]:
-    """Smart account validating ECDSA (also the OR mode's classical path)."""
-    return c.sig, ECRECOVER
+def account_classical(c: Scheme, or_path: bool = False) -> tuple[int, float]:
+    """Smart account validating ECDSA (wrapped mode, or the OR mode's classical path)."""
+    return c.sig + or_path, ACCOUNT_BASE + ECRECOVER + (SELECTOR if or_path else 0)
 
 
-def account_pq(q: Scheme, pk_in_storage: bool = True) -> tuple[int, float]:
-    return pq_calldata(q, pk_in_storage), pq_exec(q, pk_in_storage)
+def account_pq(q: Scheme, or_path: bool = False) -> tuple[int, float]:
+    return q.sig + or_path, ACCOUNT_BASE + pq_via_account(q) + (SELECTOR if or_path else 0)
 
 
-def account_and(c: Scheme, q: Scheme, pk_in_storage: bool = True) -> tuple[int, float]:
+def account_and(c: Scheme, q: Scheme) -> tuple[int, float]:
     """Both signatures over the same message; both must verify."""
-    b, e = account_pq(q, pk_in_storage)
-    return b + c.sig, e + ECRECOVER
+    b, e = account_pq(q)
+    return b + c.sig, e + ECRECOVER + SELECTOR
 
 
 def commit_tx(regime: str = "pectra") -> float:
@@ -84,5 +103,6 @@ def migrate_tx(q: Scheme, regime: str = "pectra") -> float:
     """Activation: read the commitment, reveal the PQ key that opens it, verify one PQ signature
     and overwrite the commitment slot with the key."""
     b = q.sig + q.pk
-    e = pq_exec(q, pk_in_storage=False) + SLOAD_COLD + SSTORE_UPDATE_WARM
+    e = (ACCOUNT_BASE + pq_exec(q, pk_in_storage=False) + PQ_CALL + PQ_COPY_PER_BYTE * q.sig
+         + SLOAD_COLD + SSTORE_UPDATE_WARM)
     return tx_gas(b, e, regime)

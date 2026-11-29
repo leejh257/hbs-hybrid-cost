@@ -9,59 +9,59 @@ bitcoin,-,SLH-DSA-SHA2-128s,or,pq path,p10,280.196,14.9762,sat,18.7095
 bitcoin,-,SLH-DSA-SHA2-128s,dormant,before sunset (classical leaf),p10,17.3036,14.9762,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128s,dormant,after sunset (pq leaf),p10,280.196,14.9762,sat,18.7095
 ethereum,pectra,SLH-DSA-SHA2-128s,classical,native EOA,p10,1029.43,1029.43,gwei ETH,1
-ethereum,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p10,1227.48,1029.43,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p10,49039,1029.43,gwei ETH,47.6369
-ethereum,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p10,49237.1,1029.43,gwei ETH,47.8292
-ethereum,pectra,SLH-DSA-SHA2-128s,or,classical path,p10,1227.48,1029.43,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128s,or,pq path,p10,49039,1029.43,gwei ETH,47.6369
+ethereum,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p10,1579.54,1029.43,gwei ETH,1.53438
+ethereum,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p10,49616.1,1029.43,gwei ETH,48.1975
+ethereum,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p10,49833.1,1029.43,gwei ETH,48.4082
+ethereum,pectra,SLH-DSA-SHA2-128s,or,classical path,p10,1599.25,1029.43,gwei ETH,1.55352
+ethereum,pectra,SLH-DSA-SHA2-128s,or,pq path,p10,49635.8,1029.43,gwei ETH,48.2166
 ethereum,pectra,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p10,1029.43,1029.43,gwei ETH,1
 ethereum,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,p10,2137.89,1029.43,gwei ETH,2.07676
-ethereum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p10,49206.3,1029.43,gwei ETH,47.7993
+ethereum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p10,49783.4,1029.43,gwei ETH,48.3599
 ethereum,glamsterdam,SLH-DSA-SHA2-128s,classical,native EOA,p10,1029.43,1029.43,gwei ETH,1
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p10,1233.36,1029.43,gwei ETH,1.1981
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,pq,"account, PQ",p10,49039,1029.43,gwei ETH,47.6369
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p10,49237.1,1029.43,gwei ETH,47.8292
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,or,classical path,p10,1233.36,1029.43,gwei ETH,1.1981
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,or,pq path,p10,49039,1029.43,gwei ETH,47.6369
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p10,1579.54,1029.43,gwei ETH,1.53438
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,pq,"account, PQ",p10,49616.1,1029.43,gwei ETH,48.1975
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p10,49833.1,1029.43,gwei ETH,48.4082
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,or,classical path,p10,1599.25,1029.43,gwei ETH,1.55352
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,or,pq path,p10,49635.8,1029.43,gwei ETH,48.2166
 ethereum,glamsterdam,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p10,1029.43,1029.43,gwei ETH,1
 ethereum,glamsterdam,SLH-DSA-SHA2-128s,dormant,one-time commitment,p10,2137.89,1029.43,gwei ETH,2.07676
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,dormant,one-time migration,p10,49206.3,1029.43,gwei ETH,47.7993
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,dormant,one-time migration,p10,49783.4,1029.43,gwei ETH,48.3599
 ethereum,eip8311,SLH-DSA-SHA2-128s,classical,native EOA,p10,1029.43,1029.43,gwei ETH,1
-ethereum,eip8311,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p10,1335.32,1029.43,gwei ETH,1.29714
-ethereum,eip8311,SLH-DSA-SHA2-128s,pq,"account, PQ",p10,49039,1029.43,gwei ETH,47.6369
-ethereum,eip8311,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p10,49237.1,1029.43,gwei ETH,47.8292
-ethereum,eip8311,SLH-DSA-SHA2-128s,or,classical path,p10,1335.32,1029.43,gwei ETH,1.29714
-ethereum,eip8311,SLH-DSA-SHA2-128s,or,pq path,p10,49039,1029.43,gwei ETH,47.6369
+ethereum,eip8311,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p10,1579.54,1029.43,gwei ETH,1.53438
+ethereum,eip8311,SLH-DSA-SHA2-128s,pq,"account, PQ",p10,49616.1,1029.43,gwei ETH,48.1975
+ethereum,eip8311,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p10,49833.1,1029.43,gwei ETH,48.4082
+ethereum,eip8311,SLH-DSA-SHA2-128s,or,classical path,p10,1599.25,1029.43,gwei ETH,1.55352
+ethereum,eip8311,SLH-DSA-SHA2-128s,or,pq path,p10,49635.8,1029.43,gwei ETH,48.2166
 ethereum,eip8311,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p10,1029.43,1029.43,gwei ETH,1
 ethereum,eip8311,SLH-DSA-SHA2-128s,dormant,one-time commitment,p10,2137.89,1029.43,gwei ETH,2.07676
-ethereum,eip8311,SLH-DSA-SHA2-128s,dormant,one-time migration,p10,49206.3,1029.43,gwei ETH,47.7993
+ethereum,eip8311,SLH-DSA-SHA2-128s,dormant,one-time migration,p10,49783.4,1029.43,gwei ETH,48.3599
 polygon,pectra,SLH-DSA-SHA2-128s,classical,native EOA,p10,5.89089e+06,5.89089e+06,gwei POL,1
-polygon,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p10,7.02419e+06,5.89089e+06,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p10,2.80624e+08,5.89089e+06,gwei POL,47.6369
-polygon,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p10,2.81757e+08,5.89089e+06,gwei POL,47.8292
-polygon,pectra,SLH-DSA-SHA2-128s,or,classical path,p10,7.02419e+06,5.89089e+06,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128s,or,pq path,p10,2.80624e+08,5.89089e+06,gwei POL,47.6369
+polygon,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p10,9.03887e+06,5.89089e+06,gwei POL,1.53438
+polygon,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p10,2.83926e+08,5.89089e+06,gwei POL,48.1975
+polygon,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p10,2.85168e+08,5.89089e+06,gwei POL,48.4082
+polygon,pectra,SLH-DSA-SHA2-128s,or,classical path,p10,9.15164e+06,5.89089e+06,gwei POL,1.55352
+polygon,pectra,SLH-DSA-SHA2-128s,or,pq path,p10,2.84039e+08,5.89089e+06,gwei POL,48.2166
 polygon,pectra,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p10,5.89089e+06,5.89089e+06,gwei POL,1
 polygon,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,p10,1.2234e+07,5.89089e+06,gwei POL,2.07676
-polygon,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p10,2.81581e+08,5.89089e+06,gwei POL,47.7993
+polygon,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p10,2.84883e+08,5.89089e+06,gwei POL,48.3599
 optimism,pectra,SLH-DSA-SHA2-128s,classical,native EOA,p10,0.382554,0.382554,gwei ETH,1
-optimism,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p10,0.384057,0.382554,gwei ETH,1.00393
-optimism,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p10,45.664,0.382554,gwei ETH,119.366
-optimism,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p10,46.0403,0.382554,gwei ETH,120.35
-optimism,pectra,SLH-DSA-SHA2-128s,or,classical path,p10,0.384057,0.382554,gwei ETH,1.00393
-optimism,pectra,SLH-DSA-SHA2-128s,or,pq path,p10,45.664,0.382554,gwei ETH,119.366
+optimism,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p10,0.386728,0.382554,gwei ETH,1.01091
+optimism,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p10,45.6684,0.382554,gwei ETH,119.378
+optimism,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p10,46.0448,0.382554,gwei ETH,120.362
+optimism,pectra,SLH-DSA-SHA2-128s,or,classical path,p10,0.392643,0.382554,gwei ETH,1.02637
+optimism,pectra,SLH-DSA-SHA2-128s,or,pq path,p10,45.6743,0.382554,gwei ETH,119.393
 optimism,pectra,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p10,0.382554,0.382554,gwei ETH,1
 optimism,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,p10,0.575454,0.382554,gwei ETH,1.50424
-optimism,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p10,46.2245,0.382554,gwei ETH,120.831
+optimism,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p10,46.2289,0.382554,gwei ETH,120.843
 arbitrum,pectra,SLH-DSA-SHA2-128s,classical,native EOA,p10,420.18,420.18,gwei ETH,1
-arbitrum,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p10,500.98,420.18,gwei ETH,1.1923
-arbitrum,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p10,20029.2,420.18,gwei ETH,47.6682
-arbitrum,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p10,20110.2,420.18,gwei ETH,47.861
-arbitrum,pectra,SLH-DSA-SHA2-128s,or,classical path,p10,500.98,420.18,gwei ETH,1.1923
-arbitrum,pectra,SLH-DSA-SHA2-128s,or,pq path,p10,20029.2,420.18,gwei ETH,47.6682
+arbitrum,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p10,644.62,420.18,gwei ETH,1.53415
+arbitrum,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p10,20264.7,420.18,gwei ETH,48.2286
+arbitrum,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p10,20353.4,420.18,gwei ETH,48.4397
+arbitrum,pectra,SLH-DSA-SHA2-128s,or,classical path,p10,652.663,420.18,gwei ETH,1.55329
+arbitrum,pectra,SLH-DSA-SHA2-128s,or,pq path,p10,20272.7,420.18,gwei ETH,48.2477
 arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p10,420.18,420.18,gwei ETH,1
 arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,p10,872.509,420.18,gwei ETH,2.07651
-arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p10,20097.7,420.18,gwei ETH,47.8313
+arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p10,20333.2,420.18,gwei ETH,48.3916
 bitcoin,-,SLH-DSA-SHA2-128f,classical,key path,p10,14.9762,14.9762,sat,1
 bitcoin,-,SLH-DSA-SHA2-128f,classical,P2WPKH (reference),p10,14.7738,14.9762,sat,0.986486
 bitcoin,-,SLH-DSA-SHA2-128f,wrapped,classical leaf,p10,16.2242,14.9762,sat,1.08333
@@ -72,59 +72,59 @@ bitcoin,-,SLH-DSA-SHA2-128f,or,pq path,p10,591.593,14.9762,sat,39.5023
 bitcoin,-,SLH-DSA-SHA2-128f,dormant,before sunset (classical leaf),p10,17.3036,14.9762,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128f,dormant,after sunset (pq leaf),p10,591.593,14.9762,sat,39.5023
 ethereum,pectra,SLH-DSA-SHA2-128f,classical,native EOA,p10,1029.43,1029.43,gwei ETH,1
-ethereum,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p10,1227.48,1029.43,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p10,133111,1029.43,gwei ETH,129.305
-ethereum,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p10,133309,1029.43,gwei ETH,129.498
-ethereum,pectra,SLH-DSA-SHA2-128f,or,classical path,p10,1227.48,1029.43,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128f,or,pq path,p10,133111,1029.43,gwei ETH,129.305
+ethereum,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p10,1579.54,1029.43,gwei ETH,1.53438
+ethereum,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p10,133794,1029.43,gwei ETH,129.968
+ethereum,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p10,134011,1029.43,gwei ETH,130.179
+ethereum,pectra,SLH-DSA-SHA2-128f,or,classical path,p10,1599.25,1029.43,gwei ETH,1.55352
+ethereum,pectra,SLH-DSA-SHA2-128f,or,pq path,p10,133814,1029.43,gwei ETH,129.988
 ethereum,pectra,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p10,1029.43,1029.43,gwei ETH,1
 ethereum,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,p10,2137.89,1029.43,gwei ETH,2.07676
-ethereum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p10,133279,1029.43,gwei ETH,129.468
+ethereum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p10,133961,1029.43,gwei ETH,130.131
 ethereum,glamsterdam,SLH-DSA-SHA2-128f,classical,native EOA,p10,1029.43,1029.43,gwei ETH,1
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p10,1233.36,1029.43,gwei ETH,1.1981
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,pq,"account, PQ",p10,133111,1029.43,gwei ETH,129.305
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p10,133309,1029.43,gwei ETH,129.498
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,or,classical path,p10,1233.36,1029.43,gwei ETH,1.1981
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,or,pq path,p10,133111,1029.43,gwei ETH,129.305
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p10,1579.54,1029.43,gwei ETH,1.53438
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,pq,"account, PQ",p10,133794,1029.43,gwei ETH,129.968
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p10,134011,1029.43,gwei ETH,130.179
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,or,classical path,p10,1599.25,1029.43,gwei ETH,1.55352
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,or,pq path,p10,133814,1029.43,gwei ETH,129.988
 ethereum,glamsterdam,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p10,1029.43,1029.43,gwei ETH,1
 ethereum,glamsterdam,SLH-DSA-SHA2-128f,dormant,one-time commitment,p10,2137.89,1029.43,gwei ETH,2.07676
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,dormant,one-time migration,p10,133279,1029.43,gwei ETH,129.468
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,dormant,one-time migration,p10,133961,1029.43,gwei ETH,130.131
 ethereum,eip8311,SLH-DSA-SHA2-128f,classical,native EOA,p10,1029.43,1029.43,gwei ETH,1
-ethereum,eip8311,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p10,1335.32,1029.43,gwei ETH,1.29714
-ethereum,eip8311,SLH-DSA-SHA2-128f,pq,"account, PQ",p10,133111,1029.43,gwei ETH,129.305
-ethereum,eip8311,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p10,133309,1029.43,gwei ETH,129.498
-ethereum,eip8311,SLH-DSA-SHA2-128f,or,classical path,p10,1335.32,1029.43,gwei ETH,1.29714
-ethereum,eip8311,SLH-DSA-SHA2-128f,or,pq path,p10,133111,1029.43,gwei ETH,129.305
+ethereum,eip8311,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p10,1579.54,1029.43,gwei ETH,1.53438
+ethereum,eip8311,SLH-DSA-SHA2-128f,pq,"account, PQ",p10,133794,1029.43,gwei ETH,129.968
+ethereum,eip8311,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p10,134011,1029.43,gwei ETH,130.179
+ethereum,eip8311,SLH-DSA-SHA2-128f,or,classical path,p10,1599.25,1029.43,gwei ETH,1.55352
+ethereum,eip8311,SLH-DSA-SHA2-128f,or,pq path,p10,133814,1029.43,gwei ETH,129.988
 ethereum,eip8311,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p10,1029.43,1029.43,gwei ETH,1
 ethereum,eip8311,SLH-DSA-SHA2-128f,dormant,one-time commitment,p10,2137.89,1029.43,gwei ETH,2.07676
-ethereum,eip8311,SLH-DSA-SHA2-128f,dormant,one-time migration,p10,133279,1029.43,gwei ETH,129.468
+ethereum,eip8311,SLH-DSA-SHA2-128f,dormant,one-time migration,p10,133961,1029.43,gwei ETH,130.131
 polygon,pectra,SLH-DSA-SHA2-128f,classical,native EOA,p10,5.89089e+06,5.89089e+06,gwei POL,1
-polygon,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p10,7.02419e+06,5.89089e+06,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p10,7.61724e+08,5.89089e+06,gwei POL,129.305
-polygon,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p10,7.62857e+08,5.89089e+06,gwei POL,129.498
-polygon,pectra,SLH-DSA-SHA2-128f,or,classical path,p10,7.02419e+06,5.89089e+06,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128f,or,pq path,p10,7.61724e+08,5.89089e+06,gwei POL,129.305
+polygon,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p10,9.03887e+06,5.89089e+06,gwei POL,1.53438
+polygon,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p10,7.6563e+08,5.89089e+06,gwei POL,129.968
+polygon,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p10,7.66871e+08,5.89089e+06,gwei POL,130.179
+polygon,pectra,SLH-DSA-SHA2-128f,or,classical path,p10,9.15164e+06,5.89089e+06,gwei POL,1.55352
+polygon,pectra,SLH-DSA-SHA2-128f,or,pq path,p10,7.65743e+08,5.89089e+06,gwei POL,129.988
 polygon,pectra,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p10,5.89089e+06,5.89089e+06,gwei POL,1
 polygon,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,p10,1.2234e+07,5.89089e+06,gwei POL,2.07676
-polygon,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p10,7.62681e+08,5.89089e+06,gwei POL,129.468
+polygon,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p10,7.66587e+08,5.89089e+06,gwei POL,130.131
 optimism,pectra,SLH-DSA-SHA2-128f,classical,native EOA,p10,0.382554,0.382554,gwei ETH,1
-optimism,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p10,0.384057,0.382554,gwei ETH,1.00393
-optimism,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p10,99.5269,0.382554,gwei ETH,260.164
-optimism,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p10,99.9031,0.382554,gwei ETH,261.148
-optimism,pectra,SLH-DSA-SHA2-128f,or,classical path,p10,0.384057,0.382554,gwei ETH,1.00393
-optimism,pectra,SLH-DSA-SHA2-128f,or,pq path,p10,99.5269,0.382554,gwei ETH,260.164
+optimism,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p10,0.386728,0.382554,gwei ETH,1.01091
+optimism,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p10,99.5321,0.382554,gwei ETH,260.178
+optimism,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p10,99.9084,0.382554,gwei ETH,261.162
+optimism,pectra,SLH-DSA-SHA2-128f,or,classical path,p10,0.392643,0.382554,gwei ETH,1.02637
+optimism,pectra,SLH-DSA-SHA2-128f,or,pq path,p10,99.538,0.382554,gwei ETH,260.193
 optimism,pectra,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p10,0.382554,0.382554,gwei ETH,1
 optimism,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,p10,0.575454,0.382554,gwei ETH,1.50424
-optimism,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p10,100.087,0.382554,gwei ETH,261.63
+optimism,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p10,100.093,0.382554,gwei ETH,261.643
 arbitrum,pectra,SLH-DSA-SHA2-128f,classical,native EOA,p10,420.18,420.18,gwei ETH,1
-arbitrum,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p10,500.98,420.18,gwei ETH,1.1923
-arbitrum,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p10,54355.6,420.18,gwei ETH,129.363
-arbitrum,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p10,54436.6,420.18,gwei ETH,129.555
-arbitrum,pectra,SLH-DSA-SHA2-128f,or,classical path,p10,500.98,420.18,gwei ETH,1.1923
-arbitrum,pectra,SLH-DSA-SHA2-128f,or,pq path,p10,54355.6,420.18,gwei ETH,129.363
+arbitrum,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p10,644.62,420.18,gwei ETH,1.53415
+arbitrum,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p10,54634,420.18,gwei ETH,130.025
+arbitrum,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p10,54722.7,420.18,gwei ETH,130.236
+arbitrum,pectra,SLH-DSA-SHA2-128f,or,classical path,p10,652.663,420.18,gwei ETH,1.55329
+arbitrum,pectra,SLH-DSA-SHA2-128f,or,pq path,p10,54642.1,420.18,gwei ETH,130.044
 arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p10,420.18,420.18,gwei ETH,1
 arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,p10,872.509,420.18,gwei ETH,2.07651
-arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p10,54424.1,420.18,gwei ETH,129.526
+arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p10,54702.6,420.18,gwei ETH,130.188
 bitcoin,-,SLH-DSA-SHA2-128-24,classical,key path,p10,14.9762,14.9762,sat,1
 bitcoin,-,SLH-DSA-SHA2-128-24,classical,P2WPKH (reference),p10,14.7738,14.9762,sat,0.986486
 bitcoin,-,SLH-DSA-SHA2-128-24,wrapped,classical leaf,p10,16.2242,14.9762,sat,1.08333
@@ -135,59 +135,59 @@ bitcoin,-,SLH-DSA-SHA2-128-24,or,pq path,p10,145.276,14.9762,sat,9.70045
 bitcoin,-,SLH-DSA-SHA2-128-24,dormant,before sunset (classical leaf),p10,17.3036,14.9762,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128-24,dormant,after sunset (pq leaf),p10,145.276,14.9762,sat,9.70045
 ethereum,pectra,SLH-DSA-SHA2-128-24,classical,native EOA,p10,1029.43,1029.43,gwei ETH,1
-ethereum,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p10,1227.48,1029.43,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p10,11554.3,1029.43,gwei ETH,11.2239
-ethereum,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p10,11752.3,1029.43,gwei ETH,11.4163
-ethereum,pectra,SLH-DSA-SHA2-128-24,or,classical path,p10,1227.48,1029.43,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128-24,or,pq path,p10,11554.3,1029.43,gwei ETH,11.2239
+ethereum,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p10,1579.54,1029.43,gwei ETH,1.53438
+ethereum,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p10,12085.7,1029.43,gwei ETH,11.7401
+ethereum,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p10,12302.7,1029.43,gwei ETH,11.9509
+ethereum,pectra,SLH-DSA-SHA2-128-24,or,classical path,p10,1599.25,1029.43,gwei ETH,1.55352
+ethereum,pectra,SLH-DSA-SHA2-128-24,or,pq path,p10,12105.4,1029.43,gwei ETH,11.7593
 ethereum,pectra,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p10,1029.43,1029.43,gwei ETH,1
 ethereum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p10,2137.89,1029.43,gwei ETH,2.07676
-ethereum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p10,11721.5,1029.43,gwei ETH,11.3864
+ethereum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p10,12253,1029.43,gwei ETH,11.9026
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,classical,native EOA,p10,1029.43,1029.43,gwei ETH,1
-ethereum,glamsterdam,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p10,1233.36,1029.43,gwei ETH,1.1981
+ethereum,glamsterdam,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p10,1579.54,1029.43,gwei ETH,1.53438
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,pq,"account, PQ",p10,13127,1029.43,gwei ETH,12.7516
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p10,13330.9,1029.43,gwei ETH,12.9497
-ethereum,glamsterdam,SLH-DSA-SHA2-128-24,or,classical path,p10,1233.36,1029.43,gwei ETH,1.1981
-ethereum,glamsterdam,SLH-DSA-SHA2-128-24,or,pq path,p10,13127,1029.43,gwei ETH,12.7516
+ethereum,glamsterdam,SLH-DSA-SHA2-128-24,or,classical path,p10,1599.25,1029.43,gwei ETH,1.55352
+ethereum,glamsterdam,SLH-DSA-SHA2-128-24,or,pq path,p10,13130.1,1029.43,gwei ETH,12.7547
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p10,1029.43,1029.43,gwei ETH,1
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p10,2137.89,1029.43,gwei ETH,2.07676
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,dormant,one-time migration,p10,13227.3,1029.43,gwei ETH,12.8491
 ethereum,eip8311,SLH-DSA-SHA2-128-24,classical,native EOA,p10,1029.43,1029.43,gwei ETH,1
-ethereum,eip8311,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p10,1335.32,1029.43,gwei ETH,1.29714
+ethereum,eip8311,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p10,1579.54,1029.43,gwei ETH,1.53438
 ethereum,eip8311,SLH-DSA-SHA2-128-24,pq,"account, PQ",p10,19175.7,1029.43,gwei ETH,18.6274
 ethereum,eip8311,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p10,19481.6,1029.43,gwei ETH,18.9246
-ethereum,eip8311,SLH-DSA-SHA2-128-24,or,classical path,p10,1335.32,1029.43,gwei ETH,1.29714
-ethereum,eip8311,SLH-DSA-SHA2-128-24,or,pq path,p10,19175.7,1029.43,gwei ETH,18.6274
+ethereum,eip8311,SLH-DSA-SHA2-128-24,or,classical path,p10,1599.25,1029.43,gwei ETH,1.55352
+ethereum,eip8311,SLH-DSA-SHA2-128-24,or,pq path,p10,19180.4,1029.43,gwei ETH,18.632
 ethereum,eip8311,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p10,1029.43,1029.43,gwei ETH,1
 ethereum,eip8311,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p10,2137.89,1029.43,gwei ETH,2.07676
 ethereum,eip8311,SLH-DSA-SHA2-128-24,dormant,one-time migration,p10,19326.3,1029.43,gwei ETH,18.7737
 polygon,pectra,SLH-DSA-SHA2-128-24,classical,native EOA,p10,5.89089e+06,5.89089e+06,gwei POL,1
-polygon,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p10,7.02419e+06,5.89089e+06,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p10,6.61189e+07,5.89089e+06,gwei POL,11.2239
-polygon,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p10,6.72522e+07,5.89089e+06,gwei POL,11.4163
-polygon,pectra,SLH-DSA-SHA2-128-24,or,classical path,p10,7.02419e+06,5.89089e+06,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128-24,or,pq path,p10,6.61189e+07,5.89089e+06,gwei POL,11.2239
+polygon,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p10,9.03887e+06,5.89089e+06,gwei POL,1.53438
+polygon,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p10,6.91599e+07,5.89089e+06,gwei POL,11.7401
+polygon,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p10,7.04014e+07,5.89089e+06,gwei POL,11.9509
+polygon,pectra,SLH-DSA-SHA2-128-24,or,classical path,p10,9.15164e+06,5.89089e+06,gwei POL,1.55352
+polygon,pectra,SLH-DSA-SHA2-128-24,or,pq path,p10,6.92726e+07,5.89089e+06,gwei POL,11.7593
 polygon,pectra,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p10,5.89089e+06,5.89089e+06,gwei POL,1
 polygon,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p10,1.2234e+07,5.89089e+06,gwei POL,2.07676
-polygon,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p10,6.7076e+07,5.89089e+06,gwei POL,11.3864
+polygon,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p10,7.0117e+07,5.89089e+06,gwei POL,11.9026
 optimism,pectra,SLH-DSA-SHA2-128-24,classical,native EOA,p10,0.382554,0.382554,gwei ETH,1
-optimism,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p10,0.384057,0.382554,gwei ETH,1.00393
-optimism,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p10,22.3185,0.382554,gwei ETH,58.3409
-optimism,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p10,22.6948,0.382554,gwei ETH,59.3244
-optimism,pectra,SLH-DSA-SHA2-128-24,or,classical path,p10,0.384057,0.382554,gwei ETH,1.00393
-optimism,pectra,SLH-DSA-SHA2-128-24,or,pq path,p10,22.3185,0.382554,gwei ETH,58.3409
+optimism,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p10,0.386728,0.382554,gwei ETH,1.01091
+optimism,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p10,22.3226,0.382554,gwei ETH,58.3514
+optimism,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p10,22.6989,0.382554,gwei ETH,59.3353
+optimism,pectra,SLH-DSA-SHA2-128-24,or,classical path,p10,0.392643,0.382554,gwei ETH,1.02637
+optimism,pectra,SLH-DSA-SHA2-128-24,or,pq path,p10,22.3285,0.382554,gwei ETH,58.3669
 optimism,pectra,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p10,0.382554,0.382554,gwei ETH,1
 optimism,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p10,0.575454,0.382554,gwei ETH,1.50424
-optimism,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p10,22.879,0.382554,gwei ETH,59.806
+optimism,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p10,22.8831,0.382554,gwei ETH,59.8166
 arbitrum,pectra,SLH-DSA-SHA2-128-24,classical,native EOA,p10,420.18,420.18,gwei ETH,1
-arbitrum,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p10,500.98,420.18,gwei ETH,1.1923
-arbitrum,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p10,4724.72,420.18,gwei ETH,11.2445
-arbitrum,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p10,4805.7,420.18,gwei ETH,11.4373
-arbitrum,pectra,SLH-DSA-SHA2-128-24,or,classical path,p10,500.98,420.18,gwei ETH,1.1923
-arbitrum,pectra,SLH-DSA-SHA2-128-24,or,pq path,p10,4724.72,420.18,gwei ETH,11.2445
+arbitrum,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p10,644.62,420.18,gwei ETH,1.53415
+arbitrum,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p10,4941.53,420.18,gwei ETH,11.7605
+arbitrum,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p10,5030.23,420.18,gwei ETH,11.9716
+arbitrum,pectra,SLH-DSA-SHA2-128-24,or,classical path,p10,652.663,420.18,gwei ETH,1.55329
+arbitrum,pectra,SLH-DSA-SHA2-128-24,or,pq path,p10,4949.58,420.18,gwei ETH,11.7797
 arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p10,420.18,420.18,gwei ETH,1
 arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p10,872.509,420.18,gwei ETH,2.07651
-arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p10,4793.23,420.18,gwei ETH,11.4076
+arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p10,5010.04,420.18,gwei ETH,11.9236
 bitcoin,-,WA-ordinary,classical,key path,p10,14.9762,14.9762,sat,1
 bitcoin,-,WA-ordinary,classical,P2WPKH (reference),p10,14.7738,14.9762,sat,0.986486
 bitcoin,-,WA-ordinary,wrapped,classical leaf,p10,16.2242,14.9762,sat,1.08333
@@ -198,59 +198,59 @@ bitcoin,-,WA-ordinary,or,pq path,p10,232.704,14.9762,sat,15.5383
 bitcoin,-,WA-ordinary,dormant,before sunset (classical leaf),p10,17.3036,14.9762,sat,1.15541
 bitcoin,-,WA-ordinary,dormant,after sunset (pq leaf),p10,232.704,14.9762,sat,15.5383
 ethereum,pectra,WA-ordinary,classical,native EOA,p10,1029.43,1029.43,gwei ETH,1
-ethereum,pectra,WA-ordinary,wrapped,"account, ECDSA",p10,1227.48,1029.43,gwei ETH,1.19238
-ethereum,pectra,WA-ordinary,pq,"account, PQ",p10,18861.8,1029.43,gwei ETH,18.3225
-ethereum,pectra,WA-ordinary,and,"account, ECDSA and PQ",p10,19059.8,1029.43,gwei ETH,18.5149
-ethereum,pectra,WA-ordinary,or,classical path,p10,1227.48,1029.43,gwei ETH,1.19238
-ethereum,pectra,WA-ordinary,or,pq path,p10,18861.8,1029.43,gwei ETH,18.3225
+ethereum,pectra,WA-ordinary,wrapped,"account, ECDSA",p10,1579.54,1029.43,gwei ETH,1.53438
+ethereum,pectra,WA-ordinary,pq,"account, PQ",p10,19422.8,1029.43,gwei ETH,18.8674
+ethereum,pectra,WA-ordinary,and,"account, ECDSA and PQ",p10,19639.8,1029.43,gwei ETH,19.0782
+ethereum,pectra,WA-ordinary,or,classical path,p10,1599.25,1029.43,gwei ETH,1.55352
+ethereum,pectra,WA-ordinary,or,pq path,p10,19442.5,1029.43,gwei ETH,18.8866
 ethereum,pectra,WA-ordinary,dormant,steady state (native EOA),p10,1029.43,1029.43,gwei ETH,1
 ethereum,pectra,WA-ordinary,dormant,one-time commitment,p10,2137.89,1029.43,gwei ETH,2.07676
-ethereum,pectra,WA-ordinary,dormant,one-time migration,p10,19029,1029.43,gwei ETH,18.485
+ethereum,pectra,WA-ordinary,dormant,one-time migration,p10,19590.1,1029.43,gwei ETH,19.0299
 ethereum,glamsterdam,WA-ordinary,classical,native EOA,p10,1029.43,1029.43,gwei ETH,1
-ethereum,glamsterdam,WA-ordinary,wrapped,"account, ECDSA",p10,1233.36,1029.43,gwei ETH,1.1981
+ethereum,glamsterdam,WA-ordinary,wrapped,"account, ECDSA",p10,1579.54,1029.43,gwei ETH,1.53438
 ethereum,glamsterdam,WA-ordinary,pq,"account, PQ",p10,21258.9,1029.43,gwei ETH,20.651
 ethereum,glamsterdam,WA-ordinary,and,"account, ECDSA and PQ",p10,21462.8,1029.43,gwei ETH,20.8491
-ethereum,glamsterdam,WA-ordinary,or,classical path,p10,1233.36,1029.43,gwei ETH,1.1981
-ethereum,glamsterdam,WA-ordinary,or,pq path,p10,21258.9,1029.43,gwei ETH,20.651
+ethereum,glamsterdam,WA-ordinary,or,classical path,p10,1599.25,1029.43,gwei ETH,1.55352
+ethereum,glamsterdam,WA-ordinary,or,pq path,p10,21262,1029.43,gwei ETH,20.6541
 ethereum,glamsterdam,WA-ordinary,dormant,steady state (native EOA),p10,1029.43,1029.43,gwei ETH,1
 ethereum,glamsterdam,WA-ordinary,dormant,one-time commitment,p10,2137.89,1029.43,gwei ETH,2.07676
 ethereum,glamsterdam,WA-ordinary,dormant,one-time migration,p10,21359.3,1029.43,gwei ETH,20.7486
 ethereum,eip8311,WA-ordinary,classical,native EOA,p10,1029.43,1029.43,gwei ETH,1
-ethereum,eip8311,WA-ordinary,wrapped,"account, ECDSA",p10,1335.32,1029.43,gwei ETH,1.29714
+ethereum,eip8311,WA-ordinary,wrapped,"account, ECDSA",p10,1579.54,1029.43,gwei ETH,1.53438
 ethereum,eip8311,WA-ordinary,pq,"account, PQ",p10,31373.6,1029.43,gwei ETH,30.4766
 ethereum,eip8311,WA-ordinary,and,"account, ECDSA and PQ",p10,31679.5,1029.43,gwei ETH,30.7737
-ethereum,eip8311,WA-ordinary,or,classical path,p10,1335.32,1029.43,gwei ETH,1.29714
-ethereum,eip8311,WA-ordinary,or,pq path,p10,31373.6,1029.43,gwei ETH,30.4766
+ethereum,eip8311,WA-ordinary,or,classical path,p10,1599.25,1029.43,gwei ETH,1.55352
+ethereum,eip8311,WA-ordinary,or,pq path,p10,31378.3,1029.43,gwei ETH,30.4811
 ethereum,eip8311,WA-ordinary,dormant,steady state (native EOA),p10,1029.43,1029.43,gwei ETH,1
 ethereum,eip8311,WA-ordinary,dormant,one-time commitment,p10,2137.89,1029.43,gwei ETH,2.07676
 ethereum,eip8311,WA-ordinary,dormant,one-time migration,p10,31524.2,1029.43,gwei ETH,30.6229
 polygon,pectra,WA-ordinary,classical,native EOA,p10,5.89089e+06,5.89089e+06,gwei POL,1
-polygon,pectra,WA-ordinary,wrapped,"account, ECDSA",p10,7.02419e+06,5.89089e+06,gwei POL,1.19238
-polygon,pectra,WA-ordinary,pq,"account, PQ",p10,1.07936e+08,5.89089e+06,gwei POL,18.3225
-polygon,pectra,WA-ordinary,and,"account, ECDSA and PQ",p10,1.09069e+08,5.89089e+06,gwei POL,18.5149
-polygon,pectra,WA-ordinary,or,classical path,p10,7.02419e+06,5.89089e+06,gwei POL,1.19238
-polygon,pectra,WA-ordinary,or,pq path,p10,1.07936e+08,5.89089e+06,gwei POL,18.3225
+polygon,pectra,WA-ordinary,wrapped,"account, ECDSA",p10,9.03887e+06,5.89089e+06,gwei POL,1.53438
+polygon,pectra,WA-ordinary,pq,"account, PQ",p10,1.11146e+08,5.89089e+06,gwei POL,18.8674
+polygon,pectra,WA-ordinary,and,"account, ECDSA and PQ",p10,1.12388e+08,5.89089e+06,gwei POL,19.0782
+polygon,pectra,WA-ordinary,or,classical path,p10,9.15164e+06,5.89089e+06,gwei POL,1.55352
+polygon,pectra,WA-ordinary,or,pq path,p10,1.11259e+08,5.89089e+06,gwei POL,18.8866
 polygon,pectra,WA-ordinary,dormant,steady state (native EOA),p10,5.89089e+06,5.89089e+06,gwei POL,1
 polygon,pectra,WA-ordinary,dormant,one-time commitment,p10,1.2234e+07,5.89089e+06,gwei POL,2.07676
-polygon,pectra,WA-ordinary,dormant,one-time migration,p10,1.08893e+08,5.89089e+06,gwei POL,18.485
+polygon,pectra,WA-ordinary,dormant,one-time migration,p10,1.12103e+08,5.89089e+06,gwei POL,19.0299
 optimism,pectra,WA-ordinary,classical,native EOA,p10,0.382554,0.382554,gwei ETH,1
-optimism,pectra,WA-ordinary,wrapped,"account, ECDSA",p10,0.384057,0.382554,gwei ETH,1.00393
-optimism,pectra,WA-ordinary,pq,"account, PQ",p10,37.3175,0.382554,gwei ETH,97.5484
-optimism,pectra,WA-ordinary,and,"account, ECDSA and PQ",p10,37.6938,0.382554,gwei ETH,98.5319
-optimism,pectra,WA-ordinary,or,classical path,p10,0.384057,0.382554,gwei ETH,1.00393
-optimism,pectra,WA-ordinary,or,pq path,p10,37.3175,0.382554,gwei ETH,97.5484
+optimism,pectra,WA-ordinary,wrapped,"account, ECDSA",p10,0.386728,0.382554,gwei ETH,1.01091
+optimism,pectra,WA-ordinary,pq,"account, PQ",p10,37.3218,0.382554,gwei ETH,97.5596
+optimism,pectra,WA-ordinary,and,"account, ECDSA and PQ",p10,37.6982,0.382554,gwei ETH,98.5434
+optimism,pectra,WA-ordinary,or,classical path,p10,0.392643,0.382554,gwei ETH,1.02637
+optimism,pectra,WA-ordinary,or,pq path,p10,37.3277,0.382554,gwei ETH,97.575
 optimism,pectra,WA-ordinary,dormant,steady state (native EOA),p10,0.382554,0.382554,gwei ETH,1
 optimism,pectra,WA-ordinary,dormant,one-time commitment,p10,0.575454,0.382554,gwei ETH,1.50424
-optimism,pectra,WA-ordinary,dormant,one-time migration,p10,37.878,0.382554,gwei ETH,99.0136
+optimism,pectra,WA-ordinary,dormant,one-time migration,p10,37.8823,0.382554,gwei ETH,99.0247
 arbitrum,pectra,WA-ordinary,classical,native EOA,p10,420.18,420.18,gwei ETH,1
-arbitrum,pectra,WA-ordinary,wrapped,"account, ECDSA",p10,500.98,420.18,gwei ETH,1.1923
-arbitrum,pectra,WA-ordinary,pq,"account, PQ",p10,7713.29,420.18,gwei ETH,18.3571
-arbitrum,pectra,WA-ordinary,and,"account, ECDSA and PQ",p10,7794.27,420.18,gwei ETH,18.5498
-arbitrum,pectra,WA-ordinary,or,classical path,p10,500.98,420.18,gwei ETH,1.1923
-arbitrum,pectra,WA-ordinary,or,pq path,p10,7713.29,420.18,gwei ETH,18.3571
+arbitrum,pectra,WA-ordinary,wrapped,"account, ECDSA",p10,644.62,420.18,gwei ETH,1.53415
+arbitrum,pectra,WA-ordinary,pq,"account, PQ",p10,7942.18,420.18,gwei ETH,18.9019
+arbitrum,pectra,WA-ordinary,and,"account, ECDSA and PQ",p10,8030.88,420.18,gwei ETH,19.113
+arbitrum,pectra,WA-ordinary,or,classical path,p10,652.663,420.18,gwei ETH,1.55329
+arbitrum,pectra,WA-ordinary,or,pq path,p10,7950.22,420.18,gwei ETH,18.921
 arbitrum,pectra,WA-ordinary,dormant,steady state (native EOA),p10,420.18,420.18,gwei ETH,1
 arbitrum,pectra,WA-ordinary,dormant,one-time commitment,p10,872.509,420.18,gwei ETH,2.07651
-arbitrum,pectra,WA-ordinary,dormant,one-time migration,p10,7781.8,420.18,gwei ETH,18.5202
+arbitrum,pectra,WA-ordinary,dormant,one-time migration,p10,8010.69,420.18,gwei ETH,19.0649
 bitcoin,-,WA-high,classical,key path,p10,14.9762,14.9762,sat,1
 bitcoin,-,WA-high,classical,P2WPKH (reference),p10,14.7738,14.9762,sat,0.986486
 bitcoin,-,WA-high,wrapped,classical leaf,p10,16.2242,14.9762,sat,1.08333
@@ -261,59 +261,59 @@ bitcoin,-,WA-high,or,pq path,p10,198.165,14.9762,sat,13.232
 bitcoin,-,WA-high,dormant,before sunset (classical leaf),p10,17.3036,14.9762,sat,1.15541
 bitcoin,-,WA-high,dormant,after sunset (pq leaf),p10,198.165,14.9762,sat,13.232
 ethereum,pectra,WA-high,classical,native EOA,p10,1029.43,1029.43,gwei ETH,1
-ethereum,pectra,WA-high,wrapped,"account, ECDSA",p10,1227.48,1029.43,gwei ETH,1.19238
-ethereum,pectra,WA-high,pq,"account, PQ",p10,15741.9,1029.43,gwei ETH,15.2918
-ethereum,pectra,WA-high,and,"account, ECDSA and PQ",p10,15939.9,1029.43,gwei ETH,15.4841
-ethereum,pectra,WA-high,or,classical path,p10,1227.48,1029.43,gwei ETH,1.19238
-ethereum,pectra,WA-high,or,pq path,p10,15741.9,1029.43,gwei ETH,15.2918
+ethereum,pectra,WA-high,wrapped,"account, ECDSA",p10,1579.54,1029.43,gwei ETH,1.53438
+ethereum,pectra,WA-high,pq,"account, PQ",p10,16291.2,1029.43,gwei ETH,15.8254
+ethereum,pectra,WA-high,and,"account, ECDSA and PQ",p10,16508.1,1029.43,gwei ETH,16.0361
+ethereum,pectra,WA-high,or,classical path,p10,1599.25,1029.43,gwei ETH,1.55352
+ethereum,pectra,WA-high,or,pq path,p10,16310.9,1029.43,gwei ETH,15.8445
 ethereum,pectra,WA-high,dormant,steady state (native EOA),p10,1029.43,1029.43,gwei ETH,1
 ethereum,pectra,WA-high,dormant,one-time commitment,p10,2137.89,1029.43,gwei ETH,2.07676
-ethereum,pectra,WA-high,dormant,one-time migration,p10,15909.1,1029.43,gwei ETH,15.4542
+ethereum,pectra,WA-high,dormant,one-time migration,p10,16458.4,1029.43,gwei ETH,15.9878
 ethereum,glamsterdam,WA-high,classical,native EOA,p10,1029.43,1029.43,gwei ETH,1
-ethereum,glamsterdam,WA-high,wrapped,"account, ECDSA",p10,1233.36,1029.43,gwei ETH,1.1981
+ethereum,glamsterdam,WA-high,wrapped,"account, ECDSA",p10,1579.54,1029.43,gwei ETH,1.53438
 ethereum,glamsterdam,WA-high,pq,"account, PQ",p10,18046.3,1029.43,gwei ETH,17.5303
 ethereum,glamsterdam,WA-high,and,"account, ECDSA and PQ",p10,18250.2,1029.43,gwei ETH,17.7284
-ethereum,glamsterdam,WA-high,or,classical path,p10,1233.36,1029.43,gwei ETH,1.1981
-ethereum,glamsterdam,WA-high,or,pq path,p10,18046.3,1029.43,gwei ETH,17.5303
+ethereum,glamsterdam,WA-high,or,classical path,p10,1599.25,1029.43,gwei ETH,1.55352
+ethereum,glamsterdam,WA-high,or,pq path,p10,18049.4,1029.43,gwei ETH,17.5333
 ethereum,glamsterdam,WA-high,dormant,steady state (native EOA),p10,1029.43,1029.43,gwei ETH,1
 ethereum,glamsterdam,WA-high,dormant,one-time commitment,p10,2137.89,1029.43,gwei ETH,2.07676
 ethereum,glamsterdam,WA-high,dormant,one-time migration,p10,18146.7,1029.43,gwei ETH,17.6278
 ethereum,eip8311,WA-high,classical,native EOA,p10,1029.43,1029.43,gwei ETH,1
-ethereum,eip8311,WA-high,wrapped,"account, ECDSA",p10,1335.32,1029.43,gwei ETH,1.29714
+ethereum,eip8311,WA-high,wrapped,"account, ECDSA",p10,1579.54,1029.43,gwei ETH,1.53438
 ethereum,eip8311,WA-high,pq,"account, PQ",p10,26554.7,1029.43,gwei ETH,25.7954
 ethereum,eip8311,WA-high,and,"account, ECDSA and PQ",p10,26860.6,1029.43,gwei ETH,26.0926
-ethereum,eip8311,WA-high,or,classical path,p10,1335.32,1029.43,gwei ETH,1.29714
-ethereum,eip8311,WA-high,or,pq path,p10,26554.7,1029.43,gwei ETH,25.7954
+ethereum,eip8311,WA-high,or,classical path,p10,1599.25,1029.43,gwei ETH,1.55352
+ethereum,eip8311,WA-high,or,pq path,p10,26559.4,1029.43,gwei ETH,25.8
 ethereum,eip8311,WA-high,dormant,steady state (native EOA),p10,1029.43,1029.43,gwei ETH,1
 ethereum,eip8311,WA-high,dormant,one-time commitment,p10,2137.89,1029.43,gwei ETH,2.07676
 ethereum,eip8311,WA-high,dormant,one-time migration,p10,26705.3,1029.43,gwei ETH,25.9417
 polygon,pectra,WA-high,classical,native EOA,p10,5.89089e+06,5.89089e+06,gwei POL,1
-polygon,pectra,WA-high,wrapped,"account, ECDSA",p10,7.02419e+06,5.89089e+06,gwei POL,1.19238
-polygon,pectra,WA-high,pq,"account, PQ",p10,9.00821e+07,5.89089e+06,gwei POL,15.2918
-polygon,pectra,WA-high,and,"account, ECDSA and PQ",p10,9.12153e+07,5.89089e+06,gwei POL,15.4841
-polygon,pectra,WA-high,or,classical path,p10,7.02419e+06,5.89089e+06,gwei POL,1.19238
-polygon,pectra,WA-high,or,pq path,p10,9.00821e+07,5.89089e+06,gwei POL,15.2918
+polygon,pectra,WA-high,wrapped,"account, ECDSA",p10,9.03887e+06,5.89089e+06,gwei POL,1.53438
+polygon,pectra,WA-high,pq,"account, PQ",p10,9.32255e+07,5.89089e+06,gwei POL,15.8254
+polygon,pectra,WA-high,and,"account, ECDSA and PQ",p10,9.44671e+07,5.89089e+06,gwei POL,16.0361
+polygon,pectra,WA-high,or,classical path,p10,9.15164e+06,5.89089e+06,gwei POL,1.55352
+polygon,pectra,WA-high,or,pq path,p10,9.33383e+07,5.89089e+06,gwei POL,15.8445
 polygon,pectra,WA-high,dormant,steady state (native EOA),p10,5.89089e+06,5.89089e+06,gwei POL,1
 polygon,pectra,WA-high,dormant,one-time commitment,p10,1.2234e+07,5.89089e+06,gwei POL,2.07676
-polygon,pectra,WA-high,dormant,one-time migration,p10,9.10392e+07,5.89089e+06,gwei POL,15.4542
+polygon,pectra,WA-high,dormant,one-time migration,p10,9.41826e+07,5.89089e+06,gwei POL,15.9878
 optimism,pectra,WA-high,classical,native EOA,p10,0.382554,0.382554,gwei ETH,1
-optimism,pectra,WA-high,wrapped,"account, ECDSA",p10,0.384057,0.382554,gwei ETH,1.00393
-optimism,pectra,WA-high,pq,"account, PQ",p10,31.3902,0.382554,gwei ETH,82.0544
-optimism,pectra,WA-high,and,"account, ECDSA and PQ",p10,31.7665,0.382554,gwei ETH,83.0379
-optimism,pectra,WA-high,or,classical path,p10,0.384057,0.382554,gwei ETH,1.00393
-optimism,pectra,WA-high,or,pq path,p10,31.3902,0.382554,gwei ETH,82.0544
+optimism,pectra,WA-high,wrapped,"account, ECDSA",p10,0.386728,0.382554,gwei ETH,1.01091
+optimism,pectra,WA-high,pq,"account, PQ",p10,31.3944,0.382554,gwei ETH,82.0653
+optimism,pectra,WA-high,and,"account, ECDSA and PQ",p10,31.7708,0.382554,gwei ETH,83.0492
+optimism,pectra,WA-high,or,classical path,p10,0.392643,0.382554,gwei ETH,1.02637
+optimism,pectra,WA-high,or,pq path,p10,31.4003,0.382554,gwei ETH,82.0808
 optimism,pectra,WA-high,dormant,steady state (native EOA),p10,0.382554,0.382554,gwei ETH,1
 optimism,pectra,WA-high,dormant,one-time commitment,p10,0.575454,0.382554,gwei ETH,1.50424
-optimism,pectra,WA-high,dormant,one-time migration,p10,31.9507,0.382554,gwei ETH,83.5195
+optimism,pectra,WA-high,dormant,one-time migration,p10,31.9549,0.382554,gwei ETH,83.5304
 arbitrum,pectra,WA-high,classical,native EOA,p10,420.18,420.18,gwei ETH,1
-arbitrum,pectra,WA-high,wrapped,"account, ECDSA",p10,500.98,420.18,gwei ETH,1.1923
-arbitrum,pectra,WA-high,pq,"account, PQ",p10,6437.55,420.18,gwei ETH,15.3209
-arbitrum,pectra,WA-high,and,"account, ECDSA and PQ",p10,6518.53,420.18,gwei ETH,15.5137
-arbitrum,pectra,WA-high,or,classical path,p10,500.98,420.18,gwei ETH,1.1923
-arbitrum,pectra,WA-high,or,pq path,p10,6437.55,420.18,gwei ETH,15.3209
+arbitrum,pectra,WA-high,wrapped,"account, ECDSA",p10,644.62,420.18,gwei ETH,1.53415
+arbitrum,pectra,WA-high,pq,"account, PQ",p10,6661.67,420.18,gwei ETH,15.8543
+arbitrum,pectra,WA-high,and,"account, ECDSA and PQ",p10,6750.37,420.18,gwei ETH,16.0654
+arbitrum,pectra,WA-high,or,classical path,p10,652.663,420.18,gwei ETH,1.55329
+arbitrum,pectra,WA-high,or,pq path,p10,6669.71,420.18,gwei ETH,15.8735
 arbitrum,pectra,WA-high,dormant,steady state (native EOA),p10,420.18,420.18,gwei ETH,1
 arbitrum,pectra,WA-high,dormant,one-time commitment,p10,872.509,420.18,gwei ETH,2.07651
-arbitrum,pectra,WA-high,dormant,one-time migration,p10,6506.06,420.18,gwei ETH,15.484
+arbitrum,pectra,WA-high,dormant,one-time migration,p10,6730.18,420.18,gwei ETH,16.0174
 bitcoin,-,SLH-DSA-SHA2-128s,classical,key path,p50,57.8786,57.8786,sat,1
 bitcoin,-,SLH-DSA-SHA2-128s,classical,P2WPKH (reference),p50,57.0964,57.8786,sat,0.986486
 bitcoin,-,SLH-DSA-SHA2-128s,wrapped,classical leaf,p50,62.7018,57.8786,sat,1.08333
@@ -324,59 +324,59 @@ bitcoin,-,SLH-DSA-SHA2-128s,or,pq path,p50,1082.88,57.8786,sat,18.7095
 bitcoin,-,SLH-DSA-SHA2-128s,dormant,before sunset (classical leaf),p50,66.8732,57.8786,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128s,dormant,after sunset (pq leaf),p50,1082.88,57.8786,sat,18.7095
 ethereum,pectra,SLH-DSA-SHA2-128s,classical,native EOA,p50,3082.63,3082.63,gwei ETH,1
-ethereum,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p50,3675.67,3082.63,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p50,146847,3082.63,gwei ETH,47.6369
-ethereum,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p50,147440,3082.63,gwei ETH,47.8292
-ethereum,pectra,SLH-DSA-SHA2-128s,or,classical path,p50,3675.67,3082.63,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128s,or,pq path,p50,146847,3082.63,gwei ETH,47.6369
+ethereum,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p50,4729.93,3082.63,gwei ETH,1.53438
+ethereum,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p50,148575,3082.63,gwei ETH,48.1975
+ethereum,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p50,149225,3082.63,gwei ETH,48.4082
+ethereum,pectra,SLH-DSA-SHA2-128s,or,classical path,p50,4788.94,3082.63,gwei ETH,1.55352
+ethereum,pectra,SLH-DSA-SHA2-128s,or,pq path,p50,148634,3082.63,gwei ETH,48.2166
 ethereum,pectra,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p50,3082.63,3082.63,gwei ETH,1
 ethereum,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,p50,6401.89,3082.63,gwei ETH,2.07676
-ethereum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p50,147348,3082.63,gwei ETH,47.7993
+ethereum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p50,149076,3082.63,gwei ETH,48.3599
 ethereum,glamsterdam,SLH-DSA-SHA2-128s,classical,native EOA,p50,3082.63,3082.63,gwei ETH,1
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p50,3693.28,3082.63,gwei ETH,1.1981
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,pq,"account, PQ",p50,146847,3082.63,gwei ETH,47.6369
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p50,147440,3082.63,gwei ETH,47.8292
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,or,classical path,p50,3693.28,3082.63,gwei ETH,1.1981
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,or,pq path,p50,146847,3082.63,gwei ETH,47.6369
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p50,4729.93,3082.63,gwei ETH,1.53438
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,pq,"account, PQ",p50,148575,3082.63,gwei ETH,48.1975
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p50,149225,3082.63,gwei ETH,48.4082
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,or,classical path,p50,4788.94,3082.63,gwei ETH,1.55352
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,or,pq path,p50,148634,3082.63,gwei ETH,48.2166
 ethereum,glamsterdam,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p50,3082.63,3082.63,gwei ETH,1
 ethereum,glamsterdam,SLH-DSA-SHA2-128s,dormant,one-time commitment,p50,6401.89,3082.63,gwei ETH,2.07676
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,dormant,one-time migration,p50,147348,3082.63,gwei ETH,47.7993
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,dormant,one-time migration,p50,149076,3082.63,gwei ETH,48.3599
 ethereum,eip8311,SLH-DSA-SHA2-128s,classical,native EOA,p50,3082.63,3082.63,gwei ETH,1
-ethereum,eip8311,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p50,3998.61,3082.63,gwei ETH,1.29714
-ethereum,eip8311,SLH-DSA-SHA2-128s,pq,"account, PQ",p50,146847,3082.63,gwei ETH,47.6369
-ethereum,eip8311,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p50,147440,3082.63,gwei ETH,47.8292
-ethereum,eip8311,SLH-DSA-SHA2-128s,or,classical path,p50,3998.61,3082.63,gwei ETH,1.29714
-ethereum,eip8311,SLH-DSA-SHA2-128s,or,pq path,p50,146847,3082.63,gwei ETH,47.6369
+ethereum,eip8311,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p50,4729.93,3082.63,gwei ETH,1.53438
+ethereum,eip8311,SLH-DSA-SHA2-128s,pq,"account, PQ",p50,148575,3082.63,gwei ETH,48.1975
+ethereum,eip8311,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p50,149225,3082.63,gwei ETH,48.4082
+ethereum,eip8311,SLH-DSA-SHA2-128s,or,classical path,p50,4788.94,3082.63,gwei ETH,1.55352
+ethereum,eip8311,SLH-DSA-SHA2-128s,or,pq path,p50,148634,3082.63,gwei ETH,48.2166
 ethereum,eip8311,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p50,3082.63,3082.63,gwei ETH,1
 ethereum,eip8311,SLH-DSA-SHA2-128s,dormant,one-time commitment,p50,6401.89,3082.63,gwei ETH,2.07676
-ethereum,eip8311,SLH-DSA-SHA2-128s,dormant,one-time migration,p50,147348,3082.63,gwei ETH,47.7993
+ethereum,eip8311,SLH-DSA-SHA2-128s,dormant,one-time migration,p50,149076,3082.63,gwei ETH,48.3599
 polygon,pectra,SLH-DSA-SHA2-128s,classical,native EOA,p50,8.32125e+06,8.32125e+06,gwei POL,1
-polygon,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p50,9.9221e+06,8.32125e+06,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p50,3.96398e+08,8.32125e+06,gwei POL,47.6369
-polygon,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p50,3.97999e+08,8.32125e+06,gwei POL,47.8292
-polygon,pectra,SLH-DSA-SHA2-128s,or,classical path,p50,9.9221e+06,8.32125e+06,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128s,or,pq path,p50,3.96398e+08,8.32125e+06,gwei POL,47.6369
+polygon,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p50,1.2768e+07,8.32125e+06,gwei POL,1.53438
+polygon,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p50,4.01063e+08,8.32125e+06,gwei POL,48.1975
+polygon,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p50,4.02817e+08,8.32125e+06,gwei POL,48.4082
+polygon,pectra,SLH-DSA-SHA2-128s,or,classical path,p50,1.29273e+07,8.32125e+06,gwei POL,1.55352
+polygon,pectra,SLH-DSA-SHA2-128s,or,pq path,p50,4.01223e+08,8.32125e+06,gwei POL,48.2166
 polygon,pectra,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p50,8.32125e+06,8.32125e+06,gwei POL,1
 polygon,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,p50,1.72813e+07,8.32125e+06,gwei POL,2.07676
-polygon,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p50,3.9775e+08,8.32125e+06,gwei POL,47.7993
+polygon,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p50,4.02415e+08,8.32125e+06,gwei POL,48.3599
 optimism,pectra,SLH-DSA-SHA2-128s,classical,native EOA,p50,1.30649,1.30649,gwei ETH,1
-optimism,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p50,1.38881,1.30649,gwei ETH,1.063
-optimism,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p50,126.576,1.30649,gwei ETH,96.8818
-optimism,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p50,127.536,1.30649,gwei ETH,97.6173
-optimism,pectra,SLH-DSA-SHA2-128s,or,classical path,p50,1.38881,1.30649,gwei ETH,1.063
-optimism,pectra,SLH-DSA-SHA2-128s,or,pq path,p50,126.576,1.30649,gwei ETH,96.8818
+optimism,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p50,1.53513,1.30649,gwei ETH,1.175
+optimism,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p50,126.815,1.30649,gwei ETH,97.0653
+optimism,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p50,127.784,1.30649,gwei ETH,97.8069
+optimism,pectra,SLH-DSA-SHA2-128s,or,classical path,p50,1.55684,1.30649,gwei ETH,1.19162
+optimism,pectra,SLH-DSA-SHA2-128s,or,pq path,p50,126.837,1.30649,gwei ETH,97.0819
 optimism,pectra,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p50,1.30649,1.30649,gwei ETH,1
 optimism,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,p50,2.19975,1.30649,gwei ETH,1.68371
-optimism,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p50,127.956,1.30649,gwei ETH,97.9386
+optimism,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p50,128.196,1.30649,gwei ETH,98.1221
 arbitrum,pectra,SLH-DSA-SHA2-128s,classical,native EOA,p50,421.47,421.47,gwei ETH,1
-arbitrum,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p50,502.472,421.47,gwei ETH,1.19219
-arbitrum,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p50,20108.3,421.47,gwei ETH,47.7099
-arbitrum,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p50,20189.7,421.47,gwei ETH,47.9031
-arbitrum,pectra,SLH-DSA-SHA2-128s,or,classical path,p50,502.472,421.47,gwei ETH,1.19219
-arbitrum,pectra,SLH-DSA-SHA2-128s,or,pq path,p50,20108.3,421.47,gwei ETH,47.7099
+arbitrum,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p50,646.471,421.47,gwei ETH,1.53385
+arbitrum,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p50,20344.3,421.47,gwei ETH,48.2699
+arbitrum,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p50,20433.5,421.47,gwei ETH,48.4815
+arbitrum,pectra,SLH-DSA-SHA2-128s,or,classical path,p50,654.538,421.47,gwei ETH,1.55299
+arbitrum,pectra,SLH-DSA-SHA2-128s,or,pq path,p50,20352.4,421.47,gwei ETH,48.2891
 arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p50,421.47,421.47,gwei ETH,1
 arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,p50,875.048,421.47,gwei ETH,2.07618
-arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p50,20177.3,421.47,gwei ETH,47.8737
+arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p50,20413.4,421.47,gwei ETH,48.4337
 bitcoin,-,SLH-DSA-SHA2-128f,classical,key path,p50,57.8786,57.8786,sat,1
 bitcoin,-,SLH-DSA-SHA2-128f,classical,P2WPKH (reference),p50,57.0964,57.8786,sat,0.986486
 bitcoin,-,SLH-DSA-SHA2-128f,wrapped,classical leaf,p50,62.7018,57.8786,sat,1.08333
@@ -387,59 +387,59 @@ bitcoin,-,SLH-DSA-SHA2-128f,or,pq path,p50,2286.33,57.8786,sat,39.5023
 bitcoin,-,SLH-DSA-SHA2-128f,dormant,before sunset (classical leaf),p50,66.8732,57.8786,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128f,dormant,after sunset (pq leaf),p50,2286.33,57.8786,sat,39.5023
 ethereum,pectra,SLH-DSA-SHA2-128f,classical,native EOA,p50,3082.63,3082.63,gwei ETH,1
-ethereum,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p50,3675.67,3082.63,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p50,398601,3082.63,gwei ETH,129.305
-ethereum,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p50,399194,3082.63,gwei ETH,129.498
-ethereum,pectra,SLH-DSA-SHA2-128f,or,classical path,p50,3675.67,3082.63,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128f,or,pq path,p50,398601,3082.63,gwei ETH,129.305
+ethereum,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p50,4729.93,3082.63,gwei ETH,1.53438
+ethereum,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p50,400644,3082.63,gwei ETH,129.968
+ethereum,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p50,401294,3082.63,gwei ETH,130.179
+ethereum,pectra,SLH-DSA-SHA2-128f,or,classical path,p50,4788.94,3082.63,gwei ETH,1.55352
+ethereum,pectra,SLH-DSA-SHA2-128f,or,pq path,p50,400703,3082.63,gwei ETH,129.988
 ethereum,pectra,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p50,3082.63,3082.63,gwei ETH,1
 ethereum,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,p50,6401.89,3082.63,gwei ETH,2.07676
-ethereum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p50,399101,3082.63,gwei ETH,129.468
+ethereum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p50,401145,3082.63,gwei ETH,130.131
 ethereum,glamsterdam,SLH-DSA-SHA2-128f,classical,native EOA,p50,3082.63,3082.63,gwei ETH,1
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p50,3693.28,3082.63,gwei ETH,1.1981
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,pq,"account, PQ",p50,398601,3082.63,gwei ETH,129.305
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p50,399194,3082.63,gwei ETH,129.498
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,or,classical path,p50,3693.28,3082.63,gwei ETH,1.1981
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,or,pq path,p50,398601,3082.63,gwei ETH,129.305
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p50,4729.93,3082.63,gwei ETH,1.53438
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,pq,"account, PQ",p50,400644,3082.63,gwei ETH,129.968
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p50,401294,3082.63,gwei ETH,130.179
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,or,classical path,p50,4788.94,3082.63,gwei ETH,1.55352
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,or,pq path,p50,400703,3082.63,gwei ETH,129.988
 ethereum,glamsterdam,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p50,3082.63,3082.63,gwei ETH,1
 ethereum,glamsterdam,SLH-DSA-SHA2-128f,dormant,one-time commitment,p50,6401.89,3082.63,gwei ETH,2.07676
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,dormant,one-time migration,p50,399101,3082.63,gwei ETH,129.468
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,dormant,one-time migration,p50,401145,3082.63,gwei ETH,130.131
 ethereum,eip8311,SLH-DSA-SHA2-128f,classical,native EOA,p50,3082.63,3082.63,gwei ETH,1
-ethereum,eip8311,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p50,3998.61,3082.63,gwei ETH,1.29714
-ethereum,eip8311,SLH-DSA-SHA2-128f,pq,"account, PQ",p50,398601,3082.63,gwei ETH,129.305
-ethereum,eip8311,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p50,399194,3082.63,gwei ETH,129.498
-ethereum,eip8311,SLH-DSA-SHA2-128f,or,classical path,p50,3998.61,3082.63,gwei ETH,1.29714
-ethereum,eip8311,SLH-DSA-SHA2-128f,or,pq path,p50,398601,3082.63,gwei ETH,129.305
+ethereum,eip8311,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p50,4729.93,3082.63,gwei ETH,1.53438
+ethereum,eip8311,SLH-DSA-SHA2-128f,pq,"account, PQ",p50,400644,3082.63,gwei ETH,129.968
+ethereum,eip8311,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p50,401294,3082.63,gwei ETH,130.179
+ethereum,eip8311,SLH-DSA-SHA2-128f,or,classical path,p50,4788.94,3082.63,gwei ETH,1.55352
+ethereum,eip8311,SLH-DSA-SHA2-128f,or,pq path,p50,400703,3082.63,gwei ETH,129.988
 ethereum,eip8311,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p50,3082.63,3082.63,gwei ETH,1
 ethereum,eip8311,SLH-DSA-SHA2-128f,dormant,one-time commitment,p50,6401.89,3082.63,gwei ETH,2.07676
-ethereum,eip8311,SLH-DSA-SHA2-128f,dormant,one-time migration,p50,399101,3082.63,gwei ETH,129.468
+ethereum,eip8311,SLH-DSA-SHA2-128f,dormant,one-time migration,p50,401145,3082.63,gwei ETH,130.131
 polygon,pectra,SLH-DSA-SHA2-128f,classical,native EOA,p50,8.32125e+06,8.32125e+06,gwei POL,1
-polygon,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p50,9.9221e+06,8.32125e+06,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p50,1.07598e+09,8.32125e+06,gwei POL,129.305
-polygon,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p50,1.07758e+09,8.32125e+06,gwei POL,129.498
-polygon,pectra,SLH-DSA-SHA2-128f,or,classical path,p50,9.9221e+06,8.32125e+06,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128f,or,pq path,p50,1.07598e+09,8.32125e+06,gwei POL,129.305
+polygon,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p50,1.2768e+07,8.32125e+06,gwei POL,1.53438
+polygon,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p50,1.0815e+09,8.32125e+06,gwei POL,129.968
+polygon,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p50,1.08325e+09,8.32125e+06,gwei POL,130.179
+polygon,pectra,SLH-DSA-SHA2-128f,or,classical path,p50,1.29273e+07,8.32125e+06,gwei POL,1.55352
+polygon,pectra,SLH-DSA-SHA2-128f,or,pq path,p50,1.08166e+09,8.32125e+06,gwei POL,129.988
 polygon,pectra,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p50,8.32125e+06,8.32125e+06,gwei POL,1
 polygon,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,p50,1.72813e+07,8.32125e+06,gwei POL,2.07676
-polygon,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p50,1.07734e+09,8.32125e+06,gwei POL,129.468
+polygon,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p50,1.08285e+09,8.32125e+06,gwei POL,130.131
 optimism,pectra,SLH-DSA-SHA2-128f,classical,native EOA,p50,1.30649,1.30649,gwei ETH,1
-optimism,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p50,1.38881,1.30649,gwei ETH,1.063
-optimism,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p50,286.312,1.30649,gwei ETH,219.145
-optimism,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p50,287.273,1.30649,gwei ETH,219.88
-optimism,pectra,SLH-DSA-SHA2-128f,or,classical path,p50,1.38881,1.30649,gwei ETH,1.063
-optimism,pectra,SLH-DSA-SHA2-128f,or,pq path,p50,286.312,1.30649,gwei ETH,219.145
+optimism,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p50,1.53513,1.30649,gwei ETH,1.175
+optimism,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p50,286.595,1.30649,gwei ETH,219.362
+optimism,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p50,287.564,1.30649,gwei ETH,220.104
+optimism,pectra,SLH-DSA-SHA2-128f,or,classical path,p50,1.55684,1.30649,gwei ETH,1.19162
+optimism,pectra,SLH-DSA-SHA2-128f,or,pq path,p50,286.617,1.30649,gwei ETH,219.379
 optimism,pectra,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p50,1.30649,1.30649,gwei ETH,1
 optimism,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,p50,2.19975,1.30649,gwei ETH,1.68371
-optimism,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p50,287.692,1.30649,gwei ETH,220.202
+optimism,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p50,287.976,1.30649,gwei ETH,220.419
 arbitrum,pectra,SLH-DSA-SHA2-128f,classical,native EOA,p50,421.47,421.47,gwei ETH,1
-arbitrum,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p50,502.472,421.47,gwei ETH,1.19219
-arbitrum,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p50,54554.5,421.47,gwei ETH,129.439
-arbitrum,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p50,54636,421.47,gwei ETH,129.632
-arbitrum,pectra,SLH-DSA-SHA2-128f,or,classical path,p50,502.472,421.47,gwei ETH,1.19219
-arbitrum,pectra,SLH-DSA-SHA2-128f,or,pq path,p50,54554.5,421.47,gwei ETH,129.439
+arbitrum,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p50,646.471,421.47,gwei ETH,1.53385
+arbitrum,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p50,54833.7,421.47,gwei ETH,130.101
+arbitrum,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p50,54922.9,421.47,gwei ETH,130.313
+arbitrum,pectra,SLH-DSA-SHA2-128f,or,classical path,p50,654.538,421.47,gwei ETH,1.55299
+arbitrum,pectra,SLH-DSA-SHA2-128f,or,pq path,p50,54841.8,421.47,gwei ETH,130.12
 arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p50,421.47,421.47,gwei ETH,1
 arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,p50,875.048,421.47,gwei ETH,2.07618
-arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p50,54623.6,421.47,gwei ETH,129.602
+arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p50,54902.7,421.47,gwei ETH,130.265
 bitcoin,-,SLH-DSA-SHA2-128-24,classical,key path,p50,57.8786,57.8786,sat,1
 bitcoin,-,SLH-DSA-SHA2-128-24,classical,P2WPKH (reference),p50,57.0964,57.8786,sat,0.986486
 bitcoin,-,SLH-DSA-SHA2-128-24,wrapped,classical leaf,p50,62.7018,57.8786,sat,1.08333
@@ -450,59 +450,59 @@ bitcoin,-,SLH-DSA-SHA2-128-24,or,pq path,p50,561.448,57.8786,sat,9.70045
 bitcoin,-,SLH-DSA-SHA2-128-24,dormant,before sunset (classical leaf),p50,66.8732,57.8786,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128-24,dormant,after sunset (pq leaf),p50,561.448,57.8786,sat,9.70045
 ethereum,pectra,SLH-DSA-SHA2-128-24,classical,native EOA,p50,3082.63,3082.63,gwei ETH,1
-ethereum,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p50,3675.67,3082.63,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p50,34599.2,3082.63,gwei ETH,11.2239
-ethereum,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p50,35192.2,3082.63,gwei ETH,11.4163
-ethereum,pectra,SLH-DSA-SHA2-128-24,or,classical path,p50,3675.67,3082.63,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128-24,or,pq path,p50,34599.2,3082.63,gwei ETH,11.2239
+ethereum,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p50,4729.93,3082.63,gwei ETH,1.53438
+ethereum,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p50,36190.5,3082.63,gwei ETH,11.7401
+ethereum,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p50,36840.2,3082.63,gwei ETH,11.9509
+ethereum,pectra,SLH-DSA-SHA2-128-24,or,classical path,p50,4788.94,3082.63,gwei ETH,1.55352
+ethereum,pectra,SLH-DSA-SHA2-128-24,or,pq path,p50,36249.5,3082.63,gwei ETH,11.7593
 ethereum,pectra,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p50,3082.63,3082.63,gwei ETH,1
 ethereum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p50,6401.89,3082.63,gwei ETH,2.07676
-ethereum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p50,35100,3082.63,gwei ETH,11.3864
+ethereum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p50,36691.3,3082.63,gwei ETH,11.9026
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,classical,native EOA,p50,3082.63,3082.63,gwei ETH,1
-ethereum,glamsterdam,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p50,3693.28,3082.63,gwei ETH,1.1981
+ethereum,glamsterdam,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p50,4729.93,3082.63,gwei ETH,1.53438
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,pq,"account, PQ",p50,39308.5,3082.63,gwei ETH,12.7516
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p50,39919.2,3082.63,gwei ETH,12.9497
-ethereum,glamsterdam,SLH-DSA-SHA2-128-24,or,classical path,p50,3693.28,3082.63,gwei ETH,1.1981
-ethereum,glamsterdam,SLH-DSA-SHA2-128-24,or,pq path,p50,39308.5,3082.63,gwei ETH,12.7516
+ethereum,glamsterdam,SLH-DSA-SHA2-128-24,or,classical path,p50,4788.94,3082.63,gwei ETH,1.55352
+ethereum,glamsterdam,SLH-DSA-SHA2-128-24,or,pq path,p50,39317.9,3082.63,gwei ETH,12.7547
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p50,3082.63,3082.63,gwei ETH,1
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p50,6401.89,3082.63,gwei ETH,2.07676
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,dormant,one-time migration,p50,39609.1,3082.63,gwei ETH,12.8491
 ethereum,eip8311,SLH-DSA-SHA2-128-24,classical,native EOA,p50,3082.63,3082.63,gwei ETH,1
-ethereum,eip8311,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p50,3998.61,3082.63,gwei ETH,1.29714
+ethereum,eip8311,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p50,4729.93,3082.63,gwei ETH,1.53438
 ethereum,eip8311,SLH-DSA-SHA2-128-24,pq,"account, PQ",p50,57421.5,3082.63,gwei ETH,18.6274
 ethereum,eip8311,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p50,58337.4,3082.63,gwei ETH,18.9246
-ethereum,eip8311,SLH-DSA-SHA2-128-24,or,classical path,p50,3998.61,3082.63,gwei ETH,1.29714
-ethereum,eip8311,SLH-DSA-SHA2-128-24,or,pq path,p50,57421.5,3082.63,gwei ETH,18.6274
+ethereum,eip8311,SLH-DSA-SHA2-128-24,or,classical path,p50,4788.94,3082.63,gwei ETH,1.55352
+ethereum,eip8311,SLH-DSA-SHA2-128-24,or,pq path,p50,57435.5,3082.63,gwei ETH,18.632
 ethereum,eip8311,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p50,3082.63,3082.63,gwei ETH,1
 ethereum,eip8311,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p50,6401.89,3082.63,gwei ETH,2.07676
 ethereum,eip8311,SLH-DSA-SHA2-128-24,dormant,one-time migration,p50,57872.4,3082.63,gwei ETH,18.7737
 polygon,pectra,SLH-DSA-SHA2-128-24,classical,native EOA,p50,8.32125e+06,8.32125e+06,gwei POL,1
-polygon,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p50,9.9221e+06,8.32125e+06,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p50,9.33971e+07,8.32125e+06,gwei POL,11.2239
-polygon,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p50,9.4998e+07,8.32125e+06,gwei POL,11.4163
-polygon,pectra,SLH-DSA-SHA2-128-24,or,classical path,p50,9.9221e+06,8.32125e+06,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128-24,or,pq path,p50,9.33971e+07,8.32125e+06,gwei POL,11.2239
+polygon,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p50,1.2768e+07,8.32125e+06,gwei POL,1.53438
+polygon,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p50,9.76926e+07,8.32125e+06,gwei POL,11.7401
+polygon,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p50,9.94465e+07,8.32125e+06,gwei POL,11.9509
+polygon,pectra,SLH-DSA-SHA2-128-24,or,classical path,p50,1.29273e+07,8.32125e+06,gwei POL,1.55352
+polygon,pectra,SLH-DSA-SHA2-128-24,or,pq path,p50,9.78519e+07,8.32125e+06,gwei POL,11.7593
 polygon,pectra,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p50,8.32125e+06,8.32125e+06,gwei POL,1
 polygon,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p50,1.72813e+07,8.32125e+06,gwei POL,2.07676
-polygon,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p50,9.47491e+07,8.32125e+06,gwei POL,11.3864
+polygon,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p50,9.90447e+07,8.32125e+06,gwei POL,11.9026
 optimism,pectra,SLH-DSA-SHA2-128-24,classical,native EOA,p50,1.30649,1.30649,gwei ETH,1
-optimism,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p50,1.38881,1.30649,gwei ETH,1.063
-optimism,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p50,56.9259,1.30649,gwei ETH,43.5715
-optimism,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p50,57.8868,1.30649,gwei ETH,44.307
-optimism,pectra,SLH-DSA-SHA2-128-24,or,classical path,p50,1.38881,1.30649,gwei ETH,1.063
-optimism,pectra,SLH-DSA-SHA2-128-24,or,pq path,p50,56.9259,1.30649,gwei ETH,43.5715
+optimism,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p50,1.53513,1.30649,gwei ETH,1.175
+optimism,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p50,57.1467,1.30649,gwei ETH,43.7405
+optimism,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p50,58.1156,1.30649,gwei ETH,44.482
+optimism,pectra,SLH-DSA-SHA2-128-24,or,classical path,p50,1.55684,1.30649,gwei ETH,1.19162
+optimism,pectra,SLH-DSA-SHA2-128-24,or,pq path,p50,57.1685,1.30649,gwei ETH,43.7571
 optimism,pectra,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p50,1.30649,1.30649,gwei ETH,1
 optimism,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p50,2.19975,1.30649,gwei ETH,1.68371
-optimism,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p50,58.3066,1.30649,gwei ETH,44.6283
+optimism,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p50,58.5275,1.30649,gwei ETH,44.7973
 arbitrum,pectra,SLH-DSA-SHA2-128-24,classical,native EOA,p50,421.47,421.47,gwei ETH,1
-arbitrum,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p50,502.472,421.47,gwei ETH,1.19219
-arbitrum,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p50,4750.77,421.47,gwei ETH,11.2719
-arbitrum,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p50,4832.19,421.47,gwei ETH,11.4651
-arbitrum,pectra,SLH-DSA-SHA2-128-24,or,classical path,p50,502.472,421.47,gwei ETH,1.19219
-arbitrum,pectra,SLH-DSA-SHA2-128-24,or,pq path,p50,4750.77,421.47,gwei ETH,11.2719
+arbitrum,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p50,646.471,421.47,gwei ETH,1.53385
+arbitrum,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p50,4968.12,421.47,gwei ETH,11.7876
+arbitrum,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p50,5057.28,421.47,gwei ETH,11.9991
+arbitrum,pectra,SLH-DSA-SHA2-128-24,or,classical path,p50,654.538,421.47,gwei ETH,1.55299
+arbitrum,pectra,SLH-DSA-SHA2-128-24,or,pq path,p50,4976.18,421.47,gwei ETH,11.8067
 arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p50,421.47,421.47,gwei ETH,1
 arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p50,875.048,421.47,gwei ETH,2.07618
-arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p50,4819.81,421.47,gwei ETH,11.4357
+arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p50,5037.16,421.47,gwei ETH,11.9514
 bitcoin,-,WA-ordinary,classical,key path,p50,57.8786,57.8786,sat,1
 bitcoin,-,WA-ordinary,classical,P2WPKH (reference),p50,57.0964,57.8786,sat,0.986486
 bitcoin,-,WA-ordinary,wrapped,classical leaf,p50,62.7018,57.8786,sat,1.08333
@@ -513,59 +513,59 @@ bitcoin,-,WA-ordinary,or,pq path,p50,899.334,57.8786,sat,15.5383
 bitcoin,-,WA-ordinary,dormant,before sunset (classical leaf),p50,66.8732,57.8786,sat,1.15541
 bitcoin,-,WA-ordinary,dormant,after sunset (pq leaf),p50,899.334,57.8786,sat,15.5383
 ethereum,pectra,WA-ordinary,classical,native EOA,p50,3082.63,3082.63,gwei ETH,1
-ethereum,pectra,WA-ordinary,wrapped,"account, ECDSA",p50,3675.67,3082.63,gwei ETH,1.19238
-ethereum,pectra,WA-ordinary,pq,"account, PQ",p50,56481.4,3082.63,gwei ETH,18.3225
-ethereum,pectra,WA-ordinary,and,"account, ECDSA and PQ",p50,57074.4,3082.63,gwei ETH,18.5149
-ethereum,pectra,WA-ordinary,or,classical path,p50,3675.67,3082.63,gwei ETH,1.19238
-ethereum,pectra,WA-ordinary,or,pq path,p50,56481.4,3082.63,gwei ETH,18.3225
+ethereum,pectra,WA-ordinary,wrapped,"account, ECDSA",p50,4729.93,3082.63,gwei ETH,1.53438
+ethereum,pectra,WA-ordinary,pq,"account, PQ",p50,58161.3,3082.63,gwei ETH,18.8674
+ethereum,pectra,WA-ordinary,and,"account, ECDSA and PQ",p50,58811,3082.63,gwei ETH,19.0782
+ethereum,pectra,WA-ordinary,or,classical path,p50,4788.94,3082.63,gwei ETH,1.55352
+ethereum,pectra,WA-ordinary,or,pq path,p50,58220.4,3082.63,gwei ETH,18.8866
 ethereum,pectra,WA-ordinary,dormant,steady state (native EOA),p50,3082.63,3082.63,gwei ETH,1
 ethereum,pectra,WA-ordinary,dormant,one-time commitment,p50,6401.89,3082.63,gwei ETH,2.07676
-ethereum,pectra,WA-ordinary,dormant,one-time migration,p50,56982.3,3082.63,gwei ETH,18.485
+ethereum,pectra,WA-ordinary,dormant,one-time migration,p50,58662.2,3082.63,gwei ETH,19.0299
 ethereum,glamsterdam,WA-ordinary,classical,native EOA,p50,3082.63,3082.63,gwei ETH,1
-ethereum,glamsterdam,WA-ordinary,wrapped,"account, ECDSA",p50,3693.28,3082.63,gwei ETH,1.1981
+ethereum,glamsterdam,WA-ordinary,wrapped,"account, ECDSA",p50,4729.93,3082.63,gwei ETH,1.53438
 ethereum,glamsterdam,WA-ordinary,pq,"account, PQ",p50,63659.5,3082.63,gwei ETH,20.651
 ethereum,glamsterdam,WA-ordinary,and,"account, ECDSA and PQ",p50,64270.2,3082.63,gwei ETH,20.8491
-ethereum,glamsterdam,WA-ordinary,or,classical path,p50,3693.28,3082.63,gwei ETH,1.1981
-ethereum,glamsterdam,WA-ordinary,or,pq path,p50,63659.5,3082.63,gwei ETH,20.651
+ethereum,glamsterdam,WA-ordinary,or,classical path,p50,4788.94,3082.63,gwei ETH,1.55352
+ethereum,glamsterdam,WA-ordinary,or,pq path,p50,63668.9,3082.63,gwei ETH,20.6541
 ethereum,glamsterdam,WA-ordinary,dormant,steady state (native EOA),p50,3082.63,3082.63,gwei ETH,1
 ethereum,glamsterdam,WA-ordinary,dormant,one-time commitment,p50,6401.89,3082.63,gwei ETH,2.07676
 ethereum,glamsterdam,WA-ordinary,dormant,one-time migration,p50,63960.2,3082.63,gwei ETH,20.7486
 ethereum,eip8311,WA-ordinary,classical,native EOA,p50,3082.63,3082.63,gwei ETH,1
-ethereum,eip8311,WA-ordinary,wrapped,"account, ECDSA",p50,3998.61,3082.63,gwei ETH,1.29714
+ethereum,eip8311,WA-ordinary,wrapped,"account, ECDSA",p50,4729.93,3082.63,gwei ETH,1.53438
 ethereum,eip8311,WA-ordinary,pq,"account, PQ",p50,93948,3082.63,gwei ETH,30.4766
 ethereum,eip8311,WA-ordinary,and,"account, ECDSA and PQ",p50,94864,3082.63,gwei ETH,30.7737
-ethereum,eip8311,WA-ordinary,or,classical path,p50,3998.61,3082.63,gwei ETH,1.29714
-ethereum,eip8311,WA-ordinary,or,pq path,p50,93948,3082.63,gwei ETH,30.4766
+ethereum,eip8311,WA-ordinary,or,classical path,p50,4788.94,3082.63,gwei ETH,1.55352
+ethereum,eip8311,WA-ordinary,or,pq path,p50,93962.1,3082.63,gwei ETH,30.4811
 ethereum,eip8311,WA-ordinary,dormant,steady state (native EOA),p50,3082.63,3082.63,gwei ETH,1
 ethereum,eip8311,WA-ordinary,dormant,one-time commitment,p50,6401.89,3082.63,gwei ETH,2.07676
 ethereum,eip8311,WA-ordinary,dormant,one-time migration,p50,94398.9,3082.63,gwei ETH,30.6229
 polygon,pectra,WA-ordinary,classical,native EOA,p50,8.32125e+06,8.32125e+06,gwei POL,1
-polygon,pectra,WA-ordinary,wrapped,"account, ECDSA",p50,9.9221e+06,8.32125e+06,gwei POL,1.19238
-polygon,pectra,WA-ordinary,pq,"account, PQ",p50,1.52466e+08,8.32125e+06,gwei POL,18.3225
-polygon,pectra,WA-ordinary,and,"account, ECDSA and PQ",p50,1.54067e+08,8.32125e+06,gwei POL,18.5149
-polygon,pectra,WA-ordinary,or,classical path,p50,9.9221e+06,8.32125e+06,gwei POL,1.19238
-polygon,pectra,WA-ordinary,or,pq path,p50,1.52466e+08,8.32125e+06,gwei POL,18.3225
+polygon,pectra,WA-ordinary,wrapped,"account, ECDSA",p50,1.2768e+07,8.32125e+06,gwei POL,1.53438
+polygon,pectra,WA-ordinary,pq,"account, PQ",p50,1.57001e+08,8.32125e+06,gwei POL,18.8674
+polygon,pectra,WA-ordinary,and,"account, ECDSA and PQ",p50,1.58755e+08,8.32125e+06,gwei POL,19.0782
+polygon,pectra,WA-ordinary,or,classical path,p50,1.29273e+07,8.32125e+06,gwei POL,1.55352
+polygon,pectra,WA-ordinary,or,pq path,p50,1.5716e+08,8.32125e+06,gwei POL,18.8866
 polygon,pectra,WA-ordinary,dormant,steady state (native EOA),p50,8.32125e+06,8.32125e+06,gwei POL,1
 polygon,pectra,WA-ordinary,dormant,one-time commitment,p50,1.72813e+07,8.32125e+06,gwei POL,2.07676
-polygon,pectra,WA-ordinary,dormant,one-time migration,p50,1.53818e+08,8.32125e+06,gwei POL,18.485
+polygon,pectra,WA-ordinary,dormant,one-time migration,p50,1.58353e+08,8.32125e+06,gwei POL,19.0299
 optimism,pectra,WA-ordinary,classical,native EOA,p50,1.30649,1.30649,gwei ETH,1
-optimism,pectra,WA-ordinary,wrapped,"account, ECDSA",p50,1.38881,1.30649,gwei ETH,1.063
-optimism,pectra,WA-ordinary,pq,"account, PQ",p50,95.0005,1.30649,gwei ETH,72.714
-optimism,pectra,WA-ordinary,and,"account, ECDSA and PQ",p50,95.9615,1.30649,gwei ETH,73.4496
-optimism,pectra,WA-ordinary,or,classical path,p50,1.38881,1.30649,gwei ETH,1.063
-optimism,pectra,WA-ordinary,or,pq path,p50,95.0005,1.30649,gwei ETH,72.714
+optimism,pectra,WA-ordinary,wrapped,"account, ECDSA",p50,1.53513,1.30649,gwei ETH,1.175
+optimism,pectra,WA-ordinary,pq,"account, PQ",p50,95.2337,1.30649,gwei ETH,72.8925
+optimism,pectra,WA-ordinary,and,"account, ECDSA and PQ",p50,96.2025,1.30649,gwei ETH,73.634
+optimism,pectra,WA-ordinary,or,classical path,p50,1.55684,1.30649,gwei ETH,1.19162
+optimism,pectra,WA-ordinary,or,pq path,p50,95.2554,1.30649,gwei ETH,72.9091
 optimism,pectra,WA-ordinary,dormant,steady state (native EOA),p50,1.30649,1.30649,gwei ETH,1
 optimism,pectra,WA-ordinary,dormant,one-time commitment,p50,2.19975,1.30649,gwei ETH,1.68371
-optimism,pectra,WA-ordinary,dormant,one-time migration,p50,96.3812,1.30649,gwei ETH,73.7709
+optimism,pectra,WA-ordinary,dormant,one-time migration,p50,96.6144,1.30649,gwei ETH,73.9493
 arbitrum,pectra,WA-ordinary,classical,native EOA,p50,421.47,421.47,gwei ETH,1
-arbitrum,pectra,WA-ordinary,wrapped,"account, ECDSA",p50,502.472,421.47,gwei ETH,1.19219
-arbitrum,pectra,WA-ordinary,pq,"account, PQ",p50,7756.37,421.47,gwei ETH,18.4031
-arbitrum,pectra,WA-ordinary,and,"account, ECDSA and PQ",p50,7837.8,421.47,gwei ETH,18.5963
-arbitrum,pectra,WA-ordinary,or,classical path,p50,502.472,421.47,gwei ETH,1.19219
-arbitrum,pectra,WA-ordinary,or,pq path,p50,7756.37,421.47,gwei ETH,18.4031
+arbitrum,pectra,WA-ordinary,wrapped,"account, ECDSA",p50,646.471,421.47,gwei ETH,1.53385
+arbitrum,pectra,WA-ordinary,pq,"account, PQ",p50,7985.83,421.47,gwei ETH,18.9476
+arbitrum,pectra,WA-ordinary,and,"account, ECDSA and PQ",p50,8074.99,421.47,gwei ETH,19.1591
+arbitrum,pectra,WA-ordinary,or,classical path,p50,654.538,421.47,gwei ETH,1.55299
+arbitrum,pectra,WA-ordinary,or,pq path,p50,7993.9,421.47,gwei ETH,18.9667
 arbitrum,pectra,WA-ordinary,dormant,steady state (native EOA),p50,421.47,421.47,gwei ETH,1
 arbitrum,pectra,WA-ordinary,dormant,one-time commitment,p50,875.048,421.47,gwei ETH,2.07618
-arbitrum,pectra,WA-ordinary,dormant,one-time migration,p50,7825.41,421.47,gwei ETH,18.5669
+arbitrum,pectra,WA-ordinary,dormant,one-time migration,p50,8054.87,421.47,gwei ETH,19.1114
 bitcoin,-,WA-high,classical,key path,p50,57.8786,57.8786,sat,1
 bitcoin,-,WA-high,classical,P2WPKH (reference),p50,57.0964,57.8786,sat,0.986486
 bitcoin,-,WA-high,wrapped,classical leaf,p50,62.7018,57.8786,sat,1.08333
@@ -576,59 +576,59 @@ bitcoin,-,WA-high,or,pq path,p50,765.848,57.8786,sat,13.232
 bitcoin,-,WA-high,dormant,before sunset (classical leaf),p50,66.8732,57.8786,sat,1.15541
 bitcoin,-,WA-high,dormant,after sunset (pq leaf),p50,765.848,57.8786,sat,13.232
 ethereum,pectra,WA-high,classical,native EOA,p50,3082.63,3082.63,gwei ETH,1
-ethereum,pectra,WA-high,wrapped,"account, ECDSA",p50,3675.67,3082.63,gwei ETH,1.19238
-ethereum,pectra,WA-high,pq,"account, PQ",p50,47138.8,3082.63,gwei ETH,15.2918
-ethereum,pectra,WA-high,and,"account, ECDSA and PQ",p50,47731.8,3082.63,gwei ETH,15.4841
-ethereum,pectra,WA-high,or,classical path,p50,3675.67,3082.63,gwei ETH,1.19238
-ethereum,pectra,WA-high,or,pq path,p50,47138.8,3082.63,gwei ETH,15.2918
+ethereum,pectra,WA-high,wrapped,"account, ECDSA",p50,4729.93,3082.63,gwei ETH,1.53438
+ethereum,pectra,WA-high,pq,"account, PQ",p50,48783.7,3082.63,gwei ETH,15.8254
+ethereum,pectra,WA-high,and,"account, ECDSA and PQ",p50,49433.4,3082.63,gwei ETH,16.0361
+ethereum,pectra,WA-high,or,classical path,p50,4788.94,3082.63,gwei ETH,1.55352
+ethereum,pectra,WA-high,or,pq path,p50,48842.7,3082.63,gwei ETH,15.8445
 ethereum,pectra,WA-high,dormant,steady state (native EOA),p50,3082.63,3082.63,gwei ETH,1
 ethereum,pectra,WA-high,dormant,one-time commitment,p50,6401.89,3082.63,gwei ETH,2.07676
-ethereum,pectra,WA-high,dormant,one-time migration,p50,47639.7,3082.63,gwei ETH,15.4542
+ethereum,pectra,WA-high,dormant,one-time migration,p50,49284.6,3082.63,gwei ETH,15.9878
 ethereum,glamsterdam,WA-high,classical,native EOA,p50,3082.63,3082.63,gwei ETH,1
-ethereum,glamsterdam,WA-high,wrapped,"account, ECDSA",p50,3693.28,3082.63,gwei ETH,1.1981
+ethereum,glamsterdam,WA-high,wrapped,"account, ECDSA",p50,4729.93,3082.63,gwei ETH,1.53438
 ethereum,glamsterdam,WA-high,pq,"account, PQ",p50,54039.4,3082.63,gwei ETH,17.5303
 ethereum,glamsterdam,WA-high,and,"account, ECDSA and PQ",p50,54650,3082.63,gwei ETH,17.7284
-ethereum,glamsterdam,WA-high,or,classical path,p50,3693.28,3082.63,gwei ETH,1.1981
-ethereum,glamsterdam,WA-high,or,pq path,p50,54039.4,3082.63,gwei ETH,17.5303
+ethereum,glamsterdam,WA-high,or,classical path,p50,4788.94,3082.63,gwei ETH,1.55352
+ethereum,glamsterdam,WA-high,or,pq path,p50,54048.8,3082.63,gwei ETH,17.5333
 ethereum,glamsterdam,WA-high,dormant,steady state (native EOA),p50,3082.63,3082.63,gwei ETH,1
 ethereum,glamsterdam,WA-high,dormant,one-time commitment,p50,6401.89,3082.63,gwei ETH,2.07676
 ethereum,glamsterdam,WA-high,dormant,one-time migration,p50,54340,3082.63,gwei ETH,17.6278
 ethereum,eip8311,WA-high,classical,native EOA,p50,3082.63,3082.63,gwei ETH,1
-ethereum,eip8311,WA-high,wrapped,"account, ECDSA",p50,3998.61,3082.63,gwei ETH,1.29714
+ethereum,eip8311,WA-high,wrapped,"account, ECDSA",p50,4729.93,3082.63,gwei ETH,1.53438
 ethereum,eip8311,WA-high,pq,"account, PQ",p50,79517.7,3082.63,gwei ETH,25.7954
 ethereum,eip8311,WA-high,and,"account, ECDSA and PQ",p50,80433.7,3082.63,gwei ETH,26.0926
-ethereum,eip8311,WA-high,or,classical path,p50,3998.61,3082.63,gwei ETH,1.29714
-ethereum,eip8311,WA-high,or,pq path,p50,79517.7,3082.63,gwei ETH,25.7954
+ethereum,eip8311,WA-high,or,classical path,p50,4788.94,3082.63,gwei ETH,1.55352
+ethereum,eip8311,WA-high,or,pq path,p50,79531.8,3082.63,gwei ETH,25.8
 ethereum,eip8311,WA-high,dormant,steady state (native EOA),p50,3082.63,3082.63,gwei ETH,1
 ethereum,eip8311,WA-high,dormant,one-time commitment,p50,6401.89,3082.63,gwei ETH,2.07676
 ethereum,eip8311,WA-high,dormant,one-time migration,p50,79968.7,3082.63,gwei ETH,25.9417
 polygon,pectra,WA-high,classical,native EOA,p50,8.32125e+06,8.32125e+06,gwei POL,1
-polygon,pectra,WA-high,wrapped,"account, ECDSA",p50,9.9221e+06,8.32125e+06,gwei POL,1.19238
-polygon,pectra,WA-high,pq,"account, PQ",p50,1.27247e+08,8.32125e+06,gwei POL,15.2918
-polygon,pectra,WA-high,and,"account, ECDSA and PQ",p50,1.28847e+08,8.32125e+06,gwei POL,15.4841
-polygon,pectra,WA-high,or,classical path,p50,9.9221e+06,8.32125e+06,gwei POL,1.19238
-polygon,pectra,WA-high,or,pq path,p50,1.27247e+08,8.32125e+06,gwei POL,15.2918
+polygon,pectra,WA-high,wrapped,"account, ECDSA",p50,1.2768e+07,8.32125e+06,gwei POL,1.53438
+polygon,pectra,WA-high,pq,"account, PQ",p50,1.31687e+08,8.32125e+06,gwei POL,15.8254
+polygon,pectra,WA-high,and,"account, ECDSA and PQ",p50,1.33441e+08,8.32125e+06,gwei POL,16.0361
+polygon,pectra,WA-high,or,classical path,p50,1.29273e+07,8.32125e+06,gwei POL,1.55352
+polygon,pectra,WA-high,or,pq path,p50,1.31846e+08,8.32125e+06,gwei POL,15.8445
 polygon,pectra,WA-high,dormant,steady state (native EOA),p50,8.32125e+06,8.32125e+06,gwei POL,1
 polygon,pectra,WA-high,dormant,one-time commitment,p50,1.72813e+07,8.32125e+06,gwei POL,2.07676
-polygon,pectra,WA-high,dormant,one-time migration,p50,1.28599e+08,8.32125e+06,gwei POL,15.4542
+polygon,pectra,WA-high,dormant,one-time migration,p50,1.33039e+08,8.32125e+06,gwei POL,15.9878
 optimism,pectra,WA-high,classical,native EOA,p50,1.30649,1.30649,gwei ETH,1
-optimism,pectra,WA-high,wrapped,"account, ECDSA",p50,1.38881,1.30649,gwei ETH,1.063
-optimism,pectra,WA-high,pq,"account, PQ",p50,79.8618,1.30649,gwei ETH,61.1268
-optimism,pectra,WA-high,and,"account, ECDSA and PQ",p50,80.8228,1.30649,gwei ETH,61.8623
-optimism,pectra,WA-high,or,classical path,p50,1.38881,1.30649,gwei ETH,1.063
-optimism,pectra,WA-high,or,pq path,p50,79.8618,1.30649,gwei ETH,61.1268
+optimism,pectra,WA-high,wrapped,"account, ECDSA",p50,1.53513,1.30649,gwei ETH,1.175
+optimism,pectra,WA-high,pq,"account, PQ",p50,80.0901,1.30649,gwei ETH,61.3015
+optimism,pectra,WA-high,and,"account, ECDSA and PQ",p50,81.059,1.30649,gwei ETH,62.0431
+optimism,pectra,WA-high,or,classical path,p50,1.55684,1.30649,gwei ETH,1.19162
+optimism,pectra,WA-high,or,pq path,p50,80.1119,1.30649,gwei ETH,61.3182
 optimism,pectra,WA-high,dormant,steady state (native EOA),p50,1.30649,1.30649,gwei ETH,1
 optimism,pectra,WA-high,dormant,one-time commitment,p50,2.19975,1.30649,gwei ETH,1.68371
-optimism,pectra,WA-high,dormant,one-time migration,p50,81.2426,1.30649,gwei ETH,62.1836
+optimism,pectra,WA-high,dormant,one-time migration,p50,81.4709,1.30649,gwei ETH,62.3583
 arbitrum,pectra,WA-high,classical,native EOA,p50,421.47,421.47,gwei ETH,1
-arbitrum,pectra,WA-high,wrapped,"account, ECDSA",p50,502.472,421.47,gwei ETH,1.19219
-arbitrum,pectra,WA-high,pq,"account, PQ",p50,6473.67,421.47,gwei ETH,15.3597
-arbitrum,pectra,WA-high,and,"account, ECDSA and PQ",p50,6555.09,421.47,gwei ETH,15.5529
-arbitrum,pectra,WA-high,or,classical path,p50,502.472,421.47,gwei ETH,1.19219
-arbitrum,pectra,WA-high,or,pq path,p50,6473.67,421.47,gwei ETH,15.3597
+arbitrum,pectra,WA-high,wrapped,"account, ECDSA",p50,646.471,421.47,gwei ETH,1.53385
+arbitrum,pectra,WA-high,pq,"account, PQ",p50,6698.34,421.47,gwei ETH,15.8928
+arbitrum,pectra,WA-high,and,"account, ECDSA and PQ",p50,6787.5,421.47,gwei ETH,16.1043
+arbitrum,pectra,WA-high,or,classical path,p50,654.538,421.47,gwei ETH,1.55299
+arbitrum,pectra,WA-high,or,pq path,p50,6706.41,421.47,gwei ETH,15.9119
 arbitrum,pectra,WA-high,dormant,steady state (native EOA),p50,421.47,421.47,gwei ETH,1
 arbitrum,pectra,WA-high,dormant,one-time commitment,p50,875.048,421.47,gwei ETH,2.07618
-arbitrum,pectra,WA-high,dormant,one-time migration,p50,6542.7,421.47,gwei ETH,15.5235
+arbitrum,pectra,WA-high,dormant,one-time migration,p50,6767.38,421.47,gwei ETH,16.0566
 bitcoin,-,SLH-DSA-SHA2-128s,classical,key path,p90,444,444,sat,1
 bitcoin,-,SLH-DSA-SHA2-128s,classical,P2WPKH (reference),p90,438,444,sat,0.986486
 bitcoin,-,SLH-DSA-SHA2-128s,wrapped,classical leaf,p90,481,444,sat,1.08333
@@ -639,59 +639,59 @@ bitcoin,-,SLH-DSA-SHA2-128s,or,pq path,p90,8307,444,sat,18.7095
 bitcoin,-,SLH-DSA-SHA2-128s,dormant,before sunset (classical leaf),p90,513,444,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128s,dormant,after sunset (pq leaf),p90,8307,444,sat,18.7095
 ethereum,pectra,SLH-DSA-SHA2-128s,classical,native EOA,p90,51210.4,51210.4,gwei ETH,1
-ethereum,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p90,61062.3,51210.4,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p90,2.4395e+06,51210.4,gwei ETH,47.6369
-ethereum,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p90,2.44936e+06,51210.4,gwei ETH,47.8292
-ethereum,pectra,SLH-DSA-SHA2-128s,or,classical path,p90,61062.3,51210.4,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128s,or,pq path,p90,2.4395e+06,51210.4,gwei ETH,47.6369
+ethereum,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p90,78576.3,51210.4,gwei ETH,1.53438
+ethereum,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p90,2.46821e+06,51210.4,gwei ETH,48.1975
+ethereum,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p90,2.47901e+06,51210.4,gwei ETH,48.4082
+ethereum,pectra,SLH-DSA-SHA2-128s,or,classical path,p90,79556.6,51210.4,gwei ETH,1.55352
+ethereum,pectra,SLH-DSA-SHA2-128s,or,pq path,p90,2.46919e+06,51210.4,gwei ETH,48.2166
 ethereum,pectra,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p90,51210.4,51210.4,gwei ETH,1
 ethereum,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,p90,106352,51210.4,gwei ETH,2.07676
-ethereum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p90,2.44782e+06,51210.4,gwei ETH,47.7993
+ethereum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p90,2.47653e+06,51210.4,gwei ETH,48.3599
 ethereum,glamsterdam,SLH-DSA-SHA2-128s,classical,native EOA,p90,51210.4,51210.4,gwei ETH,1
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p90,61355,51210.4,gwei ETH,1.1981
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,pq,"account, PQ",p90,2.4395e+06,51210.4,gwei ETH,47.6369
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p90,2.44936e+06,51210.4,gwei ETH,47.8292
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,or,classical path,p90,61355,51210.4,gwei ETH,1.1981
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,or,pq path,p90,2.4395e+06,51210.4,gwei ETH,47.6369
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p90,78576.3,51210.4,gwei ETH,1.53438
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,pq,"account, PQ",p90,2.46821e+06,51210.4,gwei ETH,48.1975
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p90,2.47901e+06,51210.4,gwei ETH,48.4082
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,or,classical path,p90,79556.6,51210.4,gwei ETH,1.55352
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,or,pq path,p90,2.46919e+06,51210.4,gwei ETH,48.2166
 ethereum,glamsterdam,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p90,51210.4,51210.4,gwei ETH,1
 ethereum,glamsterdam,SLH-DSA-SHA2-128s,dormant,one-time commitment,p90,106352,51210.4,gwei ETH,2.07676
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,dormant,one-time migration,p90,2.44782e+06,51210.4,gwei ETH,47.7993
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,dormant,one-time migration,p90,2.47653e+06,51210.4,gwei ETH,48.3599
 ethereum,eip8311,SLH-DSA-SHA2-128s,classical,native EOA,p90,51210.4,51210.4,gwei ETH,1
-ethereum,eip8311,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p90,66427.2,51210.4,gwei ETH,1.29714
-ethereum,eip8311,SLH-DSA-SHA2-128s,pq,"account, PQ",p90,2.4395e+06,51210.4,gwei ETH,47.6369
-ethereum,eip8311,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p90,2.44936e+06,51210.4,gwei ETH,47.8292
-ethereum,eip8311,SLH-DSA-SHA2-128s,or,classical path,p90,66427.2,51210.4,gwei ETH,1.29714
-ethereum,eip8311,SLH-DSA-SHA2-128s,or,pq path,p90,2.4395e+06,51210.4,gwei ETH,47.6369
+ethereum,eip8311,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p90,78576.3,51210.4,gwei ETH,1.53438
+ethereum,eip8311,SLH-DSA-SHA2-128s,pq,"account, PQ",p90,2.46821e+06,51210.4,gwei ETH,48.1975
+ethereum,eip8311,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p90,2.47901e+06,51210.4,gwei ETH,48.4082
+ethereum,eip8311,SLH-DSA-SHA2-128s,or,classical path,p90,79556.6,51210.4,gwei ETH,1.55352
+ethereum,eip8311,SLH-DSA-SHA2-128s,or,pq path,p90,2.46919e+06,51210.4,gwei ETH,48.2166
 ethereum,eip8311,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p90,51210.4,51210.4,gwei ETH,1
 ethereum,eip8311,SLH-DSA-SHA2-128s,dormant,one-time commitment,p90,106352,51210.4,gwei ETH,2.07676
-ethereum,eip8311,SLH-DSA-SHA2-128s,dormant,one-time migration,p90,2.44782e+06,51210.4,gwei ETH,47.7993
+ethereum,eip8311,SLH-DSA-SHA2-128s,dormant,one-time migration,p90,2.47653e+06,51210.4,gwei ETH,48.3599
 polygon,pectra,SLH-DSA-SHA2-128s,classical,native EOA,p90,1.32945e+07,1.32945e+07,gwei POL,1
-polygon,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p90,1.58521e+07,1.32945e+07,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p90,6.33306e+08,1.32945e+07,gwei POL,47.6369
-polygon,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p90,6.35864e+08,1.32945e+07,gwei POL,47.8292
-polygon,pectra,SLH-DSA-SHA2-128s,or,classical path,p90,1.58521e+07,1.32945e+07,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128s,or,pq path,p90,6.33306e+08,1.32945e+07,gwei POL,47.6369
+polygon,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p90,2.03988e+07,1.32945e+07,gwei POL,1.53438
+polygon,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p90,6.40759e+08,1.32945e+07,gwei POL,48.1975
+polygon,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p90,6.43561e+08,1.32945e+07,gwei POL,48.4082
+polygon,pectra,SLH-DSA-SHA2-128s,or,classical path,p90,2.06533e+07,1.32945e+07,gwei POL,1.55352
+polygon,pectra,SLH-DSA-SHA2-128s,or,pq path,p90,6.41014e+08,1.32945e+07,gwei POL,48.2166
 polygon,pectra,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p90,1.32945e+07,1.32945e+07,gwei POL,1
 polygon,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,p90,2.76094e+07,1.32945e+07,gwei POL,2.07676
-polygon,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p90,6.35466e+08,1.32945e+07,gwei POL,47.7993
+polygon,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p90,6.42919e+08,1.32945e+07,gwei POL,48.3599
 optimism,pectra,SLH-DSA-SHA2-128s,classical,native EOA,p90,35.2746,35.2746,gwei ETH,1
-optimism,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p90,41.3774,35.2746,gwei ETH,1.17301
-optimism,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p90,1940.49,35.2746,gwei ETH,55.0109
-optimism,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p90,1950.14,35.2746,gwei ETH,55.2846
-optimism,pectra,SLH-DSA-SHA2-128s,or,classical path,p90,41.3774,35.2746,gwei ETH,1.17301
-optimism,pectra,SLH-DSA-SHA2-128s,or,pq path,p90,1940.49,35.2746,gwei ETH,55.0109
+optimism,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p90,52.2264,35.2746,gwei ETH,1.48057
+optimism,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p90,1958.27,35.2746,gwei ETH,55.515
+optimism,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p90,1968.51,35.2746,gwei ETH,55.8053
+optimism,pectra,SLH-DSA-SHA2-128s,or,classical path,p90,52.8883,35.2746,gwei ETH,1.49933
+optimism,pectra,SLH-DSA-SHA2-128s,or,pq path,p90,1958.93,35.2746,gwei ETH,55.5338
 optimism,pectra,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p90,35.2746,35.2746,gwei ETH,1
 optimism,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,p90,71.1808,35.2746,gwei ETH,2.01791
-optimism,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p90,1950.94,35.2746,gwei ETH,55.3073
+optimism,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p90,1968.72,35.2746,gwei ETH,55.8114
 arbitrum,pectra,SLH-DSA-SHA2-128s,classical,native EOA,p90,445.356,445.356,gwei ETH,1
-arbitrum,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p90,530.681,445.356,gwei ETH,1.19159
-arbitrum,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p90,21349.8,445.356,gwei ETH,47.9388
-arbitrum,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p90,21437,445.356,gwei ETH,48.1345
-arbitrum,pectra,SLH-DSA-SHA2-128s,or,classical path,p90,530.681,445.356,gwei ETH,1.19159
-arbitrum,pectra,SLH-DSA-SHA2-128s,or,pq path,p90,21349.8,445.356,gwei ETH,47.9388
+arbitrum,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",p90,682.365,445.356,gwei ETH,1.53218
+arbitrum,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",p90,21598.5,445.356,gwei ETH,48.4971
+arbitrum,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",p90,21693.8,445.356,gwei ETH,48.7111
+arbitrum,pectra,SLH-DSA-SHA2-128s,or,classical path,p90,690.883,445.356,gwei ETH,1.5513
+arbitrum,pectra,SLH-DSA-SHA2-128s,or,pq path,p90,21607,445.356,gwei ETH,48.5162
 arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),p90,445.356,445.356,gwei ETH,1
 arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,p90,923.826,445.356,gwei ETH,2.07435
-arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p90,21424.6,445.356,gwei ETH,48.1067
+arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p90,21673.3,445.356,gwei ETH,48.665
 bitcoin,-,SLH-DSA-SHA2-128f,classical,key path,p90,444,444,sat,1
 bitcoin,-,SLH-DSA-SHA2-128f,classical,P2WPKH (reference),p90,438,444,sat,0.986486
 bitcoin,-,SLH-DSA-SHA2-128f,wrapped,classical leaf,p90,481,444,sat,1.08333
@@ -702,59 +702,59 @@ bitcoin,-,SLH-DSA-SHA2-128f,or,pq path,p90,17539,444,sat,39.5023
 bitcoin,-,SLH-DSA-SHA2-128f,dormant,before sunset (classical leaf),p90,513,444,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128f,dormant,after sunset (pq leaf),p90,17539,444,sat,39.5023
 ethereum,pectra,SLH-DSA-SHA2-128f,classical,native EOA,p90,51210.4,51210.4,gwei ETH,1
-ethereum,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p90,61062.3,51210.4,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p90,6.62179e+06,51210.4,gwei ETH,129.305
-ethereum,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p90,6.63164e+06,51210.4,gwei ETH,129.498
-ethereum,pectra,SLH-DSA-SHA2-128f,or,classical path,p90,61062.3,51210.4,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128f,or,pq path,p90,6.62179e+06,51210.4,gwei ETH,129.305
+ethereum,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p90,78576.3,51210.4,gwei ETH,1.53438
+ethereum,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p90,6.65574e+06,51210.4,gwei ETH,129.968
+ethereum,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p90,6.66653e+06,51210.4,gwei ETH,130.179
+ethereum,pectra,SLH-DSA-SHA2-128f,or,classical path,p90,79556.6,51210.4,gwei ETH,1.55352
+ethereum,pectra,SLH-DSA-SHA2-128f,or,pq path,p90,6.65672e+06,51210.4,gwei ETH,129.988
 ethereum,pectra,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p90,51210.4,51210.4,gwei ETH,1
 ethereum,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,p90,106352,51210.4,gwei ETH,2.07676
-ethereum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p90,6.63011e+06,51210.4,gwei ETH,129.468
+ethereum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p90,6.66406e+06,51210.4,gwei ETH,130.131
 ethereum,glamsterdam,SLH-DSA-SHA2-128f,classical,native EOA,p90,51210.4,51210.4,gwei ETH,1
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p90,61355,51210.4,gwei ETH,1.1981
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,pq,"account, PQ",p90,6.62179e+06,51210.4,gwei ETH,129.305
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p90,6.63164e+06,51210.4,gwei ETH,129.498
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,or,classical path,p90,61355,51210.4,gwei ETH,1.1981
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,or,pq path,p90,6.62179e+06,51210.4,gwei ETH,129.305
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p90,78576.3,51210.4,gwei ETH,1.53438
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,pq,"account, PQ",p90,6.65574e+06,51210.4,gwei ETH,129.968
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p90,6.66653e+06,51210.4,gwei ETH,130.179
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,or,classical path,p90,79556.6,51210.4,gwei ETH,1.55352
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,or,pq path,p90,6.65672e+06,51210.4,gwei ETH,129.988
 ethereum,glamsterdam,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p90,51210.4,51210.4,gwei ETH,1
 ethereum,glamsterdam,SLH-DSA-SHA2-128f,dormant,one-time commitment,p90,106352,51210.4,gwei ETH,2.07676
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,dormant,one-time migration,p90,6.63011e+06,51210.4,gwei ETH,129.468
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,dormant,one-time migration,p90,6.66406e+06,51210.4,gwei ETH,130.131
 ethereum,eip8311,SLH-DSA-SHA2-128f,classical,native EOA,p90,51210.4,51210.4,gwei ETH,1
-ethereum,eip8311,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p90,66427.2,51210.4,gwei ETH,1.29714
-ethereum,eip8311,SLH-DSA-SHA2-128f,pq,"account, PQ",p90,6.62179e+06,51210.4,gwei ETH,129.305
-ethereum,eip8311,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p90,6.63164e+06,51210.4,gwei ETH,129.498
-ethereum,eip8311,SLH-DSA-SHA2-128f,or,classical path,p90,66427.2,51210.4,gwei ETH,1.29714
-ethereum,eip8311,SLH-DSA-SHA2-128f,or,pq path,p90,6.62179e+06,51210.4,gwei ETH,129.305
+ethereum,eip8311,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p90,78576.3,51210.4,gwei ETH,1.53438
+ethereum,eip8311,SLH-DSA-SHA2-128f,pq,"account, PQ",p90,6.65574e+06,51210.4,gwei ETH,129.968
+ethereum,eip8311,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p90,6.66653e+06,51210.4,gwei ETH,130.179
+ethereum,eip8311,SLH-DSA-SHA2-128f,or,classical path,p90,79556.6,51210.4,gwei ETH,1.55352
+ethereum,eip8311,SLH-DSA-SHA2-128f,or,pq path,p90,6.65672e+06,51210.4,gwei ETH,129.988
 ethereum,eip8311,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p90,51210.4,51210.4,gwei ETH,1
 ethereum,eip8311,SLH-DSA-SHA2-128f,dormant,one-time commitment,p90,106352,51210.4,gwei ETH,2.07676
-ethereum,eip8311,SLH-DSA-SHA2-128f,dormant,one-time migration,p90,6.63011e+06,51210.4,gwei ETH,129.468
+ethereum,eip8311,SLH-DSA-SHA2-128f,dormant,one-time migration,p90,6.66406e+06,51210.4,gwei ETH,130.131
 polygon,pectra,SLH-DSA-SHA2-128f,classical,native EOA,p90,1.32945e+07,1.32945e+07,gwei POL,1
-polygon,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p90,1.58521e+07,1.32945e+07,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p90,1.71905e+09,1.32945e+07,gwei POL,129.305
-polygon,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p90,1.7216e+09,1.32945e+07,gwei POL,129.498
-polygon,pectra,SLH-DSA-SHA2-128f,or,classical path,p90,1.58521e+07,1.32945e+07,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128f,or,pq path,p90,1.71905e+09,1.32945e+07,gwei POL,129.305
+polygon,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p90,2.03988e+07,1.32945e+07,gwei POL,1.53438
+polygon,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p90,1.72786e+09,1.32945e+07,gwei POL,129.968
+polygon,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p90,1.73066e+09,1.32945e+07,gwei POL,130.179
+polygon,pectra,SLH-DSA-SHA2-128f,or,classical path,p90,2.06533e+07,1.32945e+07,gwei POL,1.55352
+polygon,pectra,SLH-DSA-SHA2-128f,or,pq path,p90,1.72811e+09,1.32945e+07,gwei POL,129.988
 polygon,pectra,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p90,1.32945e+07,1.32945e+07,gwei POL,1
 polygon,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,p90,2.76094e+07,1.32945e+07,gwei POL,2.07676
-polygon,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p90,1.72121e+09,1.32945e+07,gwei POL,129.468
+polygon,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p90,1.73002e+09,1.32945e+07,gwei POL,130.131
 optimism,pectra,SLH-DSA-SHA2-128f,classical,native EOA,p90,35.2746,35.2746,gwei ETH,1
-optimism,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p90,41.3774,35.2746,gwei ETH,1.17301
-optimism,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p90,5035.74,35.2746,gwei ETH,142.758
-optimism,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p90,5045.39,35.2746,gwei ETH,143.032
-optimism,pectra,SLH-DSA-SHA2-128f,or,classical path,p90,41.3774,35.2746,gwei ETH,1.17301
-optimism,pectra,SLH-DSA-SHA2-128f,or,pq path,p90,5035.74,35.2746,gwei ETH,142.758
+optimism,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p90,52.2264,35.2746,gwei ETH,1.48057
+optimism,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p90,5056.77,35.2746,gwei ETH,143.354
+optimism,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p90,5067.01,35.2746,gwei ETH,143.645
+optimism,pectra,SLH-DSA-SHA2-128f,or,classical path,p90,52.8883,35.2746,gwei ETH,1.49933
+optimism,pectra,SLH-DSA-SHA2-128f,or,pq path,p90,5057.43,35.2746,gwei ETH,143.373
 optimism,pectra,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p90,35.2746,35.2746,gwei ETH,1
 optimism,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,p90,71.1808,35.2746,gwei ETH,2.01791
-optimism,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p90,5046.19,35.2746,gwei ETH,143.055
+optimism,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p90,5067.22,35.2746,gwei ETH,143.651
 arbitrum,pectra,SLH-DSA-SHA2-128f,classical,native EOA,p90,445.356,445.356,gwei ETH,1
-arbitrum,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p90,530.681,445.356,gwei ETH,1.19159
-arbitrum,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p90,57832.3,445.356,gwei ETH,129.856
-arbitrum,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p90,57919.4,445.356,gwei ETH,130.052
-arbitrum,pectra,SLH-DSA-SHA2-128f,or,classical path,p90,530.681,445.356,gwei ETH,1.19159
-arbitrum,pectra,SLH-DSA-SHA2-128f,or,pq path,p90,57832.3,445.356,gwei ETH,129.856
+arbitrum,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",p90,682.365,445.356,gwei ETH,1.53218
+arbitrum,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",p90,58126.3,445.356,gwei ETH,130.516
+arbitrum,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",p90,58221.7,445.356,gwei ETH,130.731
+arbitrum,pectra,SLH-DSA-SHA2-128f,or,classical path,p90,690.883,445.356,gwei ETH,1.5513
+arbitrum,pectra,SLH-DSA-SHA2-128f,or,pq path,p90,58134.9,445.356,gwei ETH,130.536
 arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),p90,445.356,445.356,gwei ETH,1
 arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,p90,923.826,445.356,gwei ETH,2.07435
-arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p90,57907.1,445.356,gwei ETH,130.024
+arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p90,58201.1,445.356,gwei ETH,130.684
 bitcoin,-,SLH-DSA-SHA2-128-24,classical,key path,p90,444,444,sat,1
 bitcoin,-,SLH-DSA-SHA2-128-24,classical,P2WPKH (reference),p90,438,444,sat,0.986486
 bitcoin,-,SLH-DSA-SHA2-128-24,wrapped,classical leaf,p90,481,444,sat,1.08333
@@ -765,59 +765,59 @@ bitcoin,-,SLH-DSA-SHA2-128-24,or,pq path,p90,4307,444,sat,9.70045
 bitcoin,-,SLH-DSA-SHA2-128-24,dormant,before sunset (classical leaf),p90,513,444,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128-24,dormant,after sunset (pq leaf),p90,4307,444,sat,9.70045
 ethereum,pectra,SLH-DSA-SHA2-128-24,classical,native EOA,p90,51210.4,51210.4,gwei ETH,1
-ethereum,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p90,61062.3,51210.4,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p90,574782,51210.4,gwei ETH,11.2239
-ethereum,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p90,584634,51210.4,gwei ETH,11.4163
-ethereum,pectra,SLH-DSA-SHA2-128-24,or,classical path,p90,61062.3,51210.4,gwei ETH,1.19238
-ethereum,pectra,SLH-DSA-SHA2-128-24,or,pq path,p90,574782,51210.4,gwei ETH,11.2239
+ethereum,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p90,78576.3,51210.4,gwei ETH,1.53438
+ethereum,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p90,601217,51210.4,gwei ETH,11.7401
+ethereum,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p90,612011,51210.4,gwei ETH,11.9509
+ethereum,pectra,SLH-DSA-SHA2-128-24,or,classical path,p90,79556.6,51210.4,gwei ETH,1.55352
+ethereum,pectra,SLH-DSA-SHA2-128-24,or,pq path,p90,602198,51210.4,gwei ETH,11.7593
 ethereum,pectra,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p90,51210.4,51210.4,gwei ETH,1
 ethereum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p90,106352,51210.4,gwei ETH,2.07676
-ethereum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p90,583102,51210.4,gwei ETH,11.3864
+ethereum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p90,609538,51210.4,gwei ETH,11.9026
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,classical,native EOA,p90,51210.4,51210.4,gwei ETH,1
-ethereum,glamsterdam,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p90,61355,51210.4,gwei ETH,1.1981
+ethereum,glamsterdam,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p90,78576.3,51210.4,gwei ETH,1.53438
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,pq,"account, PQ",p90,653016,51210.4,gwei ETH,12.7516
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p90,663160,51210.4,gwei ETH,12.9497
-ethereum,glamsterdam,SLH-DSA-SHA2-128-24,or,classical path,p90,61355,51210.4,gwei ETH,1.1981
-ethereum,glamsterdam,SLH-DSA-SHA2-128-24,or,pq path,p90,653016,51210.4,gwei ETH,12.7516
+ethereum,glamsterdam,SLH-DSA-SHA2-128-24,or,classical path,p90,79556.6,51210.4,gwei ETH,1.55352
+ethereum,glamsterdam,SLH-DSA-SHA2-128-24,or,pq path,p90,653172,51210.4,gwei ETH,12.7547
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p90,51210.4,51210.4,gwei ETH,1
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p90,106352,51210.4,gwei ETH,2.07676
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,dormant,one-time migration,p90,658010,51210.4,gwei ETH,12.8491
 ethereum,eip8311,SLH-DSA-SHA2-128-24,classical,native EOA,p90,51210.4,51210.4,gwei ETH,1
-ethereum,eip8311,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p90,66427.2,51210.4,gwei ETH,1.29714
+ethereum,eip8311,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p90,78576.3,51210.4,gwei ETH,1.53438
 ethereum,eip8311,SLH-DSA-SHA2-128-24,pq,"account, PQ",p90,953919,51210.4,gwei ETH,18.6274
 ethereum,eip8311,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p90,969135,51210.4,gwei ETH,18.9246
-ethereum,eip8311,SLH-DSA-SHA2-128-24,or,classical path,p90,66427.2,51210.4,gwei ETH,1.29714
-ethereum,eip8311,SLH-DSA-SHA2-128-24,or,pq path,p90,953919,51210.4,gwei ETH,18.6274
+ethereum,eip8311,SLH-DSA-SHA2-128-24,or,classical path,p90,79556.6,51210.4,gwei ETH,1.55352
+ethereum,eip8311,SLH-DSA-SHA2-128-24,or,pq path,p90,954153,51210.4,gwei ETH,18.632
 ethereum,eip8311,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p90,51210.4,51210.4,gwei ETH,1
 ethereum,eip8311,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p90,106352,51210.4,gwei ETH,2.07676
 ethereum,eip8311,SLH-DSA-SHA2-128-24,dormant,one-time migration,p90,961410,51210.4,gwei ETH,18.7737
 polygon,pectra,SLH-DSA-SHA2-128-24,classical,native EOA,p90,1.32945e+07,1.32945e+07,gwei POL,1
-polygon,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p90,1.58521e+07,1.32945e+07,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p90,1.49216e+08,1.32945e+07,gwei POL,11.2239
-polygon,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p90,1.51774e+08,1.32945e+07,gwei POL,11.4163
-polygon,pectra,SLH-DSA-SHA2-128-24,or,classical path,p90,1.58521e+07,1.32945e+07,gwei POL,1.19238
-polygon,pectra,SLH-DSA-SHA2-128-24,or,pq path,p90,1.49216e+08,1.32945e+07,gwei POL,11.2239
+polygon,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p90,2.03988e+07,1.32945e+07,gwei POL,1.53438
+polygon,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p90,1.56079e+08,1.32945e+07,gwei POL,11.7401
+polygon,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p90,1.58881e+08,1.32945e+07,gwei POL,11.9509
+polygon,pectra,SLH-DSA-SHA2-128-24,or,classical path,p90,2.06533e+07,1.32945e+07,gwei POL,1.55352
+polygon,pectra,SLH-DSA-SHA2-128-24,or,pq path,p90,1.56333e+08,1.32945e+07,gwei POL,11.7593
 polygon,pectra,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p90,1.32945e+07,1.32945e+07,gwei POL,1
 polygon,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p90,2.76094e+07,1.32945e+07,gwei POL,2.07676
-polygon,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p90,1.51376e+08,1.32945e+07,gwei POL,11.3864
+polygon,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p90,1.58239e+08,1.32945e+07,gwei POL,11.9026
 optimism,pectra,SLH-DSA-SHA2-128-24,classical,native EOA,p90,35.2746,35.2746,gwei ETH,1
-optimism,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p90,41.3774,35.2746,gwei ETH,1.17301
-optimism,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p90,566.782,35.2746,gwei ETH,16.0677
-optimism,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p90,576.437,35.2746,gwei ETH,16.3414
-optimism,pectra,SLH-DSA-SHA2-128-24,or,classical path,p90,41.3774,35.2746,gwei ETH,1.17301
-optimism,pectra,SLH-DSA-SHA2-128-24,or,pq path,p90,566.782,35.2746,gwei ETH,16.0677
+optimism,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p90,52.2264,35.2746,gwei ETH,1.48057
+optimism,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p90,583.157,35.2746,gwei ETH,16.5319
+optimism,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p90,593.395,35.2746,gwei ETH,16.8222
+optimism,pectra,SLH-DSA-SHA2-128-24,or,classical path,p90,52.8883,35.2746,gwei ETH,1.49933
+optimism,pectra,SLH-DSA-SHA2-128-24,or,pq path,p90,583.819,35.2746,gwei ETH,16.5507
 optimism,pectra,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p90,35.2746,35.2746,gwei ETH,1
 optimism,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p90,71.1808,35.2746,gwei ETH,2.01791
-optimism,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p90,577.237,35.2746,gwei ETH,16.3641
+optimism,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p90,593.612,35.2746,gwei ETH,16.8283
 arbitrum,pectra,SLH-DSA-SHA2-128-24,classical,native EOA,p90,445.356,445.356,gwei ETH,1
-arbitrum,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p90,530.681,445.356,gwei ETH,1.19159
-arbitrum,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p90,5086.97,445.356,gwei ETH,11.4222
-arbitrum,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p90,5174.13,445.356,gwei ETH,11.618
-arbitrum,pectra,SLH-DSA-SHA2-128-24,or,classical path,p90,530.681,445.356,gwei ETH,1.19159
-arbitrum,pectra,SLH-DSA-SHA2-128-24,or,pq path,p90,5086.97,445.356,gwei ETH,11.4222
+arbitrum,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",p90,682.365,445.356,gwei ETH,1.53218
+arbitrum,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",p90,5315.92,445.356,gwei ETH,11.9363
+arbitrum,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",p90,5411.23,445.356,gwei ETH,12.1503
+arbitrum,pectra,SLH-DSA-SHA2-128-24,or,classical path,p90,690.883,445.356,gwei ETH,1.5513
+arbitrum,pectra,SLH-DSA-SHA2-128-24,or,pq path,p90,5324.44,445.356,gwei ETH,11.9555
 arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),p90,445.356,445.356,gwei ETH,1
 arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p90,923.826,445.356,gwei ETH,2.07435
-arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p90,5161.77,445.356,gwei ETH,11.5902
+arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p90,5390.72,445.356,gwei ETH,12.1043
 bitcoin,-,WA-ordinary,classical,key path,p90,444,444,sat,1
 bitcoin,-,WA-ordinary,classical,P2WPKH (reference),p90,438,444,sat,0.986486
 bitcoin,-,WA-ordinary,wrapped,classical leaf,p90,481,444,sat,1.08333
@@ -828,59 +828,59 @@ bitcoin,-,WA-ordinary,or,pq path,p90,6899,444,sat,15.5383
 bitcoin,-,WA-ordinary,dormant,before sunset (classical leaf),p90,513,444,sat,1.15541
 bitcoin,-,WA-ordinary,dormant,after sunset (pq leaf),p90,6899,444,sat,15.5383
 ethereum,pectra,WA-ordinary,classical,native EOA,p90,51210.4,51210.4,gwei ETH,1
-ethereum,pectra,WA-ordinary,wrapped,"account, ECDSA",p90,61062.3,51210.4,gwei ETH,1.19238
-ethereum,pectra,WA-ordinary,pq,"account, PQ",p90,938302,51210.4,gwei ETH,18.3225
-ethereum,pectra,WA-ordinary,and,"account, ECDSA and PQ",p90,948154,51210.4,gwei ETH,18.5149
-ethereum,pectra,WA-ordinary,or,classical path,p90,61062.3,51210.4,gwei ETH,1.19238
-ethereum,pectra,WA-ordinary,or,pq path,p90,938302,51210.4,gwei ETH,18.3225
+ethereum,pectra,WA-ordinary,wrapped,"account, ECDSA",p90,78576.3,51210.4,gwei ETH,1.53438
+ethereum,pectra,WA-ordinary,pq,"account, PQ",p90,966210,51210.4,gwei ETH,18.8674
+ethereum,pectra,WA-ordinary,and,"account, ECDSA and PQ",p90,977003,51210.4,gwei ETH,19.0782
+ethereum,pectra,WA-ordinary,or,classical path,p90,79556.6,51210.4,gwei ETH,1.55352
+ethereum,pectra,WA-ordinary,or,pq path,p90,967190,51210.4,gwei ETH,18.8866
 ethereum,pectra,WA-ordinary,dormant,steady state (native EOA),p90,51210.4,51210.4,gwei ETH,1
 ethereum,pectra,WA-ordinary,dormant,one-time commitment,p90,106352,51210.4,gwei ETH,2.07676
-ethereum,pectra,WA-ordinary,dormant,one-time migration,p90,946622,51210.4,gwei ETH,18.485
+ethereum,pectra,WA-ordinary,dormant,one-time migration,p90,974531,51210.4,gwei ETH,19.0299
 ethereum,glamsterdam,WA-ordinary,classical,native EOA,p90,51210.4,51210.4,gwei ETH,1
-ethereum,glamsterdam,WA-ordinary,wrapped,"account, ECDSA",p90,61355,51210.4,gwei ETH,1.1981
+ethereum,glamsterdam,WA-ordinary,wrapped,"account, ECDSA",p90,78576.3,51210.4,gwei ETH,1.53438
 ethereum,glamsterdam,WA-ordinary,pq,"account, PQ",p90,1.05755e+06,51210.4,gwei ETH,20.651
 ethereum,glamsterdam,WA-ordinary,and,"account, ECDSA and PQ",p90,1.06769e+06,51210.4,gwei ETH,20.8491
-ethereum,glamsterdam,WA-ordinary,or,classical path,p90,61355,51210.4,gwei ETH,1.1981
-ethereum,glamsterdam,WA-ordinary,or,pq path,p90,1.05755e+06,51210.4,gwei ETH,20.651
+ethereum,glamsterdam,WA-ordinary,or,classical path,p90,79556.6,51210.4,gwei ETH,1.55352
+ethereum,glamsterdam,WA-ordinary,or,pq path,p90,1.05771e+06,51210.4,gwei ETH,20.6541
 ethereum,glamsterdam,WA-ordinary,dormant,steady state (native EOA),p90,51210.4,51210.4,gwei ETH,1
 ethereum,glamsterdam,WA-ordinary,dormant,one-time commitment,p90,106352,51210.4,gwei ETH,2.07676
 ethereum,glamsterdam,WA-ordinary,dormant,one-time migration,p90,1.06254e+06,51210.4,gwei ETH,20.7486
 ethereum,eip8311,WA-ordinary,classical,native EOA,p90,51210.4,51210.4,gwei ETH,1
-ethereum,eip8311,WA-ordinary,wrapped,"account, ECDSA",p90,66427.2,51210.4,gwei ETH,1.29714
+ethereum,eip8311,WA-ordinary,wrapped,"account, ECDSA",p90,78576.3,51210.4,gwei ETH,1.53438
 ethereum,eip8311,WA-ordinary,pq,"account, PQ",p90,1.56072e+06,51210.4,gwei ETH,30.4766
 ethereum,eip8311,WA-ordinary,and,"account, ECDSA and PQ",p90,1.57594e+06,51210.4,gwei ETH,30.7737
-ethereum,eip8311,WA-ordinary,or,classical path,p90,66427.2,51210.4,gwei ETH,1.29714
-ethereum,eip8311,WA-ordinary,or,pq path,p90,1.56072e+06,51210.4,gwei ETH,30.4766
+ethereum,eip8311,WA-ordinary,or,classical path,p90,79556.6,51210.4,gwei ETH,1.55352
+ethereum,eip8311,WA-ordinary,or,pq path,p90,1.56095e+06,51210.4,gwei ETH,30.4811
 ethereum,eip8311,WA-ordinary,dormant,steady state (native EOA),p90,51210.4,51210.4,gwei ETH,1
 ethereum,eip8311,WA-ordinary,dormant,one-time commitment,p90,106352,51210.4,gwei ETH,2.07676
 ethereum,eip8311,WA-ordinary,dormant,one-time migration,p90,1.56821e+06,51210.4,gwei ETH,30.6229
 polygon,pectra,WA-ordinary,classical,native EOA,p90,1.32945e+07,1.32945e+07,gwei POL,1
-polygon,pectra,WA-ordinary,wrapped,"account, ECDSA",p90,1.58521e+07,1.32945e+07,gwei POL,1.19238
-polygon,pectra,WA-ordinary,pq,"account, PQ",p90,2.43587e+08,1.32945e+07,gwei POL,18.3225
-polygon,pectra,WA-ordinary,and,"account, ECDSA and PQ",p90,2.46145e+08,1.32945e+07,gwei POL,18.5149
-polygon,pectra,WA-ordinary,or,classical path,p90,1.58521e+07,1.32945e+07,gwei POL,1.19238
-polygon,pectra,WA-ordinary,or,pq path,p90,2.43587e+08,1.32945e+07,gwei POL,18.3225
+polygon,pectra,WA-ordinary,wrapped,"account, ECDSA",p90,2.03988e+07,1.32945e+07,gwei POL,1.53438
+polygon,pectra,WA-ordinary,pq,"account, PQ",p90,2.50833e+08,1.32945e+07,gwei POL,18.8674
+polygon,pectra,WA-ordinary,and,"account, ECDSA and PQ",p90,2.53634e+08,1.32945e+07,gwei POL,19.0782
+polygon,pectra,WA-ordinary,or,classical path,p90,2.06533e+07,1.32945e+07,gwei POL,1.55352
+polygon,pectra,WA-ordinary,or,pq path,p90,2.51087e+08,1.32945e+07,gwei POL,18.8866
 polygon,pectra,WA-ordinary,dormant,steady state (native EOA),p90,1.32945e+07,1.32945e+07,gwei POL,1
 polygon,pectra,WA-ordinary,dormant,one-time commitment,p90,2.76094e+07,1.32945e+07,gwei POL,2.07676
-polygon,pectra,WA-ordinary,dormant,one-time migration,p90,2.45747e+08,1.32945e+07,gwei POL,18.485
+polygon,pectra,WA-ordinary,dormant,one-time migration,p90,2.52993e+08,1.32945e+07,gwei POL,19.0299
 optimism,pectra,WA-ordinary,classical,native EOA,p90,35.2746,35.2746,gwei ETH,1
-optimism,pectra,WA-ordinary,wrapped,"account, ECDSA",p90,41.3774,35.2746,gwei ETH,1.17301
-optimism,pectra,WA-ordinary,pq,"account, PQ",p90,933.618,35.2746,gwei ETH,26.4672
-optimism,pectra,WA-ordinary,and,"account, ECDSA and PQ",p90,943.273,35.2746,gwei ETH,26.7409
-optimism,pectra,WA-ordinary,or,classical path,p90,41.3774,35.2746,gwei ETH,1.17301
-optimism,pectra,WA-ordinary,or,pq path,p90,933.618,35.2746,gwei ETH,26.4672
+optimism,pectra,WA-ordinary,wrapped,"account, ECDSA",p90,52.2264,35.2746,gwei ETH,1.48057
+optimism,pectra,WA-ordinary,pq,"account, PQ",p90,950.906,35.2746,gwei ETH,26.9573
+optimism,pectra,WA-ordinary,and,"account, ECDSA and PQ",p90,961.144,35.2746,gwei ETH,27.2475
+optimism,pectra,WA-ordinary,or,classical path,p90,52.8883,35.2746,gwei ETH,1.49933
+optimism,pectra,WA-ordinary,or,pq path,p90,951.568,35.2746,gwei ETH,26.976
 optimism,pectra,WA-ordinary,dormant,steady state (native EOA),p90,35.2746,35.2746,gwei ETH,1
 optimism,pectra,WA-ordinary,dormant,one-time commitment,p90,71.1808,35.2746,gwei ETH,2.01791
-optimism,pectra,WA-ordinary,dormant,one-time migration,p90,944.074,35.2746,gwei ETH,26.7636
+optimism,pectra,WA-ordinary,dormant,one-time migration,p90,961.361,35.2746,gwei ETH,27.2536
 arbitrum,pectra,WA-ordinary,classical,native EOA,p90,445.356,445.356,gwei ETH,1
-arbitrum,pectra,WA-ordinary,wrapped,"account, ECDSA",p90,530.681,445.356,gwei ETH,1.19159
-arbitrum,pectra,WA-ordinary,pq,"account, PQ",p90,8308.54,445.356,gwei ETH,18.656
-arbitrum,pectra,WA-ordinary,and,"account, ECDSA and PQ",p90,8395.71,445.356,gwei ETH,18.8517
-arbitrum,pectra,WA-ordinary,or,classical path,p90,530.681,445.356,gwei ETH,1.19159
-arbitrum,pectra,WA-ordinary,or,pq path,p90,8308.54,445.356,gwei ETH,18.656
+arbitrum,pectra,WA-ordinary,wrapped,"account, ECDSA",p90,682.365,445.356,gwei ETH,1.53218
+arbitrum,pectra,WA-ordinary,pq,"account, PQ",p90,8550.25,445.356,gwei ETH,19.1987
+arbitrum,pectra,WA-ordinary,and,"account, ECDSA and PQ",p90,8645.56,445.356,gwei ETH,19.4127
+arbitrum,pectra,WA-ordinary,or,classical path,p90,690.883,445.356,gwei ETH,1.5513
+arbitrum,pectra,WA-ordinary,or,pq path,p90,8558.77,445.356,gwei ETH,19.2178
 arbitrum,pectra,WA-ordinary,dormant,steady state (native EOA),p90,445.356,445.356,gwei ETH,1
 arbitrum,pectra,WA-ordinary,dormant,one-time commitment,p90,923.826,445.356,gwei ETH,2.07435
-arbitrum,pectra,WA-ordinary,dormant,one-time migration,p90,8383.35,445.356,gwei ETH,18.8239
+arbitrum,pectra,WA-ordinary,dormant,one-time migration,p90,8625.05,445.356,gwei ETH,19.3666
 bitcoin,-,WA-high,classical,key path,p90,444,444,sat,1
 bitcoin,-,WA-high,classical,P2WPKH (reference),p90,438,444,sat,0.986486
 bitcoin,-,WA-high,wrapped,classical leaf,p90,481,444,sat,1.08333
@@ -891,56 +891,56 @@ bitcoin,-,WA-high,or,pq path,p90,5875,444,sat,13.232
 bitcoin,-,WA-high,dormant,before sunset (classical leaf),p90,513,444,sat,1.15541
 bitcoin,-,WA-high,dormant,after sunset (pq leaf),p90,5875,444,sat,13.232
 ethereum,pectra,WA-high,classical,native EOA,p90,51210.4,51210.4,gwei ETH,1
-ethereum,pectra,WA-high,wrapped,"account, ECDSA",p90,61062.3,51210.4,gwei ETH,1.19238
-ethereum,pectra,WA-high,pq,"account, PQ",p90,783097,51210.4,gwei ETH,15.2918
-ethereum,pectra,WA-high,and,"account, ECDSA and PQ",p90,792949,51210.4,gwei ETH,15.4841
-ethereum,pectra,WA-high,or,classical path,p90,61062.3,51210.4,gwei ETH,1.19238
-ethereum,pectra,WA-high,or,pq path,p90,783097,51210.4,gwei ETH,15.2918
+ethereum,pectra,WA-high,wrapped,"account, ECDSA",p90,78576.3,51210.4,gwei ETH,1.53438
+ethereum,pectra,WA-high,pq,"account, PQ",p90,810424,51210.4,gwei ETH,15.8254
+ethereum,pectra,WA-high,and,"account, ECDSA and PQ",p90,821217,51210.4,gwei ETH,16.0361
+ethereum,pectra,WA-high,or,classical path,p90,79556.6,51210.4,gwei ETH,1.55352
+ethereum,pectra,WA-high,or,pq path,p90,811404,51210.4,gwei ETH,15.8445
 ethereum,pectra,WA-high,dormant,steady state (native EOA),p90,51210.4,51210.4,gwei ETH,1
 ethereum,pectra,WA-high,dormant,one-time commitment,p90,106352,51210.4,gwei ETH,2.07676
-ethereum,pectra,WA-high,dormant,one-time migration,p90,791418,51210.4,gwei ETH,15.4542
+ethereum,pectra,WA-high,dormant,one-time migration,p90,818744,51210.4,gwei ETH,15.9878
 ethereum,glamsterdam,WA-high,classical,native EOA,p90,51210.4,51210.4,gwei ETH,1
-ethereum,glamsterdam,WA-high,wrapped,"account, ECDSA",p90,61355,51210.4,gwei ETH,1.1981
+ethereum,glamsterdam,WA-high,wrapped,"account, ECDSA",p90,78576.3,51210.4,gwei ETH,1.53438
 ethereum,glamsterdam,WA-high,pq,"account, PQ",p90,897733,51210.4,gwei ETH,17.5303
 ethereum,glamsterdam,WA-high,and,"account, ECDSA and PQ",p90,907878,51210.4,gwei ETH,17.7284
-ethereum,glamsterdam,WA-high,or,classical path,p90,61355,51210.4,gwei ETH,1.1981
-ethereum,glamsterdam,WA-high,or,pq path,p90,897733,51210.4,gwei ETH,17.5303
+ethereum,glamsterdam,WA-high,or,classical path,p90,79556.6,51210.4,gwei ETH,1.55352
+ethereum,glamsterdam,WA-high,or,pq path,p90,897890,51210.4,gwei ETH,17.5333
 ethereum,glamsterdam,WA-high,dormant,steady state (native EOA),p90,51210.4,51210.4,gwei ETH,1
 ethereum,glamsterdam,WA-high,dormant,one-time commitment,p90,106352,51210.4,gwei ETH,2.07676
 ethereum,glamsterdam,WA-high,dormant,one-time migration,p90,902728,51210.4,gwei ETH,17.6278
 ethereum,eip8311,WA-high,classical,native EOA,p90,51210.4,51210.4,gwei ETH,1
-ethereum,eip8311,WA-high,wrapped,"account, ECDSA",p90,66427.2,51210.4,gwei ETH,1.29714
+ethereum,eip8311,WA-high,wrapped,"account, ECDSA",p90,78576.3,51210.4,gwei ETH,1.53438
 ethereum,eip8311,WA-high,pq,"account, PQ",p90,1.321e+06,51210.4,gwei ETH,25.7954
 ethereum,eip8311,WA-high,and,"account, ECDSA and PQ",p90,1.33621e+06,51210.4,gwei ETH,26.0926
-ethereum,eip8311,WA-high,or,classical path,p90,66427.2,51210.4,gwei ETH,1.29714
-ethereum,eip8311,WA-high,or,pq path,p90,1.321e+06,51210.4,gwei ETH,25.7954
+ethereum,eip8311,WA-high,or,classical path,p90,79556.6,51210.4,gwei ETH,1.55352
+ethereum,eip8311,WA-high,or,pq path,p90,1.32123e+06,51210.4,gwei ETH,25.8
 ethereum,eip8311,WA-high,dormant,steady state (native EOA),p90,51210.4,51210.4,gwei ETH,1
 ethereum,eip8311,WA-high,dormant,one-time commitment,p90,106352,51210.4,gwei ETH,2.07676
 ethereum,eip8311,WA-high,dormant,one-time migration,p90,1.32849e+06,51210.4,gwei ETH,25.9417
 polygon,pectra,WA-high,classical,native EOA,p90,1.32945e+07,1.32945e+07,gwei POL,1
-polygon,pectra,WA-high,wrapped,"account, ECDSA",p90,1.58521e+07,1.32945e+07,gwei POL,1.19238
-polygon,pectra,WA-high,pq,"account, PQ",p90,2.03296e+08,1.32945e+07,gwei POL,15.2918
-polygon,pectra,WA-high,and,"account, ECDSA and PQ",p90,2.05853e+08,1.32945e+07,gwei POL,15.4841
-polygon,pectra,WA-high,or,classical path,p90,1.58521e+07,1.32945e+07,gwei POL,1.19238
-polygon,pectra,WA-high,or,pq path,p90,2.03296e+08,1.32945e+07,gwei POL,15.2918
+polygon,pectra,WA-high,wrapped,"account, ECDSA",p90,2.03988e+07,1.32945e+07,gwei POL,1.53438
+polygon,pectra,WA-high,pq,"account, PQ",p90,2.1039e+08,1.32945e+07,gwei POL,15.8254
+polygon,pectra,WA-high,and,"account, ECDSA and PQ",p90,2.13192e+08,1.32945e+07,gwei POL,16.0361
+polygon,pectra,WA-high,or,classical path,p90,2.06533e+07,1.32945e+07,gwei POL,1.55352
+polygon,pectra,WA-high,or,pq path,p90,2.10644e+08,1.32945e+07,gwei POL,15.8445
 polygon,pectra,WA-high,dormant,steady state (native EOA),p90,1.32945e+07,1.32945e+07,gwei POL,1
 polygon,pectra,WA-high,dormant,one-time commitment,p90,2.76094e+07,1.32945e+07,gwei POL,2.07676
-polygon,pectra,WA-high,dormant,one-time migration,p90,2.05456e+08,1.32945e+07,gwei POL,15.4542
+polygon,pectra,WA-high,dormant,one-time migration,p90,2.1255e+08,1.32945e+07,gwei POL,15.9878
 optimism,pectra,WA-high,classical,native EOA,p90,35.2746,35.2746,gwei ETH,1
-optimism,pectra,WA-high,wrapped,"account, ECDSA",p90,41.3774,35.2746,gwei ETH,1.17301
-optimism,pectra,WA-high,pq,"account, PQ",p90,781.515,35.2746,gwei ETH,22.1552
-optimism,pectra,WA-high,and,"account, ECDSA and PQ",p90,791.17,35.2746,gwei ETH,22.4289
-optimism,pectra,WA-high,or,classical path,p90,41.3774,35.2746,gwei ETH,1.17301
-optimism,pectra,WA-high,or,pq path,p90,781.515,35.2746,gwei ETH,22.1552
+optimism,pectra,WA-high,wrapped,"account, ECDSA",p90,52.2264,35.2746,gwei ETH,1.48057
+optimism,pectra,WA-high,pq,"account, PQ",p90,798.442,35.2746,gwei ETH,22.635
+optimism,pectra,WA-high,and,"account, ECDSA and PQ",p90,808.68,35.2746,gwei ETH,22.9253
+optimism,pectra,WA-high,or,classical path,p90,52.8883,35.2746,gwei ETH,1.49933
+optimism,pectra,WA-high,or,pq path,p90,799.104,35.2746,gwei ETH,22.6538
 optimism,pectra,WA-high,dormant,steady state (native EOA),p90,35.2746,35.2746,gwei ETH,1
 optimism,pectra,WA-high,dormant,one-time commitment,p90,71.1808,35.2746,gwei ETH,2.01791
-optimism,pectra,WA-high,dormant,one-time migration,p90,791.97,35.2746,gwei ETH,22.4516
+optimism,pectra,WA-high,dormant,one-time migration,p90,808.897,35.2746,gwei ETH,22.9314
 arbitrum,pectra,WA-high,classical,native EOA,p90,445.356,445.356,gwei ETH,1
-arbitrum,pectra,WA-high,wrapped,"account, ECDSA",p90,530.681,445.356,gwei ETH,1.19159
-arbitrum,pectra,WA-high,pq,"account, PQ",p90,6935.43,445.356,gwei ETH,15.5728
-arbitrum,pectra,WA-high,and,"account, ECDSA and PQ",p90,7022.59,445.356,gwei ETH,15.7685
-arbitrum,pectra,WA-high,or,classical path,p90,530.681,445.356,gwei ETH,1.19159
-arbitrum,pectra,WA-high,or,pq path,p90,6935.43,445.356,gwei ETH,15.5728
+arbitrum,pectra,WA-high,wrapped,"account, ECDSA",p90,682.365,445.356,gwei ETH,1.53218
+arbitrum,pectra,WA-high,pq,"account, PQ",p90,7172.1,445.356,gwei ETH,16.1042
+arbitrum,pectra,WA-high,and,"account, ECDSA and PQ",p90,7267.41,445.356,gwei ETH,16.3182
+arbitrum,pectra,WA-high,or,classical path,p90,690.883,445.356,gwei ETH,1.5513
+arbitrum,pectra,WA-high,or,pq path,p90,7180.61,445.356,gwei ETH,16.1233
 arbitrum,pectra,WA-high,dormant,steady state (native EOA),p90,445.356,445.356,gwei ETH,1
 arbitrum,pectra,WA-high,dormant,one-time commitment,p90,923.826,445.356,gwei ETH,2.07435
-arbitrum,pectra,WA-high,dormant,one-time migration,p90,7010.23,445.356,gwei ETH,15.7407
+arbitrum,pectra,WA-high,dormant,one-time migration,p90,7246.9,445.356,gwei ETH,16.2721

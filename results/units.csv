@@ -9,59 +9,59 @@ bitcoin,-,SLH-DSA-SHA2-128s,or,pq path,vB,2076.7500,111.0000,1965.7500,18.7095,0
 bitcoin,-,SLH-DSA-SHA2-128s,dormant,before sunset (classical leaf),vB,128.2500,111.0000,17.2500,1.1554,0,False
 bitcoin,-,SLH-DSA-SHA2-128s,dormant,after sunset (pq leaf),vB,2076.7500,111.0000,1965.7500,18.7095,0,False
 ethereum,pectra,SLH-DSA-SHA2-128s,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-ethereum,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-ethereum,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",gas,1000374.1000,21000.0000,979374.1000,47.6369,7856,False
-ethereum,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",gas,1004414.1000,21000.0000,983414.1000,47.8292,7921,False
-ethereum,pectra,SLH-DSA-SHA2-128s,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-ethereum,pectra,SLH-DSA-SHA2-128s,or,pq path,gas,1000374.1000,21000.0000,979374.1000,47.6369,7856,False
+ethereum,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+ethereum,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",gas,1012146.5480,21000.0000,991146.5480,48.1975,7856,False
+ethereum,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",gas,1016572.5480,21000.0000,995572.5480,48.4082,7921,False
+ethereum,pectra,SLH-DSA-SHA2-128s,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+ethereum,pectra,SLH-DSA-SHA2-128s,or,pq path,gas,1012548.5480,21000.0000,991548.5480,48.2166,7857,False
 ethereum,pectra,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 ethereum,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-ethereum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,gas,1003786.1000,21000.0000,982786.1000,47.7993,7953,False
+ethereum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,gas,1015558.5480,21000.0000,994558.5480,48.3599,7953,False
 ethereum,glamsterdam,SLH-DSA-SHA2-128s,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",gas,25160.0000,21000.0000,4160.0000,1.1981,65,True
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,pq,"account, PQ",gas,1000374.1000,21000.0000,979374.1000,47.6369,7856,False
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",gas,1004414.1000,21000.0000,983414.1000,47.8292,7921,False
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,or,classical path,gas,25160.0000,21000.0000,4160.0000,1.1981,65,True
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,or,pq path,gas,1000374.1000,21000.0000,979374.1000,47.6369,7856,False
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,pq,"account, PQ",gas,1012146.5480,21000.0000,991146.5480,48.1975,7856,False
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",gas,1016572.5480,21000.0000,995572.5480,48.4082,7921,False
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,or,pq path,gas,1012548.5480,21000.0000,991548.5480,48.2166,7857,False
 ethereum,glamsterdam,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 ethereum,glamsterdam,SLH-DSA-SHA2-128s,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-ethereum,glamsterdam,SLH-DSA-SHA2-128s,dormant,one-time migration,gas,1003786.1000,21000.0000,982786.1000,47.7993,7953,False
+ethereum,glamsterdam,SLH-DSA-SHA2-128s,dormant,one-time migration,gas,1015558.5480,21000.0000,994558.5480,48.3599,7953,False
 ethereum,eip8311,SLH-DSA-SHA2-128s,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-ethereum,eip8311,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",gas,27240.0000,21000.0000,6240.0000,1.2971,65,True
-ethereum,eip8311,SLH-DSA-SHA2-128s,pq,"account, PQ",gas,1000374.1000,21000.0000,979374.1000,47.6369,7856,False
-ethereum,eip8311,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",gas,1004414.1000,21000.0000,983414.1000,47.8292,7921,False
-ethereum,eip8311,SLH-DSA-SHA2-128s,or,classical path,gas,27240.0000,21000.0000,6240.0000,1.2971,65,True
-ethereum,eip8311,SLH-DSA-SHA2-128s,or,pq path,gas,1000374.1000,21000.0000,979374.1000,47.6369,7856,False
+ethereum,eip8311,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+ethereum,eip8311,SLH-DSA-SHA2-128s,pq,"account, PQ",gas,1012146.5480,21000.0000,991146.5480,48.1975,7856,False
+ethereum,eip8311,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",gas,1016572.5480,21000.0000,995572.5480,48.4082,7921,False
+ethereum,eip8311,SLH-DSA-SHA2-128s,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+ethereum,eip8311,SLH-DSA-SHA2-128s,or,pq path,gas,1012548.5480,21000.0000,991548.5480,48.2166,7857,False
 ethereum,eip8311,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 ethereum,eip8311,SLH-DSA-SHA2-128s,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-ethereum,eip8311,SLH-DSA-SHA2-128s,dormant,one-time migration,gas,1003786.1000,21000.0000,982786.1000,47.7993,7953,False
+ethereum,eip8311,SLH-DSA-SHA2-128s,dormant,one-time migration,gas,1015558.5480,21000.0000,994558.5480,48.3599,7953,False
 polygon,pectra,SLH-DSA-SHA2-128s,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-polygon,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-polygon,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",gas,1000374.1000,21000.0000,979374.1000,47.6369,7856,False
-polygon,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",gas,1004414.1000,21000.0000,983414.1000,47.8292,7921,False
-polygon,pectra,SLH-DSA-SHA2-128s,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-polygon,pectra,SLH-DSA-SHA2-128s,or,pq path,gas,1000374.1000,21000.0000,979374.1000,47.6369,7856,False
+polygon,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+polygon,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",gas,1012146.5480,21000.0000,991146.5480,48.1975,7856,False
+polygon,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",gas,1016572.5480,21000.0000,995572.5480,48.4082,7921,False
+polygon,pectra,SLH-DSA-SHA2-128s,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+polygon,pectra,SLH-DSA-SHA2-128s,or,pq path,gas,1012548.5480,21000.0000,991548.5480,48.2166,7857,False
 polygon,pectra,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 polygon,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-polygon,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,gas,1003786.1000,21000.0000,982786.1000,47.7993,7953,False
+polygon,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,gas,1015558.5480,21000.0000,994558.5480,48.3599,7953,False
 optimism,pectra,SLH-DSA-SHA2-128s,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-optimism,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-optimism,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",gas,1000374.1000,21000.0000,979374.1000,47.6369,7856,False
-optimism,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",gas,1004414.1000,21000.0000,983414.1000,47.8292,7921,False
-optimism,pectra,SLH-DSA-SHA2-128s,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-optimism,pectra,SLH-DSA-SHA2-128s,or,pq path,gas,1000374.1000,21000.0000,979374.1000,47.6369,7856,False
+optimism,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+optimism,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",gas,1012146.5480,21000.0000,991146.5480,48.1975,7856,False
+optimism,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",gas,1016572.5480,21000.0000,995572.5480,48.4082,7921,False
+optimism,pectra,SLH-DSA-SHA2-128s,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+optimism,pectra,SLH-DSA-SHA2-128s,or,pq path,gas,1012548.5480,21000.0000,991548.5480,48.2166,7857,False
 optimism,pectra,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 optimism,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-optimism,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,gas,1003786.1000,21000.0000,982786.1000,47.7993,7953,False
+optimism,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,gas,1015558.5480,21000.0000,994558.5480,48.3599,7953,False
 arbitrum,pectra,SLH-DSA-SHA2-128s,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-arbitrum,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-arbitrum,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",gas,1000374.1000,21000.0000,979374.1000,47.6369,7856,False
-arbitrum,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",gas,1004414.1000,21000.0000,983414.1000,47.8292,7921,False
-arbitrum,pectra,SLH-DSA-SHA2-128s,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-arbitrum,pectra,SLH-DSA-SHA2-128s,or,pq path,gas,1000374.1000,21000.0000,979374.1000,47.6369,7856,False
+arbitrum,pectra,SLH-DSA-SHA2-128s,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+arbitrum,pectra,SLH-DSA-SHA2-128s,pq,"account, PQ",gas,1012146.5480,21000.0000,991146.5480,48.1975,7856,False
+arbitrum,pectra,SLH-DSA-SHA2-128s,and,"account, ECDSA and PQ",gas,1016572.5480,21000.0000,995572.5480,48.4082,7921,False
+arbitrum,pectra,SLH-DSA-SHA2-128s,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+arbitrum,pectra,SLH-DSA-SHA2-128s,or,pq path,gas,1012548.5480,21000.0000,991548.5480,48.2166,7857,False
 arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,gas,1003786.1000,21000.0000,982786.1000,47.7993,7953,False
+arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,gas,1015558.5480,21000.0000,994558.5480,48.3599,7953,False
 bitcoin,-,SLH-DSA-SHA2-128f,classical,key path,vB,111.0000,111.0000,0.0000,1.0000,0,False
 bitcoin,-,SLH-DSA-SHA2-128f,classical,P2WPKH (reference),vB,109.5000,111.0000,-1.5000,0.9865,0,False
 bitcoin,-,SLH-DSA-SHA2-128f,wrapped,classical leaf,vB,120.2500,111.0000,9.2500,1.0833,0,False
@@ -72,59 +72,59 @@ bitcoin,-,SLH-DSA-SHA2-128f,or,pq path,vB,4384.7500,111.0000,4273.7500,39.5023,0
 bitcoin,-,SLH-DSA-SHA2-128f,dormant,before sunset (classical leaf),vB,128.2500,111.0000,17.2500,1.1554,0,False
 bitcoin,-,SLH-DSA-SHA2-128f,dormant,after sunset (pq leaf),vB,4384.7500,111.0000,4273.7500,39.5023,0,False
 ethereum,pectra,SLH-DSA-SHA2-128f,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-ethereum,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-ethereum,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",gas,2715413.4000,21000.0000,2694413.4000,129.3054,17088,False
-ethereum,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",gas,2719453.4000,21000.0000,2698453.4000,129.4978,17153,False
-ethereum,pectra,SLH-DSA-SHA2-128f,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-ethereum,pectra,SLH-DSA-SHA2-128f,or,pq path,gas,2715413.4000,21000.0000,2694413.4000,129.3054,17088,False
+ethereum,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+ethereum,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",gas,2729336.9040,21000.0000,2708336.9040,129.9684,17088,False
+ethereum,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",gas,2733762.9040,21000.0000,2712762.9040,130.1792,17153,False
+ethereum,pectra,SLH-DSA-SHA2-128f,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+ethereum,pectra,SLH-DSA-SHA2-128f,or,pq path,gas,2729738.9040,21000.0000,2708738.9040,129.9876,17089,False
 ethereum,pectra,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 ethereum,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-ethereum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,gas,2718825.4000,21000.0000,2697825.4000,129.4679,17185,False
+ethereum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,gas,2732748.9040,21000.0000,2711748.9040,130.1309,17185,False
 ethereum,glamsterdam,SLH-DSA-SHA2-128f,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",gas,25160.0000,21000.0000,4160.0000,1.1981,65,True
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,pq,"account, PQ",gas,2715413.4000,21000.0000,2694413.4000,129.3054,17088,False
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",gas,2719453.4000,21000.0000,2698453.4000,129.4978,17153,False
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,or,classical path,gas,25160.0000,21000.0000,4160.0000,1.1981,65,True
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,or,pq path,gas,2715413.4000,21000.0000,2694413.4000,129.3054,17088,False
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,pq,"account, PQ",gas,2729336.9040,21000.0000,2708336.9040,129.9684,17088,False
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",gas,2733762.9040,21000.0000,2712762.9040,130.1792,17153,False
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,or,pq path,gas,2729738.9040,21000.0000,2708738.9040,129.9876,17089,False
 ethereum,glamsterdam,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 ethereum,glamsterdam,SLH-DSA-SHA2-128f,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-ethereum,glamsterdam,SLH-DSA-SHA2-128f,dormant,one-time migration,gas,2718825.4000,21000.0000,2697825.4000,129.4679,17185,False
+ethereum,glamsterdam,SLH-DSA-SHA2-128f,dormant,one-time migration,gas,2732748.9040,21000.0000,2711748.9040,130.1309,17185,False
 ethereum,eip8311,SLH-DSA-SHA2-128f,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-ethereum,eip8311,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",gas,27240.0000,21000.0000,6240.0000,1.2971,65,True
-ethereum,eip8311,SLH-DSA-SHA2-128f,pq,"account, PQ",gas,2715413.4000,21000.0000,2694413.4000,129.3054,17088,False
-ethereum,eip8311,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",gas,2719453.4000,21000.0000,2698453.4000,129.4978,17153,False
-ethereum,eip8311,SLH-DSA-SHA2-128f,or,classical path,gas,27240.0000,21000.0000,6240.0000,1.2971,65,True
-ethereum,eip8311,SLH-DSA-SHA2-128f,or,pq path,gas,2715413.4000,21000.0000,2694413.4000,129.3054,17088,False
+ethereum,eip8311,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+ethereum,eip8311,SLH-DSA-SHA2-128f,pq,"account, PQ",gas,2729336.9040,21000.0000,2708336.9040,129.9684,17088,False
+ethereum,eip8311,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",gas,2733762.9040,21000.0000,2712762.9040,130.1792,17153,False
+ethereum,eip8311,SLH-DSA-SHA2-128f,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+ethereum,eip8311,SLH-DSA-SHA2-128f,or,pq path,gas,2729738.9040,21000.0000,2708738.9040,129.9876,17089,False
 ethereum,eip8311,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 ethereum,eip8311,SLH-DSA-SHA2-128f,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-ethereum,eip8311,SLH-DSA-SHA2-128f,dormant,one-time migration,gas,2718825.4000,21000.0000,2697825.4000,129.4679,17185,False
+ethereum,eip8311,SLH-DSA-SHA2-128f,dormant,one-time migration,gas,2732748.9040,21000.0000,2711748.9040,130.1309,17185,False
 polygon,pectra,SLH-DSA-SHA2-128f,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-polygon,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-polygon,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",gas,2715413.4000,21000.0000,2694413.4000,129.3054,17088,False
-polygon,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",gas,2719453.4000,21000.0000,2698453.4000,129.4978,17153,False
-polygon,pectra,SLH-DSA-SHA2-128f,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-polygon,pectra,SLH-DSA-SHA2-128f,or,pq path,gas,2715413.4000,21000.0000,2694413.4000,129.3054,17088,False
+polygon,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+polygon,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",gas,2729336.9040,21000.0000,2708336.9040,129.9684,17088,False
+polygon,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",gas,2733762.9040,21000.0000,2712762.9040,130.1792,17153,False
+polygon,pectra,SLH-DSA-SHA2-128f,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+polygon,pectra,SLH-DSA-SHA2-128f,or,pq path,gas,2729738.9040,21000.0000,2708738.9040,129.9876,17089,False
 polygon,pectra,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 polygon,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-polygon,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,gas,2718825.4000,21000.0000,2697825.4000,129.4679,17185,False
+polygon,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,gas,2732748.9040,21000.0000,2711748.9040,130.1309,17185,False
 optimism,pectra,SLH-DSA-SHA2-128f,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-optimism,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-optimism,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",gas,2715413.4000,21000.0000,2694413.4000,129.3054,17088,False
-optimism,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",gas,2719453.4000,21000.0000,2698453.4000,129.4978,17153,False
-optimism,pectra,SLH-DSA-SHA2-128f,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-optimism,pectra,SLH-DSA-SHA2-128f,or,pq path,gas,2715413.4000,21000.0000,2694413.4000,129.3054,17088,False
+optimism,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+optimism,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",gas,2729336.9040,21000.0000,2708336.9040,129.9684,17088,False
+optimism,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",gas,2733762.9040,21000.0000,2712762.9040,130.1792,17153,False
+optimism,pectra,SLH-DSA-SHA2-128f,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+optimism,pectra,SLH-DSA-SHA2-128f,or,pq path,gas,2729738.9040,21000.0000,2708738.9040,129.9876,17089,False
 optimism,pectra,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 optimism,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-optimism,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,gas,2718825.4000,21000.0000,2697825.4000,129.4679,17185,False
+optimism,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,gas,2732748.9040,21000.0000,2711748.9040,130.1309,17185,False
 arbitrum,pectra,SLH-DSA-SHA2-128f,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-arbitrum,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-arbitrum,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",gas,2715413.4000,21000.0000,2694413.4000,129.3054,17088,False
-arbitrum,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",gas,2719453.4000,21000.0000,2698453.4000,129.4978,17153,False
-arbitrum,pectra,SLH-DSA-SHA2-128f,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-arbitrum,pectra,SLH-DSA-SHA2-128f,or,pq path,gas,2715413.4000,21000.0000,2694413.4000,129.3054,17088,False
+arbitrum,pectra,SLH-DSA-SHA2-128f,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+arbitrum,pectra,SLH-DSA-SHA2-128f,pq,"account, PQ",gas,2729336.9040,21000.0000,2708336.9040,129.9684,17088,False
+arbitrum,pectra,SLH-DSA-SHA2-128f,and,"account, ECDSA and PQ",gas,2733762.9040,21000.0000,2712762.9040,130.1792,17153,False
+arbitrum,pectra,SLH-DSA-SHA2-128f,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+arbitrum,pectra,SLH-DSA-SHA2-128f,or,pq path,gas,2729738.9040,21000.0000,2708738.9040,129.9876,17089,False
 arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,gas,2718825.4000,21000.0000,2697825.4000,129.4679,17185,False
+arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,gas,2732748.9040,21000.0000,2711748.9040,130.1309,17185,False
 bitcoin,-,SLH-DSA-SHA2-128-24,classical,key path,vB,111.0000,111.0000,0.0000,1.0000,0,False
 bitcoin,-,SLH-DSA-SHA2-128-24,classical,P2WPKH (reference),vB,109.5000,111.0000,-1.5000,0.9865,0,False
 bitcoin,-,SLH-DSA-SHA2-128-24,wrapped,classical leaf,vB,120.2500,111.0000,9.2500,1.0833,0,False
@@ -135,59 +135,59 @@ bitcoin,-,SLH-DSA-SHA2-128-24,or,pq path,vB,1076.7500,111.0000,965.7500,9.7005,0
 bitcoin,-,SLH-DSA-SHA2-128-24,dormant,before sunset (classical leaf),vB,128.2500,111.0000,17.2500,1.1554,0,False
 bitcoin,-,SLH-DSA-SHA2-128-24,dormant,after sunset (pq leaf),vB,1076.7500,111.0000,965.7500,9.7005,0,False
 ethereum,pectra,SLH-DSA-SHA2-128-24,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-ethereum,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-ethereum,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",gas,235702.4000,21000.0000,214702.4000,11.2239,3856,False
-ethereum,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",gas,239742.4000,21000.0000,218742.4000,11.4163,3921,False
-ethereum,pectra,SLH-DSA-SHA2-128-24,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-ethereum,pectra,SLH-DSA-SHA2-128-24,or,pq path,gas,235702.4000,21000.0000,214702.4000,11.2239,3856,False
+ethereum,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+ethereum,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",gas,246542.8480,21000.0000,225542.8480,11.7401,3856,False
+ethereum,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",gas,250968.8480,21000.0000,229968.8480,11.9509,3921,False
+ethereum,pectra,SLH-DSA-SHA2-128-24,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+ethereum,pectra,SLH-DSA-SHA2-128-24,or,pq path,gas,246944.8480,21000.0000,225944.8480,11.7593,3857,False
 ethereum,pectra,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 ethereum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-ethereum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,gas,239114.4000,21000.0000,218114.4000,11.3864,3953,False
+ethereum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,gas,249954.8480,21000.0000,228954.8480,11.9026,3953,False
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-ethereum,glamsterdam,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",gas,25160.0000,21000.0000,4160.0000,1.1981,65,True
+ethereum,glamsterdam,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,pq,"account, PQ",gas,267784.0000,21000.0000,246784.0000,12.7516,3856,True
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",gas,271944.0000,21000.0000,250944.0000,12.9497,3921,True
-ethereum,glamsterdam,SLH-DSA-SHA2-128-24,or,classical path,gas,25160.0000,21000.0000,4160.0000,1.1981,65,True
-ethereum,glamsterdam,SLH-DSA-SHA2-128-24,or,pq path,gas,267784.0000,21000.0000,246784.0000,12.7516,3856,True
+ethereum,glamsterdam,SLH-DSA-SHA2-128-24,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+ethereum,glamsterdam,SLH-DSA-SHA2-128-24,or,pq path,gas,267848.0000,21000.0000,246848.0000,12.7547,3857,True
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
 ethereum,glamsterdam,SLH-DSA-SHA2-128-24,dormant,one-time migration,gas,269832.0000,21000.0000,248832.0000,12.8491,3953,False
 ethereum,eip8311,SLH-DSA-SHA2-128-24,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-ethereum,eip8311,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",gas,27240.0000,21000.0000,6240.0000,1.2971,65,True
+ethereum,eip8311,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
 ethereum,eip8311,SLH-DSA-SHA2-128-24,pq,"account, PQ",gas,391176.0000,21000.0000,370176.0000,18.6274,3856,True
 ethereum,eip8311,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",gas,397416.0000,21000.0000,376416.0000,18.9246,3921,True
-ethereum,eip8311,SLH-DSA-SHA2-128-24,or,classical path,gas,27240.0000,21000.0000,6240.0000,1.2971,65,True
-ethereum,eip8311,SLH-DSA-SHA2-128-24,or,pq path,gas,391176.0000,21000.0000,370176.0000,18.6274,3856,True
+ethereum,eip8311,SLH-DSA-SHA2-128-24,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+ethereum,eip8311,SLH-DSA-SHA2-128-24,or,pq path,gas,391272.0000,21000.0000,370272.0000,18.6320,3857,True
 ethereum,eip8311,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 ethereum,eip8311,SLH-DSA-SHA2-128-24,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
 ethereum,eip8311,SLH-DSA-SHA2-128-24,dormant,one-time migration,gas,394248.0000,21000.0000,373248.0000,18.7737,3953,False
 polygon,pectra,SLH-DSA-SHA2-128-24,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-polygon,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-polygon,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",gas,235702.4000,21000.0000,214702.4000,11.2239,3856,False
-polygon,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",gas,239742.4000,21000.0000,218742.4000,11.4163,3921,False
-polygon,pectra,SLH-DSA-SHA2-128-24,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-polygon,pectra,SLH-DSA-SHA2-128-24,or,pq path,gas,235702.4000,21000.0000,214702.4000,11.2239,3856,False
+polygon,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+polygon,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",gas,246542.8480,21000.0000,225542.8480,11.7401,3856,False
+polygon,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",gas,250968.8480,21000.0000,229968.8480,11.9509,3921,False
+polygon,pectra,SLH-DSA-SHA2-128-24,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+polygon,pectra,SLH-DSA-SHA2-128-24,or,pq path,gas,246944.8480,21000.0000,225944.8480,11.7593,3857,False
 polygon,pectra,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 polygon,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-polygon,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,gas,239114.4000,21000.0000,218114.4000,11.3864,3953,False
+polygon,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,gas,249954.8480,21000.0000,228954.8480,11.9026,3953,False
 optimism,pectra,SLH-DSA-SHA2-128-24,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-optimism,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-optimism,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",gas,235702.4000,21000.0000,214702.4000,11.2239,3856,False
-optimism,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",gas,239742.4000,21000.0000,218742.4000,11.4163,3921,False
-optimism,pectra,SLH-DSA-SHA2-128-24,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-optimism,pectra,SLH-DSA-SHA2-128-24,or,pq path,gas,235702.4000,21000.0000,214702.4000,11.2239,3856,False
+optimism,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+optimism,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",gas,246542.8480,21000.0000,225542.8480,11.7401,3856,False
+optimism,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",gas,250968.8480,21000.0000,229968.8480,11.9509,3921,False
+optimism,pectra,SLH-DSA-SHA2-128-24,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+optimism,pectra,SLH-DSA-SHA2-128-24,or,pq path,gas,246944.8480,21000.0000,225944.8480,11.7593,3857,False
 optimism,pectra,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 optimism,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-optimism,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,gas,239114.4000,21000.0000,218114.4000,11.3864,3953,False
+optimism,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,gas,249954.8480,21000.0000,228954.8480,11.9026,3953,False
 arbitrum,pectra,SLH-DSA-SHA2-128-24,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-arbitrum,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-arbitrum,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",gas,235702.4000,21000.0000,214702.4000,11.2239,3856,False
-arbitrum,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",gas,239742.4000,21000.0000,218742.4000,11.4163,3921,False
-arbitrum,pectra,SLH-DSA-SHA2-128-24,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-arbitrum,pectra,SLH-DSA-SHA2-128-24,or,pq path,gas,235702.4000,21000.0000,214702.4000,11.2239,3856,False
+arbitrum,pectra,SLH-DSA-SHA2-128-24,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+arbitrum,pectra,SLH-DSA-SHA2-128-24,pq,"account, PQ",gas,246542.8480,21000.0000,225542.8480,11.7401,3856,False
+arbitrum,pectra,SLH-DSA-SHA2-128-24,and,"account, ECDSA and PQ",gas,250968.8480,21000.0000,229968.8480,11.9509,3921,False
+arbitrum,pectra,SLH-DSA-SHA2-128-24,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+arbitrum,pectra,SLH-DSA-SHA2-128-24,or,pq path,gas,246944.8480,21000.0000,225944.8480,11.7593,3857,False
 arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,gas,239114.4000,21000.0000,218114.4000,11.3864,3953,False
+arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,gas,249954.8480,21000.0000,228954.8480,11.9026,3953,False
 bitcoin,-,WA-ordinary,classical,key path,vB,111.0000,111.0000,0.0000,1.0000,0,False
 bitcoin,-,WA-ordinary,classical,P2WPKH (reference),vB,109.5000,111.0000,-1.5000,0.9865,0,False
 bitcoin,-,WA-ordinary,wrapped,classical leaf,vB,120.2500,111.0000,9.2500,1.0833,0,False
@@ -198,59 +198,59 @@ bitcoin,-,WA-ordinary,or,pq path,vB,1724.7500,111.0000,1613.7500,15.5383,0,False
 bitcoin,-,WA-ordinary,dormant,before sunset (classical leaf),vB,128.2500,111.0000,17.2500,1.1554,0,False
 bitcoin,-,WA-ordinary,dormant,after sunset (pq leaf),vB,1724.7500,111.0000,1613.7500,15.5383,0,False
 ethereum,pectra,WA-ordinary,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-ethereum,pectra,WA-ordinary,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-ethereum,pectra,WA-ordinary,pq,"account, PQ",gas,384772.0000,21000.0000,363772.0000,18.3225,6448,False
-ethereum,pectra,WA-ordinary,and,"account, ECDSA and PQ",gas,388812.0000,21000.0000,367812.0000,18.5149,6513,False
-ethereum,pectra,WA-ordinary,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-ethereum,pectra,WA-ordinary,or,pq path,gas,384772.0000,21000.0000,363772.0000,18.3225,6448,False
+ethereum,pectra,WA-ordinary,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+ethereum,pectra,WA-ordinary,pq,"account, PQ",gas,396216.3840,21000.0000,375216.3840,18.8674,6448,False
+ethereum,pectra,WA-ordinary,and,"account, ECDSA and PQ",gas,400642.3840,21000.0000,379642.3840,19.0782,6513,False
+ethereum,pectra,WA-ordinary,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+ethereum,pectra,WA-ordinary,or,pq path,gas,396618.3840,21000.0000,375618.3840,18.8866,6449,False
 ethereum,pectra,WA-ordinary,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 ethereum,pectra,WA-ordinary,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-ethereum,pectra,WA-ordinary,dormant,one-time migration,gas,388184.0000,21000.0000,367184.0000,18.4850,6545,False
+ethereum,pectra,WA-ordinary,dormant,one-time migration,gas,399628.3840,21000.0000,378628.3840,19.0299,6545,False
 ethereum,glamsterdam,WA-ordinary,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-ethereum,glamsterdam,WA-ordinary,wrapped,"account, ECDSA",gas,25160.0000,21000.0000,4160.0000,1.1981,65,True
+ethereum,glamsterdam,WA-ordinary,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
 ethereum,glamsterdam,WA-ordinary,pq,"account, PQ",gas,433672.0000,21000.0000,412672.0000,20.6510,6448,True
 ethereum,glamsterdam,WA-ordinary,and,"account, ECDSA and PQ",gas,437832.0000,21000.0000,416832.0000,20.8491,6513,True
-ethereum,glamsterdam,WA-ordinary,or,classical path,gas,25160.0000,21000.0000,4160.0000,1.1981,65,True
-ethereum,glamsterdam,WA-ordinary,or,pq path,gas,433672.0000,21000.0000,412672.0000,20.6510,6448,True
+ethereum,glamsterdam,WA-ordinary,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+ethereum,glamsterdam,WA-ordinary,or,pq path,gas,433736.0000,21000.0000,412736.0000,20.6541,6449,True
 ethereum,glamsterdam,WA-ordinary,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 ethereum,glamsterdam,WA-ordinary,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
 ethereum,glamsterdam,WA-ordinary,dormant,one-time migration,gas,435720.0000,21000.0000,414720.0000,20.7486,6545,False
 ethereum,eip8311,WA-ordinary,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-ethereum,eip8311,WA-ordinary,wrapped,"account, ECDSA",gas,27240.0000,21000.0000,6240.0000,1.2971,65,True
+ethereum,eip8311,WA-ordinary,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
 ethereum,eip8311,WA-ordinary,pq,"account, PQ",gas,640008.0000,21000.0000,619008.0000,30.4766,6448,True
 ethereum,eip8311,WA-ordinary,and,"account, ECDSA and PQ",gas,646248.0000,21000.0000,625248.0000,30.7737,6513,True
-ethereum,eip8311,WA-ordinary,or,classical path,gas,27240.0000,21000.0000,6240.0000,1.2971,65,True
-ethereum,eip8311,WA-ordinary,or,pq path,gas,640008.0000,21000.0000,619008.0000,30.4766,6448,True
+ethereum,eip8311,WA-ordinary,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+ethereum,eip8311,WA-ordinary,or,pq path,gas,640104.0000,21000.0000,619104.0000,30.4811,6449,True
 ethereum,eip8311,WA-ordinary,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 ethereum,eip8311,WA-ordinary,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
 ethereum,eip8311,WA-ordinary,dormant,one-time migration,gas,643080.0000,21000.0000,622080.0000,30.6229,6545,False
 polygon,pectra,WA-ordinary,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-polygon,pectra,WA-ordinary,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-polygon,pectra,WA-ordinary,pq,"account, PQ",gas,384772.0000,21000.0000,363772.0000,18.3225,6448,False
-polygon,pectra,WA-ordinary,and,"account, ECDSA and PQ",gas,388812.0000,21000.0000,367812.0000,18.5149,6513,False
-polygon,pectra,WA-ordinary,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-polygon,pectra,WA-ordinary,or,pq path,gas,384772.0000,21000.0000,363772.0000,18.3225,6448,False
+polygon,pectra,WA-ordinary,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+polygon,pectra,WA-ordinary,pq,"account, PQ",gas,396216.3840,21000.0000,375216.3840,18.8674,6448,False
+polygon,pectra,WA-ordinary,and,"account, ECDSA and PQ",gas,400642.3840,21000.0000,379642.3840,19.0782,6513,False
+polygon,pectra,WA-ordinary,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+polygon,pectra,WA-ordinary,or,pq path,gas,396618.3840,21000.0000,375618.3840,18.8866,6449,False
 polygon,pectra,WA-ordinary,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 polygon,pectra,WA-ordinary,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-polygon,pectra,WA-ordinary,dormant,one-time migration,gas,388184.0000,21000.0000,367184.0000,18.4850,6545,False
+polygon,pectra,WA-ordinary,dormant,one-time migration,gas,399628.3840,21000.0000,378628.3840,19.0299,6545,False
 optimism,pectra,WA-ordinary,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-optimism,pectra,WA-ordinary,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-optimism,pectra,WA-ordinary,pq,"account, PQ",gas,384772.0000,21000.0000,363772.0000,18.3225,6448,False
-optimism,pectra,WA-ordinary,and,"account, ECDSA and PQ",gas,388812.0000,21000.0000,367812.0000,18.5149,6513,False
-optimism,pectra,WA-ordinary,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-optimism,pectra,WA-ordinary,or,pq path,gas,384772.0000,21000.0000,363772.0000,18.3225,6448,False
+optimism,pectra,WA-ordinary,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+optimism,pectra,WA-ordinary,pq,"account, PQ",gas,396216.3840,21000.0000,375216.3840,18.8674,6448,False
+optimism,pectra,WA-ordinary,and,"account, ECDSA and PQ",gas,400642.3840,21000.0000,379642.3840,19.0782,6513,False
+optimism,pectra,WA-ordinary,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+optimism,pectra,WA-ordinary,or,pq path,gas,396618.3840,21000.0000,375618.3840,18.8866,6449,False
 optimism,pectra,WA-ordinary,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 optimism,pectra,WA-ordinary,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-optimism,pectra,WA-ordinary,dormant,one-time migration,gas,388184.0000,21000.0000,367184.0000,18.4850,6545,False
+optimism,pectra,WA-ordinary,dormant,one-time migration,gas,399628.3840,21000.0000,378628.3840,19.0299,6545,False
 arbitrum,pectra,WA-ordinary,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-arbitrum,pectra,WA-ordinary,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-arbitrum,pectra,WA-ordinary,pq,"account, PQ",gas,384772.0000,21000.0000,363772.0000,18.3225,6448,False
-arbitrum,pectra,WA-ordinary,and,"account, ECDSA and PQ",gas,388812.0000,21000.0000,367812.0000,18.5149,6513,False
-arbitrum,pectra,WA-ordinary,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-arbitrum,pectra,WA-ordinary,or,pq path,gas,384772.0000,21000.0000,363772.0000,18.3225,6448,False
+arbitrum,pectra,WA-ordinary,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+arbitrum,pectra,WA-ordinary,pq,"account, PQ",gas,396216.3840,21000.0000,375216.3840,18.8674,6448,False
+arbitrum,pectra,WA-ordinary,and,"account, ECDSA and PQ",gas,400642.3840,21000.0000,379642.3840,19.0782,6513,False
+arbitrum,pectra,WA-ordinary,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+arbitrum,pectra,WA-ordinary,or,pq path,gas,396618.3840,21000.0000,375618.3840,18.8866,6449,False
 arbitrum,pectra,WA-ordinary,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 arbitrum,pectra,WA-ordinary,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-arbitrum,pectra,WA-ordinary,dormant,one-time migration,gas,388184.0000,21000.0000,367184.0000,18.4850,6545,False
+arbitrum,pectra,WA-ordinary,dormant,one-time migration,gas,399628.3840,21000.0000,378628.3840,19.0299,6545,False
 bitcoin,-,WA-high,classical,key path,vB,111.0000,111.0000,0.0000,1.0000,0,False
 bitcoin,-,WA-high,classical,P2WPKH (reference),vB,109.5000,111.0000,-1.5000,0.9865,0,False
 bitcoin,-,WA-high,wrapped,classical leaf,vB,120.2500,111.0000,9.2500,1.0833,0,False
@@ -261,56 +261,56 @@ bitcoin,-,WA-high,or,pq path,vB,1468.7500,111.0000,1357.7500,13.2320,0,False
 bitcoin,-,WA-high,dormant,before sunset (classical leaf),vB,128.2500,111.0000,17.2500,1.1554,0,False
 bitcoin,-,WA-high,dormant,after sunset (pq leaf),vB,1468.7500,111.0000,1357.7500,13.2320,0,False
 ethereum,pectra,WA-high,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-ethereum,pectra,WA-high,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-ethereum,pectra,WA-high,pq,"account, PQ",gas,321126.8000,21000.0000,300126.8000,15.2918,5424,False
-ethereum,pectra,WA-high,and,"account, ECDSA and PQ",gas,325166.8000,21000.0000,304166.8000,15.4841,5489,False
-ethereum,pectra,WA-high,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-ethereum,pectra,WA-high,or,pq path,gas,321126.8000,21000.0000,300126.8000,15.2918,5424,False
+ethereum,pectra,WA-high,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+ethereum,pectra,WA-high,pq,"account, PQ",gas,332332.5920,21000.0000,311332.5920,15.8254,5424,False
+ethereum,pectra,WA-high,and,"account, ECDSA and PQ",gas,336758.5920,21000.0000,315758.5920,16.0361,5489,False
+ethereum,pectra,WA-high,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+ethereum,pectra,WA-high,or,pq path,gas,332734.5920,21000.0000,311734.5920,15.8445,5425,False
 ethereum,pectra,WA-high,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 ethereum,pectra,WA-high,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-ethereum,pectra,WA-high,dormant,one-time migration,gas,324538.8000,21000.0000,303538.8000,15.4542,5521,False
+ethereum,pectra,WA-high,dormant,one-time migration,gas,335744.5920,21000.0000,314744.5920,15.9878,5521,False
 ethereum,glamsterdam,WA-high,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-ethereum,glamsterdam,WA-high,wrapped,"account, ECDSA",gas,25160.0000,21000.0000,4160.0000,1.1981,65,True
+ethereum,glamsterdam,WA-high,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
 ethereum,glamsterdam,WA-high,pq,"account, PQ",gas,368136.0000,21000.0000,347136.0000,17.5303,5424,True
 ethereum,glamsterdam,WA-high,and,"account, ECDSA and PQ",gas,372296.0000,21000.0000,351296.0000,17.7284,5489,True
-ethereum,glamsterdam,WA-high,or,classical path,gas,25160.0000,21000.0000,4160.0000,1.1981,65,True
-ethereum,glamsterdam,WA-high,or,pq path,gas,368136.0000,21000.0000,347136.0000,17.5303,5424,True
+ethereum,glamsterdam,WA-high,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+ethereum,glamsterdam,WA-high,or,pq path,gas,368200.0000,21000.0000,347200.0000,17.5333,5425,True
 ethereum,glamsterdam,WA-high,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 ethereum,glamsterdam,WA-high,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
 ethereum,glamsterdam,WA-high,dormant,one-time migration,gas,370184.0000,21000.0000,349184.0000,17.6278,5521,False
 ethereum,eip8311,WA-high,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-ethereum,eip8311,WA-high,wrapped,"account, ECDSA",gas,27240.0000,21000.0000,6240.0000,1.2971,65,True
+ethereum,eip8311,WA-high,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
 ethereum,eip8311,WA-high,pq,"account, PQ",gas,541704.0000,21000.0000,520704.0000,25.7954,5424,True
 ethereum,eip8311,WA-high,and,"account, ECDSA and PQ",gas,547944.0000,21000.0000,526944.0000,26.0926,5489,True
-ethereum,eip8311,WA-high,or,classical path,gas,27240.0000,21000.0000,6240.0000,1.2971,65,True
-ethereum,eip8311,WA-high,or,pq path,gas,541704.0000,21000.0000,520704.0000,25.7954,5424,True
+ethereum,eip8311,WA-high,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+ethereum,eip8311,WA-high,or,pq path,gas,541800.0000,21000.0000,520800.0000,25.8000,5425,True
 ethereum,eip8311,WA-high,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 ethereum,eip8311,WA-high,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
 ethereum,eip8311,WA-high,dormant,one-time migration,gas,544776.0000,21000.0000,523776.0000,25.9417,5521,False
 polygon,pectra,WA-high,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-polygon,pectra,WA-high,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-polygon,pectra,WA-high,pq,"account, PQ",gas,321126.8000,21000.0000,300126.8000,15.2918,5424,False
-polygon,pectra,WA-high,and,"account, ECDSA and PQ",gas,325166.8000,21000.0000,304166.8000,15.4841,5489,False
-polygon,pectra,WA-high,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-polygon,pectra,WA-high,or,pq path,gas,321126.8000,21000.0000,300126.8000,15.2918,5424,False
+polygon,pectra,WA-high,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+polygon,pectra,WA-high,pq,"account, PQ",gas,332332.5920,21000.0000,311332.5920,15.8254,5424,False
+polygon,pectra,WA-high,and,"account, ECDSA and PQ",gas,336758.5920,21000.0000,315758.5920,16.0361,5489,False
+polygon,pectra,WA-high,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+polygon,pectra,WA-high,or,pq path,gas,332734.5920,21000.0000,311734.5920,15.8445,5425,False
 polygon,pectra,WA-high,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 polygon,pectra,WA-high,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-polygon,pectra,WA-high,dormant,one-time migration,gas,324538.8000,21000.0000,303538.8000,15.4542,5521,False
+polygon,pectra,WA-high,dormant,one-time migration,gas,335744.5920,21000.0000,314744.5920,15.9878,5521,False
 optimism,pectra,WA-high,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-optimism,pectra,WA-high,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-optimism,pectra,WA-high,pq,"account, PQ",gas,321126.8000,21000.0000,300126.8000,15.2918,5424,False
-optimism,pectra,WA-high,and,"account, ECDSA and PQ",gas,325166.8000,21000.0000,304166.8000,15.4841,5489,False
-optimism,pectra,WA-high,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-optimism,pectra,WA-high,or,pq path,gas,321126.8000,21000.0000,300126.8000,15.2918,5424,False
+optimism,pectra,WA-high,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+optimism,pectra,WA-high,pq,"account, PQ",gas,332332.5920,21000.0000,311332.5920,15.8254,5424,False
+optimism,pectra,WA-high,and,"account, ECDSA and PQ",gas,336758.5920,21000.0000,315758.5920,16.0361,5489,False
+optimism,pectra,WA-high,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+optimism,pectra,WA-high,or,pq path,gas,332734.5920,21000.0000,311734.5920,15.8445,5425,False
 optimism,pectra,WA-high,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 optimism,pectra,WA-high,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-optimism,pectra,WA-high,dormant,one-time migration,gas,324538.8000,21000.0000,303538.8000,15.4542,5521,False
+optimism,pectra,WA-high,dormant,one-time migration,gas,335744.5920,21000.0000,314744.5920,15.9878,5521,False
 arbitrum,pectra,WA-high,classical,native EOA,gas,21000.0000,21000.0000,0.0000,1.0000,65,False
-arbitrum,pectra,WA-high,wrapped,"account, ECDSA",gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-arbitrum,pectra,WA-high,pq,"account, PQ",gas,321126.8000,21000.0000,300126.8000,15.2918,5424,False
-arbitrum,pectra,WA-high,and,"account, ECDSA and PQ",gas,325166.8000,21000.0000,304166.8000,15.4841,5489,False
-arbitrum,pectra,WA-high,or,classical path,gas,25040.0000,21000.0000,4040.0000,1.1924,65,False
-arbitrum,pectra,WA-high,or,pq path,gas,321126.8000,21000.0000,300126.8000,15.2918,5424,False
+arbitrum,pectra,WA-high,wrapped,"account, ECDSA",gas,32222.0000,21000.0000,11222.0000,1.5344,65,False
+arbitrum,pectra,WA-high,pq,"account, PQ",gas,332332.5920,21000.0000,311332.5920,15.8254,5424,False
+arbitrum,pectra,WA-high,and,"account, ECDSA and PQ",gas,336758.5920,21000.0000,315758.5920,16.0361,5489,False
+arbitrum,pectra,WA-high,or,classical path,gas,32624.0000,21000.0000,11624.0000,1.5535,66,False
+arbitrum,pectra,WA-high,or,pq path,gas,332734.5920,21000.0000,311734.5920,15.8445,5425,False
 arbitrum,pectra,WA-high,dormant,steady state (native EOA),gas,21000.0000,21000.0000,0.0000,1.0000,65,False
 arbitrum,pectra,WA-high,dormant,one-time commitment,gas,43612.0000,21000.0000,22612.0000,2.0768,97,False
-arbitrum,pectra,WA-high,dormant,one-time migration,gas,324538.8000,21000.0000,303538.8000,15.4542,5521,False
+arbitrum,pectra,WA-high,dormant,one-time migration,gas,335744.5920,21000.0000,314744.5920,15.9878,5521,False

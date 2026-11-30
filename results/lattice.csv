@@ -1,0 +1,41 @@
+scheme,chain,impl,regime,mode,cost,premium,floor_binds
+Falcon-512,bitcoin,-,-,pq,504.25,4.542792792792793,
+Falcon-512,bitcoin,-,-,and,529.0,4.7657657657657655,
+Falcon-512,ethereum,Solidity (NIST),pectra,pq,4877461.179,232.2600561428571,0
+Falcon-512,ethereum,Solidity (NIST),pectra,and,4881887.179,232.47081804761902,0
+Falcon-512,ethereum,Solidity (NIST),glamsterdam,pq,4877461.179,232.2600561428571,0
+Falcon-512,ethereum,Solidity (NIST),glamsterdam,and,4881887.179,232.47081804761902,0
+Falcon-512,ethereum,Solidity (NIST),eip8311,pq,4877461.179,232.2600561428571,0
+Falcon-512,ethereum,Solidity (NIST),eip8311,and,4881887.179,232.47081804761902,0
+Falcon-512,ethereum,Solidity (EVM-friendly),pectra,pq,1605954.179,76.47400852380953,0
+Falcon-512,ethereum,Solidity (EVM-friendly),pectra,and,1610380.179,76.68477042857143,0
+Falcon-512,ethereum,Solidity (EVM-friendly),glamsterdam,pq,1605954.179,76.47400852380953,0
+Falcon-512,ethereum,Solidity (EVM-friendly),glamsterdam,and,1610380.179,76.68477042857143,0
+Falcon-512,ethereum,Solidity (EVM-friendly),eip8311,pq,1605954.179,76.47400852380953,0
+Falcon-512,ethereum,Solidity (EVM-friendly),eip8311,and,1610380.179,76.68477042857143,0
+Falcon-512,ethereum,precompile (EIP-8052),pectra,pq,83520,3.9771428571428573,1
+Falcon-512,ethereum,precompile (EIP-8052),pectra,and,86120,4.100952380952381,1
+Falcon-512,ethereum,precompile (EIP-8052),glamsterdam,pq,121032,5.763428571428571,1
+Falcon-512,ethereum,precompile (EIP-8052),glamsterdam,and,125192,5.9615238095238094,1
+Falcon-512,ethereum,precompile (EIP-8052),eip8311,pq,171048,8.145142857142858,1
+Falcon-512,ethereum,precompile (EIP-8052),eip8311,and,177288,8.442285714285715,1
+ML-DSA-44,bitcoin,-,-,pq,1046.5,9.427927927927929,
+ML-DSA-44,bitcoin,-,-,and,1071.25,9.6509009009009,
+ML-DSA-44,ethereum,Solidity (NIST),pectra,pq,1286828.556,61.27755028571429,0
+ML-DSA-44,ethereum,Solidity (NIST),pectra,and,1291254.556,61.488312190476194,0
+ML-DSA-44,ethereum,Solidity (NIST),glamsterdam,pq,1286828.556,61.27755028571429,0
+ML-DSA-44,ethereum,Solidity (NIST),glamsterdam,and,1291254.556,61.488312190476194,0
+ML-DSA-44,ethereum,Solidity (NIST),eip8311,pq,1286828.556,61.27755028571429,0
+ML-DSA-44,ethereum,Solidity (NIST),eip8311,and,1291254.556,61.488312190476194,0
+ML-DSA-44,ethereum,Solidity (EVM-friendly),pectra,pq,939337.556,44.73035980952381,0
+ML-DSA-44,ethereum,Solidity (EVM-friendly),pectra,and,943763.556,44.941121714285714,0
+ML-DSA-44,ethereum,Solidity (EVM-friendly),glamsterdam,pq,939337.556,44.73035980952381,0
+ML-DSA-44,ethereum,Solidity (EVM-friendly),glamsterdam,and,943763.556,44.941121714285714,0
+ML-DSA-44,ethereum,Solidity (EVM-friendly),eip8311,pq,939337.556,44.73035980952381,0
+ML-DSA-44,ethereum,Solidity (EVM-friendly),eip8311,and,943763.556,44.941121714285714,0
+ML-DSA-44,ethereum,precompile (EIP-8051),pectra,pq,170280,8.108571428571429,1
+ML-DSA-44,ethereum,precompile (EIP-8051),pectra,and,172880,8.232380952380952,1
+ML-DSA-44,ethereum,precompile (EIP-8051),glamsterdam,pq,259848,12.373714285714286,1
+ML-DSA-44,ethereum,precompile (EIP-8051),glamsterdam,and,264008,12.571809523809524,1
+ML-DSA-44,ethereum,precompile (EIP-8051),eip8311,pq,379272,18.06057142857143,1
+ML-DSA-44,ethereum,precompile (EIP-8051),eip8311,and,385512,18.357714285714287,1

@@ -1,4 +1,4 @@
-chain,pq_set,tx_rate,tx_per_year,t_activation,units,and_tx,dormant_tx,migration,native_p50,native_p90
+chain,pq_set,tx_rate,tx_per_year,t_activation,units,and_tx,dormant_tx,first_pq,native_p50,native_p90
 bitcoin,SLH-DSA-SHA2-128s,median,2,3,9714.75,2093.5,128.25,2076.75,5.06555e-05,0.00038859
 bitcoin,SLH-DSA-SHA2-128s,median,2,5,17575.8,2093.5,128.25,2076.75,9.1645e-05,0.00070303
 bitcoin,SLH-DSA-SHA2-128s,median,2,10,37228.2,2093.5,128.25,2076.75,0.000194119,0.00148913

@@ -8,32 +8,32 @@ from hybridcost import transition as tr
 from hybridcost.schemes import SCHNORR_BTC, SLH_128S, SLH_128_24
 
 
-def test_migration_years_by_hand():
-    # 1,000,000 vB per block, 52,596 blocks per year
+def test_backlog_years_by_hand():
     blocks_per_year = 365.25 * 24 * 6
-    assert tr.migration_years("bitcoin", blocks_per_year, 1_000_000, 1.0) == pytest.approx(1.0)
-    # 60M gas per 12 s block: 1M accounts at 60M gas each fill 1M blocks = 12M s
-    assert tr.migration_years("ethereum", 1_000_000, 60_000_000, 1.0) == pytest.approx(
+    assert tr.backlog_years("bitcoin", blocks_per_year, 1_000_000, 1.0) == pytest.approx(1.0)
+    assert tr.backlog_years("ethereum", 1_000_000, 60_000_000, 1.0) == pytest.approx(
         12e6 / tr.SECONDS_PER_YEAR)
 
 
-def test_migration_input_is_marginal():
-    # one input = 41 non-witness bytes plus its witness at a quarter weight
+def test_classical_move_matches_published_lower_bound():
+    """Pont et al. (arXiv:2410.16965): 186,676,874 UTXOs need at least 76.16 days of full blocks
+    with about 58.75 vB per UTXO. Our per-input size (68 vB, one P2WPKH input) gives the same
+    order: about 88 days for that population."""
+    assert tr.CLASSICAL_MOVE["bitcoin"] == 68.0
+    days = tr.backlog_years("bitcoin", 186_676_874, 58.75, 1.0) * 365.25
+    assert days == pytest.approx(76.16, rel=0.01)
+
+
+def test_backlog_input_is_marginal():
     w = btc.witness_bytes([SLH_128S.sig, btc.leaf_pq(SLH_128S), btc.control_block(1)])
     assert btc.migration_input_vbytes(SCHNORR_BTC, SLH_128S) == 41 + w / 4
 
 
-def test_smaller_signatures_migrate_faster():
+def test_smaller_signatures_shorten_the_backlog():
     n = tr.POPULATIONS[("bitcoin", "UTXOs")]
-    d = [tr.migration_years("bitcoin", n, tr.account_costs("bitcoin", q).migration_unit, 1.0)
+    d = [tr.backlog_years("bitcoin", n, tr.account_costs("bitcoin", q).backlog_unit, 1.0)
          for q in (SLH_128_24, SLH_128S)]
-    assert d[0] < d[1]
-
-
-def test_p_fail_limits():
-    assert tr.p_fail(warning=2, duration=1, surprise=0) == 0
-    assert tr.p_fail(warning=1, duration=4, surprise=0) == pytest.approx(0.75)
-    assert tr.p_fail(warning=0, duration=4, surprise=0.3) == pytest.approx(1.0)
+    assert tr.backlog_years("bitcoin", n, tr.CLASSICAL_MOVE["bitcoin"], 1.0) < d[0] < d[1]
 
 
 def test_breakeven_edge_cases():
@@ -43,5 +43,5 @@ def test_breakeven_edge_cases():
 
 
 def test_fee_difference_formula():
-    ac = tr.AccountCosts(and_tx=10, dormant_tx=2, migration=5, migration_unit=5)
+    ac = tr.AccountCosts(and_tx=10, dormant_tx=2, first_pq=5, backlog_unit=5)
     assert tr.fee_difference(ac, n_per_year=3, t_activation=4) == 3 * 4 * 8 - 5

@@ -81,28 +81,31 @@ Two strategies for one account until an activation event at T_a years (a BIP-361
 or an EIP-8425-style freeze):
 
 * **AND-now**: every transaction uses the AND composition from today.
-* **dormant**: transactions stay classical; at activation the account migrates with one
-  PQ-signed transaction.
+* **dormant**: transactions stay classical; at activation a consensus rule disables the classical
+  path, which protects the account at once, and its first later transaction carries a PQ
+  signature.
 
 | Quantity | Definition |
 |---|---|
-| Fee difference | dF = n T_a (C_and - C_dormant) - C_migration, n transactions per year |
-| Migration time | D = N u / (s K): N exposed accounts, u units per migration, share s of capacity K |
-| Dormant failure | P_fail = pi + (1 - pi) max(0, 1 - W / D): warning W years, surprise probability pi |
-| Break-even value | V* = dF / (p_q P_fail): p_q is the probability of a CRQC before activation |
+| Fee difference | dF = n T_a (C_and - C_dormant) - C_first, n transactions per year |
+| Break-even value | V* = dF / (p_q pi): p_q is the probability of a CRQC before activation, pi the probability that an attack precedes activation |
+| Backlog | D = N u / (s K): N accounts, u block-space units of one PQ-signed first transaction, share s of capacity K |
+| Classical move | the same D with u = one P2WPKH input (68 vB) or one Ethereum transfer (21,000 gas): moving legacy funds before an attack |
+
+The classical-move figure for Bitcoin (77 days for 164.0 million outputs) agrees with the 76-day
+lower bound of Pont et al. (arXiv:2410.16965) for 186.7 million outputs at about 59 vB each.
 
 Inputs: transaction rates are the median, p90 and p99 annual signature counts of active keys
 (hbs-workload v1.5). Populations: Bitcoin 163,986,105 UTXOs (txoutset.info, 4 Nov 2026) and
 58.51 million addresses with a balance (Santiment, Mar 2026); Ethereum more than 200 million
 addresses with a balance (Santiment, Jul 2026). Capacity: 1,000,000 vB per Bitcoin block,
-60,000,000 gas per Ethereum block. Fees are at normal price levels (the fee spike of a mass
-migration is not modelled, which favours dormant) and undiscounted.
+60,000,000 gas per Ethereum block. Fees are at normal price levels and undiscounted.
 
 | File | Content |
 |---|---|
-| `results/migration_capacity.csv` | years to migrate every exposed account, per set, population and share |
+| `results/backlog.csv` | years to process one transaction per account (classical moves and PQ first transactions), per set, population and share |
 | `results/transition_fees.csv` | per-account fee difference in units and native currency (p50, p90) |
-| `results/breakeven.csv` | P_fail and break-even account value over the scenario grid |
+| `results/breakeven.csv` | break-even account value over the scenario grid (pi, p_q, rate, T_a) |
 
 ## Measured gas (`gasbench/`)
 

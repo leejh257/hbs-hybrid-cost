@@ -3,28 +3,31 @@
 Two strategies for one account, from today (t = 0) until an activation event at t = T_a (a
 BIP-361-style sunset or an EIP-8425-style freeze), after which both pay the PQ cost:
 
-  AND-now   every transaction uses the AND composition from today; no emergency step.
+  AND-now   every transaction uses the AND composition from today.
   dormant   transactions stay classical (Bitcoin: classical leaf of a {classical, pq} P2MR tree;
-            EVM: native EOA plus a one-time commitment); at activation the account migrates with
-            one PQ-signed transaction.
+            EVM: native EOA plus a one-time commitment). At activation a consensus rule disables
+            the classical path, which protects the account at once; its first transaction after
+            activation carries a PQ signature (Bitcoin: a spend through the PQ leaf; EVM: a
+            migration transaction that opens the commitment).
 
 Fee difference until activation (undiscounted, per account):
-    dF = n * T_a * (C_and - C_dormant) - C_migration
-with n transactions per year. One-time set-up costs common to both strategies (moving funds into
-the new output type, registering a key or delegating the account) cancel and are left out.
+    dF = n * T_a * (C_and - C_dormant) - C_first
+with n transactions per year and C_first the first post-activation transaction. One-time set-up
+costs common to both strategies (moving funds into the new output type, registering a key or
+delegating the account) cancel and are left out.
 
-Risk of the dormant strategy. If activation is triggered by a warning that comes W years before
-a cryptographically relevant quantum computer, and all exposed accounts must migrate through
-block space shared at fraction s, the migration lasts D = N * u / (s * capacity) years (N
-accounts, u units per migration). With a fraction pi of surprise scenarios (no usable warning),
-and a random position in the migration queue, the chance that an account is still exposed when
-the attack starts is
-    P_fail = pi + (1 - pi) * max(0, 1 - W / D).
-AND-now is not exposed (forgery needs both signatures). With p_q the probability that a CRQC
-appears before activation, the break-even account value at which AND-now pays for itself is
-    V* = dF / (p_q * P_fail)       (native currency; infinite when the risk is zero)
-Fees are taken at normal price levels; the fee spike of a mass migration is not modelled, which
-favours the dormant strategy.
+Risk. Because activation protects dormant accounts immediately, the dormant strategy loses only
+if a CRQC is used against its classical path before activation. With p_q the probability that a
+CRQC appears before T_a and pi the probability that, given one, the attack precedes activation
+(no usable warning), the break-even account value at which AND-now pays for itself is
+    V* = dF / (p_q * pi)       (native currency; infinite when the risk is zero)
+
+Backlog. Dormant accounts do not need a transaction to be safe, but each needs one PQ-signed
+transaction before it can move its funds again. If all N of them want to transact, the chain
+needs D = N * u / (s * K) years (u block-space units per transaction, share s of capacity K) to
+clear the backlog. For comparison, moving every legacy output to a quantum-safe output before an
+attack uses classical signatures and takes a fraction of that time (cf. the 76-day lower bound
+of Pont et al. for Bitcoin).
 
 Populations (2026): Bitcoin 163,986,105 UTXOs on 4 Nov 2026 (txoutset.info, via CoinPaprika);
 58.51 million addresses with a balance (Santiment, Mar 2026); Ethereum more than 200 million
@@ -50,13 +53,20 @@ POPULATIONS = {
     ("ethereum", "addresses with balance"): 200_000_000,
 }
 
+# Moving one legacy output or account before an attack, with a classical signature:
+# Bitcoin, one P2WPKH input (41 non-witness bytes and its witness); Ethereum, one transfer.
+CLASSICAL_MOVE = {
+    "bitcoin": btc.INPUT + btc.witness_bytes([btc.ECDSA_DER_SIG, 33]) / btc.WU_PER_VB,
+    "ethereum": evm.TX_BASE,
+}
+
 
 @dataclass(frozen=True)
 class AccountCosts:
     and_tx: float          # per transaction, AND-now
     dormant_tx: float      # per transaction, dormant before activation
-    migration: float       # one-time, dormant at activation
-    migration_unit: float  # block-space units one migration consumes (for capacity)
+    first_pq: float        # first transaction after activation, dormant
+    backlog_unit: float    # block-space units that first transaction consumes (for the backlog)
 
 
 def account_costs(chain: str, q: Scheme, regime: str = "pectra") -> AccountCosts:
@@ -70,25 +80,18 @@ def account_costs(chain: str, q: Scheme, regime: str = "pectra") -> AccountCosts
     return AccountCosts(evm.tx_gas(b, e, regime), evm.native_eoa(), mig, mig)
 
 
-def migration_years(chain: str, n_accounts: float, unit: float, share: float) -> float:
+def backlog_years(chain: str, n_accounts: float, unit: float, share: float) -> float:
     return n_accounts * unit / (share * CAPACITY_PER_YEAR[chain])
 
 
 def fee_difference(ac: AccountCosts, n_per_year: float, t_activation: float) -> float:
     """Units (vB or gas) that AND-now spends beyond dormant until activation."""
-    return n_per_year * t_activation * (ac.and_tx - ac.dormant_tx) - ac.migration
+    return n_per_year * t_activation * (ac.and_tx - ac.dormant_tx) - ac.first_pq
 
 
-def p_fail(warning: float, duration: float, surprise: float) -> float:
-    exposed = max(0.0, 1.0 - warning / duration) if duration > 0 else 0.0
-    return surprise + (1 - surprise) * exposed
-
-
-def breakeven_value(fee_diff_native: float, pf: float, p_crqc: float = 1.0) -> float:
-    """Account value at which the expected loss of dormant equals the extra fees of AND-now.
-    p_crqc is the probability that a CRQC appears before the activation date; with p_crqc = 1
-    the value is conditional on its arrival."""
+def breakeven_value(fee_diff_native: float, surprise: float, p_crqc: float = 1.0) -> float:
+    """Account value at which the expected loss of dormant equals the extra fees of AND-now."""
     if fee_diff_native <= 0:
         return 0.0
-    risk = p_crqc * pf
+    risk = p_crqc * surprise
     return float("inf") if risk == 0 else fee_diff_native / risk

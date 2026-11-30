@@ -43,9 +43,13 @@ def test_bitcoin_witness_encoding():
     assert extra_wu == (1 + 64) + (33 + 1)
 
 
-def test_or_classical_path_costs_one_merkle_step():
-    d = btc.spend_or(SCHNORR_BTC, SLH_128S, "classical") - btc.spend_classical_only(SCHNORR_BTC)
-    assert d * 4 == 32
+def test_p2mr_minimum_depth():
+    # BIP-360 v0.12.0: depth-zero trees are anyone-can-spend, so a lone classical leaf needs a
+    # sibling and costs the same as the classical path of the {classical, pq} tree
+    assert btc.spend_classical_only(SCHNORR_BTC) == btc.spend_or(SCHNORR_BTC, SLH_128S, "classical")
+    assert btc.spend_classical_only(SCHNORR_BTC) == 128.25
+    with pytest.raises(ValueError):
+        btc.control_block(0)
 
 
 def test_and_adds_ecdsa_on_evm():

@@ -1,9 +1,9 @@
 chain,regime,pq_set,mode,path,price_quantile,fee,baseline_fee,fee_unit,fee_premium
 bitcoin,-,SLH-DSA-SHA2-128s,classical,key path,p10,14.9762,14.9762,sat,1
 bitcoin,-,SLH-DSA-SHA2-128s,classical,P2WPKH (reference),p10,14.7738,14.9762,sat,0.986486
-bitcoin,-,SLH-DSA-SHA2-128s,wrapped,classical leaf,p10,16.2242,14.9762,sat,1.08333
-bitcoin,-,SLH-DSA-SHA2-128s,pq,pq leaf,p10,279.117,14.9762,sat,18.6374
-bitcoin,-,SLH-DSA-SHA2-128s,and,and leaf,p10,282.456,14.9762,sat,18.8604
+bitcoin,-,SLH-DSA-SHA2-128s,wrapped,classical leaf,p10,17.3036,14.9762,sat,1.15541
+bitcoin,-,SLH-DSA-SHA2-128s,pq,pq leaf,p10,280.196,14.9762,sat,18.7095
+bitcoin,-,SLH-DSA-SHA2-128s,and,and leaf,p10,283.536,14.9762,sat,18.9324
 bitcoin,-,SLH-DSA-SHA2-128s,or,classical path,p10,17.3036,14.9762,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128s,or,pq path,p10,280.196,14.9762,sat,18.7095
 bitcoin,-,SLH-DSA-SHA2-128s,dormant,before activation (classical leaf),p10,17.3036,14.9762,sat,1.15541
@@ -64,9 +64,9 @@ arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,p10,872.509,420.18
 arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p10,20333.2,420.18,gwei ETH,48.3916
 bitcoin,-,SLH-DSA-SHA2-128f,classical,key path,p10,14.9762,14.9762,sat,1
 bitcoin,-,SLH-DSA-SHA2-128f,classical,P2WPKH (reference),p10,14.7738,14.9762,sat,0.986486
-bitcoin,-,SLH-DSA-SHA2-128f,wrapped,classical leaf,p10,16.2242,14.9762,sat,1.08333
-bitcoin,-,SLH-DSA-SHA2-128f,pq,pq leaf,p10,590.514,14.9762,sat,39.4302
-bitcoin,-,SLH-DSA-SHA2-128f,and,and leaf,p10,593.853,14.9762,sat,39.6532
+bitcoin,-,SLH-DSA-SHA2-128f,wrapped,classical leaf,p10,17.3036,14.9762,sat,1.15541
+bitcoin,-,SLH-DSA-SHA2-128f,pq,pq leaf,p10,591.593,14.9762,sat,39.5023
+bitcoin,-,SLH-DSA-SHA2-128f,and,and leaf,p10,594.933,14.9762,sat,39.7252
 bitcoin,-,SLH-DSA-SHA2-128f,or,classical path,p10,17.3036,14.9762,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128f,or,pq path,p10,591.593,14.9762,sat,39.5023
 bitcoin,-,SLH-DSA-SHA2-128f,dormant,before activation (classical leaf),p10,17.3036,14.9762,sat,1.15541
@@ -127,9 +127,9 @@ arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,p10,872.509,420.18
 arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p10,54702.6,420.18,gwei ETH,130.188
 bitcoin,-,SLH-DSA-SHA2-128-24,classical,key path,p10,14.9762,14.9762,sat,1
 bitcoin,-,SLH-DSA-SHA2-128-24,classical,P2WPKH (reference),p10,14.7738,14.9762,sat,0.986486
-bitcoin,-,SLH-DSA-SHA2-128-24,wrapped,classical leaf,p10,16.2242,14.9762,sat,1.08333
-bitcoin,-,SLH-DSA-SHA2-128-24,pq,pq leaf,p10,144.196,14.9762,sat,9.62838
-bitcoin,-,SLH-DSA-SHA2-128-24,and,and leaf,p10,147.536,14.9762,sat,9.85135
+bitcoin,-,SLH-DSA-SHA2-128-24,wrapped,classical leaf,p10,17.3036,14.9762,sat,1.15541
+bitcoin,-,SLH-DSA-SHA2-128-24,pq,pq leaf,p10,145.276,14.9762,sat,9.70045
+bitcoin,-,SLH-DSA-SHA2-128-24,and,and leaf,p10,148.615,14.9762,sat,9.92342
 bitcoin,-,SLH-DSA-SHA2-128-24,or,classical path,p10,17.3036,14.9762,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128-24,or,pq path,p10,145.276,14.9762,sat,9.70045
 bitcoin,-,SLH-DSA-SHA2-128-24,dormant,before activation (classical leaf),p10,17.3036,14.9762,sat,1.15541
@@ -190,9 +190,9 @@ arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p10,872.509,420.
 arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p10,5010.04,420.18,gwei ETH,11.9236
 bitcoin,-,WA-ordinary,classical,key path,p10,14.9762,14.9762,sat,1
 bitcoin,-,WA-ordinary,classical,P2WPKH (reference),p10,14.7738,14.9762,sat,0.986486
-bitcoin,-,WA-ordinary,wrapped,classical leaf,p10,16.2242,14.9762,sat,1.08333
-bitcoin,-,WA-ordinary,pq,pq leaf,p10,231.625,14.9762,sat,15.4662
-bitcoin,-,WA-ordinary,and,and leaf,p10,234.964,14.9762,sat,15.6892
+bitcoin,-,WA-ordinary,wrapped,classical leaf,p10,17.3036,14.9762,sat,1.15541
+bitcoin,-,WA-ordinary,pq,pq leaf,p10,232.704,14.9762,sat,15.5383
+bitcoin,-,WA-ordinary,and,and leaf,p10,236.044,14.9762,sat,15.7613
 bitcoin,-,WA-ordinary,or,classical path,p10,17.3036,14.9762,sat,1.15541
 bitcoin,-,WA-ordinary,or,pq path,p10,232.704,14.9762,sat,15.5383
 bitcoin,-,WA-ordinary,dormant,before activation (classical leaf),p10,17.3036,14.9762,sat,1.15541
@@ -253,9 +253,9 @@ arbitrum,pectra,WA-ordinary,dormant,one-time commitment,p10,872.509,420.18,gwei 
 arbitrum,pectra,WA-ordinary,dormant,one-time migration,p10,8010.69,420.18,gwei ETH,19.0649
 bitcoin,-,WA-high,classical,key path,p10,14.9762,14.9762,sat,1
 bitcoin,-,WA-high,classical,P2WPKH (reference),p10,14.7738,14.9762,sat,0.986486
-bitcoin,-,WA-high,wrapped,classical leaf,p10,16.2242,14.9762,sat,1.08333
-bitcoin,-,WA-high,pq,pq leaf,p10,197.085,14.9762,sat,13.1599
-bitcoin,-,WA-high,and,and leaf,p10,200.425,14.9762,sat,13.3829
+bitcoin,-,WA-high,wrapped,classical leaf,p10,17.3036,14.9762,sat,1.15541
+bitcoin,-,WA-high,pq,pq leaf,p10,198.165,14.9762,sat,13.232
+bitcoin,-,WA-high,and,and leaf,p10,201.504,14.9762,sat,13.455
 bitcoin,-,WA-high,or,classical path,p10,17.3036,14.9762,sat,1.15541
 bitcoin,-,WA-high,or,pq path,p10,198.165,14.9762,sat,13.232
 bitcoin,-,WA-high,dormant,before activation (classical leaf),p10,17.3036,14.9762,sat,1.15541
@@ -316,9 +316,9 @@ arbitrum,pectra,WA-high,dormant,one-time commitment,p10,872.509,420.18,gwei ETH,
 arbitrum,pectra,WA-high,dormant,one-time migration,p10,6730.18,420.18,gwei ETH,16.0174
 bitcoin,-,SLH-DSA-SHA2-128s,classical,key path,p50,57.8786,57.8786,sat,1
 bitcoin,-,SLH-DSA-SHA2-128s,classical,P2WPKH (reference),p50,57.0964,57.8786,sat,0.986486
-bitcoin,-,SLH-DSA-SHA2-128s,wrapped,classical leaf,p50,62.7018,57.8786,sat,1.08333
-bitcoin,-,SLH-DSA-SHA2-128s,pq,pq leaf,p50,1078.71,57.8786,sat,18.6374
-bitcoin,-,SLH-DSA-SHA2-128s,and,and leaf,p50,1091.61,57.8786,sat,18.8604
+bitcoin,-,SLH-DSA-SHA2-128s,wrapped,classical leaf,p50,66.8732,57.8786,sat,1.15541
+bitcoin,-,SLH-DSA-SHA2-128s,pq,pq leaf,p50,1082.88,57.8786,sat,18.7095
+bitcoin,-,SLH-DSA-SHA2-128s,and,and leaf,p50,1095.78,57.8786,sat,18.9324
 bitcoin,-,SLH-DSA-SHA2-128s,or,classical path,p50,66.8732,57.8786,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128s,or,pq path,p50,1082.88,57.8786,sat,18.7095
 bitcoin,-,SLH-DSA-SHA2-128s,dormant,before activation (classical leaf),p50,66.8732,57.8786,sat,1.15541
@@ -379,9 +379,9 @@ arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,p50,875.048,421.47
 arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p50,20413.4,421.47,gwei ETH,48.4337
 bitcoin,-,SLH-DSA-SHA2-128f,classical,key path,p50,57.8786,57.8786,sat,1
 bitcoin,-,SLH-DSA-SHA2-128f,classical,P2WPKH (reference),p50,57.0964,57.8786,sat,0.986486
-bitcoin,-,SLH-DSA-SHA2-128f,wrapped,classical leaf,p50,62.7018,57.8786,sat,1.08333
-bitcoin,-,SLH-DSA-SHA2-128f,pq,pq leaf,p50,2282.16,57.8786,sat,39.4302
-bitcoin,-,SLH-DSA-SHA2-128f,and,and leaf,p50,2295.07,57.8786,sat,39.6532
+bitcoin,-,SLH-DSA-SHA2-128f,wrapped,classical leaf,p50,66.8732,57.8786,sat,1.15541
+bitcoin,-,SLH-DSA-SHA2-128f,pq,pq leaf,p50,2286.33,57.8786,sat,39.5023
+bitcoin,-,SLH-DSA-SHA2-128f,and,and leaf,p50,2299.24,57.8786,sat,39.7252
 bitcoin,-,SLH-DSA-SHA2-128f,or,classical path,p50,66.8732,57.8786,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128f,or,pq path,p50,2286.33,57.8786,sat,39.5023
 bitcoin,-,SLH-DSA-SHA2-128f,dormant,before activation (classical leaf),p50,66.8732,57.8786,sat,1.15541
@@ -442,9 +442,9 @@ arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,p50,875.048,421.47
 arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p50,54902.7,421.47,gwei ETH,130.265
 bitcoin,-,SLH-DSA-SHA2-128-24,classical,key path,p50,57.8786,57.8786,sat,1
 bitcoin,-,SLH-DSA-SHA2-128-24,classical,P2WPKH (reference),p50,57.0964,57.8786,sat,0.986486
-bitcoin,-,SLH-DSA-SHA2-128-24,wrapped,classical leaf,p50,62.7018,57.8786,sat,1.08333
-bitcoin,-,SLH-DSA-SHA2-128-24,pq,pq leaf,p50,557.277,57.8786,sat,9.62838
-bitcoin,-,SLH-DSA-SHA2-128-24,and,and leaf,p50,570.182,57.8786,sat,9.85135
+bitcoin,-,SLH-DSA-SHA2-128-24,wrapped,classical leaf,p50,66.8732,57.8786,sat,1.15541
+bitcoin,-,SLH-DSA-SHA2-128-24,pq,pq leaf,p50,561.448,57.8786,sat,9.70045
+bitcoin,-,SLH-DSA-SHA2-128-24,and,and leaf,p50,574.354,57.8786,sat,9.92342
 bitcoin,-,SLH-DSA-SHA2-128-24,or,classical path,p50,66.8732,57.8786,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128-24,or,pq path,p50,561.448,57.8786,sat,9.70045
 bitcoin,-,SLH-DSA-SHA2-128-24,dormant,before activation (classical leaf),p50,66.8732,57.8786,sat,1.15541
@@ -505,9 +505,9 @@ arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p50,875.048,421.
 arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p50,5037.16,421.47,gwei ETH,11.9514
 bitcoin,-,WA-ordinary,classical,key path,p50,57.8786,57.8786,sat,1
 bitcoin,-,WA-ordinary,classical,P2WPKH (reference),p50,57.0964,57.8786,sat,0.986486
-bitcoin,-,WA-ordinary,wrapped,classical leaf,p50,62.7018,57.8786,sat,1.08333
-bitcoin,-,WA-ordinary,pq,pq leaf,p50,895.162,57.8786,sat,15.4662
-bitcoin,-,WA-ordinary,and,and leaf,p50,908.068,57.8786,sat,15.6892
+bitcoin,-,WA-ordinary,wrapped,classical leaf,p50,66.8732,57.8786,sat,1.15541
+bitcoin,-,WA-ordinary,pq,pq leaf,p50,899.334,57.8786,sat,15.5383
+bitcoin,-,WA-ordinary,and,and leaf,p50,912.239,57.8786,sat,15.7613
 bitcoin,-,WA-ordinary,or,classical path,p50,66.8732,57.8786,sat,1.15541
 bitcoin,-,WA-ordinary,or,pq path,p50,899.334,57.8786,sat,15.5383
 bitcoin,-,WA-ordinary,dormant,before activation (classical leaf),p50,66.8732,57.8786,sat,1.15541
@@ -568,9 +568,9 @@ arbitrum,pectra,WA-ordinary,dormant,one-time commitment,p50,875.048,421.47,gwei 
 arbitrum,pectra,WA-ordinary,dormant,one-time migration,p50,8054.87,421.47,gwei ETH,19.1114
 bitcoin,-,WA-high,classical,key path,p50,57.8786,57.8786,sat,1
 bitcoin,-,WA-high,classical,P2WPKH (reference),p50,57.0964,57.8786,sat,0.986486
-bitcoin,-,WA-high,wrapped,classical leaf,p50,62.7018,57.8786,sat,1.08333
-bitcoin,-,WA-high,pq,pq leaf,p50,761.677,57.8786,sat,13.1599
-bitcoin,-,WA-high,and,and leaf,p50,774.582,57.8786,sat,13.3829
+bitcoin,-,WA-high,wrapped,classical leaf,p50,66.8732,57.8786,sat,1.15541
+bitcoin,-,WA-high,pq,pq leaf,p50,765.848,57.8786,sat,13.232
+bitcoin,-,WA-high,and,and leaf,p50,778.754,57.8786,sat,13.455
 bitcoin,-,WA-high,or,classical path,p50,66.8732,57.8786,sat,1.15541
 bitcoin,-,WA-high,or,pq path,p50,765.848,57.8786,sat,13.232
 bitcoin,-,WA-high,dormant,before activation (classical leaf),p50,66.8732,57.8786,sat,1.15541
@@ -631,9 +631,9 @@ arbitrum,pectra,WA-high,dormant,one-time commitment,p50,875.048,421.47,gwei ETH,
 arbitrum,pectra,WA-high,dormant,one-time migration,p50,6767.38,421.47,gwei ETH,16.0566
 bitcoin,-,SLH-DSA-SHA2-128s,classical,key path,p90,444,444,sat,1
 bitcoin,-,SLH-DSA-SHA2-128s,classical,P2WPKH (reference),p90,438,444,sat,0.986486
-bitcoin,-,SLH-DSA-SHA2-128s,wrapped,classical leaf,p90,481,444,sat,1.08333
-bitcoin,-,SLH-DSA-SHA2-128s,pq,pq leaf,p90,8275,444,sat,18.6374
-bitcoin,-,SLH-DSA-SHA2-128s,and,and leaf,p90,8374,444,sat,18.8604
+bitcoin,-,SLH-DSA-SHA2-128s,wrapped,classical leaf,p90,513,444,sat,1.15541
+bitcoin,-,SLH-DSA-SHA2-128s,pq,pq leaf,p90,8307,444,sat,18.7095
+bitcoin,-,SLH-DSA-SHA2-128s,and,and leaf,p90,8406,444,sat,18.9324
 bitcoin,-,SLH-DSA-SHA2-128s,or,classical path,p90,513,444,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128s,or,pq path,p90,8307,444,sat,18.7095
 bitcoin,-,SLH-DSA-SHA2-128s,dormant,before activation (classical leaf),p90,513,444,sat,1.15541
@@ -694,9 +694,9 @@ arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time commitment,p90,923.826,445.35
 arbitrum,pectra,SLH-DSA-SHA2-128s,dormant,one-time migration,p90,21673.3,445.356,gwei ETH,48.665
 bitcoin,-,SLH-DSA-SHA2-128f,classical,key path,p90,444,444,sat,1
 bitcoin,-,SLH-DSA-SHA2-128f,classical,P2WPKH (reference),p90,438,444,sat,0.986486
-bitcoin,-,SLH-DSA-SHA2-128f,wrapped,classical leaf,p90,481,444,sat,1.08333
-bitcoin,-,SLH-DSA-SHA2-128f,pq,pq leaf,p90,17507,444,sat,39.4302
-bitcoin,-,SLH-DSA-SHA2-128f,and,and leaf,p90,17606,444,sat,39.6532
+bitcoin,-,SLH-DSA-SHA2-128f,wrapped,classical leaf,p90,513,444,sat,1.15541
+bitcoin,-,SLH-DSA-SHA2-128f,pq,pq leaf,p90,17539,444,sat,39.5023
+bitcoin,-,SLH-DSA-SHA2-128f,and,and leaf,p90,17638,444,sat,39.7252
 bitcoin,-,SLH-DSA-SHA2-128f,or,classical path,p90,513,444,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128f,or,pq path,p90,17539,444,sat,39.5023
 bitcoin,-,SLH-DSA-SHA2-128f,dormant,before activation (classical leaf),p90,513,444,sat,1.15541
@@ -757,9 +757,9 @@ arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time commitment,p90,923.826,445.35
 arbitrum,pectra,SLH-DSA-SHA2-128f,dormant,one-time migration,p90,58201.1,445.356,gwei ETH,130.684
 bitcoin,-,SLH-DSA-SHA2-128-24,classical,key path,p90,444,444,sat,1
 bitcoin,-,SLH-DSA-SHA2-128-24,classical,P2WPKH (reference),p90,438,444,sat,0.986486
-bitcoin,-,SLH-DSA-SHA2-128-24,wrapped,classical leaf,p90,481,444,sat,1.08333
-bitcoin,-,SLH-DSA-SHA2-128-24,pq,pq leaf,p90,4275,444,sat,9.62838
-bitcoin,-,SLH-DSA-SHA2-128-24,and,and leaf,p90,4374,444,sat,9.85135
+bitcoin,-,SLH-DSA-SHA2-128-24,wrapped,classical leaf,p90,513,444,sat,1.15541
+bitcoin,-,SLH-DSA-SHA2-128-24,pq,pq leaf,p90,4307,444,sat,9.70045
+bitcoin,-,SLH-DSA-SHA2-128-24,and,and leaf,p90,4406,444,sat,9.92342
 bitcoin,-,SLH-DSA-SHA2-128-24,or,classical path,p90,513,444,sat,1.15541
 bitcoin,-,SLH-DSA-SHA2-128-24,or,pq path,p90,4307,444,sat,9.70045
 bitcoin,-,SLH-DSA-SHA2-128-24,dormant,before activation (classical leaf),p90,513,444,sat,1.15541
@@ -820,9 +820,9 @@ arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time commitment,p90,923.826,445.
 arbitrum,pectra,SLH-DSA-SHA2-128-24,dormant,one-time migration,p90,5390.72,445.356,gwei ETH,12.1043
 bitcoin,-,WA-ordinary,classical,key path,p90,444,444,sat,1
 bitcoin,-,WA-ordinary,classical,P2WPKH (reference),p90,438,444,sat,0.986486
-bitcoin,-,WA-ordinary,wrapped,classical leaf,p90,481,444,sat,1.08333
-bitcoin,-,WA-ordinary,pq,pq leaf,p90,6867,444,sat,15.4662
-bitcoin,-,WA-ordinary,and,and leaf,p90,6966,444,sat,15.6892
+bitcoin,-,WA-ordinary,wrapped,classical leaf,p90,513,444,sat,1.15541
+bitcoin,-,WA-ordinary,pq,pq leaf,p90,6899,444,sat,15.5383
+bitcoin,-,WA-ordinary,and,and leaf,p90,6998,444,sat,15.7613
 bitcoin,-,WA-ordinary,or,classical path,p90,513,444,sat,1.15541
 bitcoin,-,WA-ordinary,or,pq path,p90,6899,444,sat,15.5383
 bitcoin,-,WA-ordinary,dormant,before activation (classical leaf),p90,513,444,sat,1.15541
@@ -883,9 +883,9 @@ arbitrum,pectra,WA-ordinary,dormant,one-time commitment,p90,923.826,445.356,gwei
 arbitrum,pectra,WA-ordinary,dormant,one-time migration,p90,8625.05,445.356,gwei ETH,19.3666
 bitcoin,-,WA-high,classical,key path,p90,444,444,sat,1
 bitcoin,-,WA-high,classical,P2WPKH (reference),p90,438,444,sat,0.986486
-bitcoin,-,WA-high,wrapped,classical leaf,p90,481,444,sat,1.08333
-bitcoin,-,WA-high,pq,pq leaf,p90,5843,444,sat,13.1599
-bitcoin,-,WA-high,and,and leaf,p90,5942,444,sat,13.3829
+bitcoin,-,WA-high,wrapped,classical leaf,p90,513,444,sat,1.15541
+bitcoin,-,WA-high,pq,pq leaf,p90,5875,444,sat,13.232
+bitcoin,-,WA-high,and,and leaf,p90,5974,444,sat,13.455
 bitcoin,-,WA-high,or,classical path,p90,513,444,sat,1.15541
 bitcoin,-,WA-high,or,pq path,p90,5875,444,sat,13.232
 bitcoin,-,WA-high,dormant,before activation (classical leaf),p90,513,444,sat,1.15541

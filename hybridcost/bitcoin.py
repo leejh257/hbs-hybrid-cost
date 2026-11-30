@@ -5,7 +5,10 @@ Fees are vB times the fee rate (sat/vB).
 
 Output type for every quantum-aware mode: BIP-360 Pay-to-Merkle-Root (P2MR, witness v2),
 a script-path-only Taproot. A spend reveals the leaf script and a control block of
-1 + 32*m bytes (leaf version byte, no internal key, m = Merkle depth).
+1 + 32*m bytes (leaf version byte, no internal key, m = Merkle depth). Since BIP-360 v0.12.0
+(June 2026) a tree of depth zero (a single leaf, m = 0) is anyone-can-spend, so every P2MR
+output has at least two leaves and every script-path spend carries m >= 1. A mode with one
+useful leaf therefore pays for one sibling hash (+32 witness bytes, +8 vB).
 
 Assumptions (stated in the README):
   * A future soft fork adds a tapscript opcode OP_CHECKSIGPQ (1 byte) that verifies an
@@ -51,7 +54,12 @@ def tx_vbytes(witness: int, output: int = OUTPUT_P2TR) -> float:
     return weight / WU_PER_VB
 
 
+MIN_DEPTH = 1                        # BIP-360 v0.12.0: depth-zero trees are anyone-can-spend
+
+
 def control_block(depth: int) -> int:
+    if depth < MIN_DEPTH:
+        raise ValueError("P2MR trees of depth zero are anyone-can-spend (BIP-360 v0.12.0)")
     return 1 + 32 * depth
 
 
@@ -82,17 +90,17 @@ def p2mr_spend(stack: list[int], leaf: int, depth: int) -> float:
 
 
 def spend_classical_only(c: Scheme) -> float:
-    """P2MR with a single classical leaf (quantum-safe at rest, not when spent)."""
-    return p2mr_spend([c.sig], leaf_classical(c), 0)
+    """P2MR whose only useful leaf is classical (plus the sibling BIP-360 requires)."""
+    return p2mr_spend([c.sig], leaf_classical(c), MIN_DEPTH)
 
 
 def spend_pq_only(q: Scheme) -> float:
-    return p2mr_spend([q.sig], leaf_pq(q), 0)
+    return p2mr_spend([q.sig], leaf_pq(q), MIN_DEPTH)
 
 
 def spend_and(c: Scheme, q: Scheme) -> float:
-    """Single leaf that requires both signatures (stack: sig_q, sig_c)."""
-    return p2mr_spend([q.sig, c.sig], leaf_and(c, q), 0)
+    """Leaf that requires both signatures (stack: sig_q, sig_c), plus the required sibling."""
+    return p2mr_spend([q.sig, c.sig], leaf_and(c, q), MIN_DEPTH)
 
 
 def input_vbytes(stack: list[int], leaf: int, depth: int) -> float:

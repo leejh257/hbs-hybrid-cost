@@ -32,7 +32,7 @@ from [hbs-workload](https://github.com/leejh257/hbs-workload) release v1.5 (`WA-
 
 | Chain | Unit | Rules modelled |
 |---|---|---|
-| Bitcoin | vB of a 1-input, 1-output transaction | BIP 141 weight; BIP-360 P2MR outputs (control block 1 + 32m bytes) |
+| Bitcoin | vB of a 1-input, 1-output transaction | BIP 141 weight; BIP-360 v0.12.0 P2MR outputs (control block 1 + 32m bytes, m ≥ 1: depth-zero trees are anyone-can-spend) |
 | Ethereum | transaction gas | EIP-7623 floor (Pectra, 40 gas per byte), EIP-7976 (Glamsterdam, 64), draft EIP-8311 (96) |
 | Polygon PoS | gas | EIP-7623 floor (PIP-61) |
 | OP Mainnet, Arbitrum One | L2 gas plus L1 data fee of the authorization bytes | Fjord/Jovian formula; Arbitrum data units |

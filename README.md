@@ -157,6 +157,13 @@ python tools/measure_many.py     # larger sample, ~1 h (128-24 signing dominates
 cd .. && python gasbench/tools/summarize.py && python gasbench/tools/summarize_many.py
 ```
 
+## Lattice comparators (`run_lattice.py`)
+
+Falcon-512 and ML-DSA-44 priced with the same model (`results/lattice.csv`): only sizes and
+verification gas change. Verification gas is taken from Sie, arXiv:2611.08108, Table 4 (ZKNOX
+Solidity verifiers, NIST and EVM-friendly, and the EIP-8051/8052 precompile prices). Lattice keys
+are carried in the transaction and checked against a stored 32-byte hash.
+
 ## Validation (`tests/`)
 
 * PQ-only gas equals the hbs-workload cost model (`main/analysis/cost_model.py`) to the gas.

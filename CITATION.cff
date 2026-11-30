@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "hbs-hybrid-cost: On-chain cost model and measurements for hybrid ECDSA and SLH-DSA signatures"
+authors:
+  - family-names: Lee
+    given-names: Jaeheung
+    affiliation: "Kyonggi University"
+    email: jhlee@kyonggi.ac.kr
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/leejh257/hbs-hybrid-cost"
+keywords:
+  - post-quantum cryptography
+  - hybrid signatures
+  - SLH-DSA
+  - blockchain
+  - Bitcoin
+  - Ethereum

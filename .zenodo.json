@@ -1,0 +1,10 @@
+{
+  "title": "hbs-hybrid-cost: On-chain cost model and measurements for hybrid ECDSA and SLH-DSA signatures",
+  "description": "Fee-aware cost model, Solidity hybrid account, gas measurements, Bitcoin size checks and transition model accompanying the paper 'Cost of Hybrid Post-Quantum Signatures on Blockchains: ECDSA and SLH-DSA Composition Modes and Migration Feasibility'.",
+  "creators": [
+    {"name": "Lee, Jaeheung", "affiliation": "Kyonggi University"}
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "keywords": ["post-quantum cryptography", "hybrid signatures", "SLH-DSA", "blockchain", "Bitcoin", "Ethereum"]
+}

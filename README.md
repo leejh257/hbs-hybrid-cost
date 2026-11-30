@@ -75,7 +75,7 @@ python -m pytest -q      # consistency checks
 | `results/policy.csv` | expected cost of the policy-gated mode for rho = 0.01, 0.05, 0.2, 0.5 |
 | `results/security.csv` | security properties of each mode |
 
-## Migration-period economics (`run_transition.py`)
+## Transition strategies (`run_transition.py`)
 
 Two strategies for one account until an activation event at T_a years (a BIP-361-style sunset
 or an EIP-8425-style freeze):

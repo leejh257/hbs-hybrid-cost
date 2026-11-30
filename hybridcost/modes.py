@@ -44,8 +44,8 @@ def bitcoin_rows(q: Scheme, c: Scheme = SCHNORR_BTC) -> list[dict]:
         ("and", "and leaf", btc.spend_and(c, q)),
         ("or", "classical path", btc.spend_or(c, q, "classical")),
         ("or", "pq path", btc.spend_or(c, q, "pq")),
-        ("dormant", "before sunset (classical leaf)", btc.spend_or(c, q, "classical")),
-        ("dormant", "after sunset (pq leaf)", btc.spend_or(c, q, "pq")),
+        ("dormant", "before activation (classical leaf)", btc.spend_or(c, q, "classical")),
+        ("dormant", "after activation (pq leaf)", btc.spend_or(c, q, "pq")),
     ]
     return [{"chain": "bitcoin", "regime": "-", "mode": m, "path": p, "pq_set": q.name,
              "unit": "vB", "cost": v, "baseline": base, "floor_binds": False}

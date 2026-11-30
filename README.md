@@ -127,25 +127,34 @@ account). Without that step, `measure.py` writes composed 128-24 rows (verifier 
 a random signature plus the account overhead of the other sets, `source = composed`); the valid
 measurement differs from the composed value by 0.4%.
 
-Steady-state mean receipt gas (`gasbench/results/summary.csv`):
+Larger-sample run (`gasbench/tools/measure_many.py`, summary in `gasbench/results/many_summary.csv`):
+30 steady-state transactions per post-quantum path and set (128-24: 10 PQ, 5 AND, 5 OR-pq), every
+one signing a different message. Mean receipt gas, standard deviation and model error with its 95%
+confidence interval:
 
-| Set | ECDSA | PQ | AND | Model error (PQ, AND) |
-|---|---|---|---|---|
-| SLH-DSA-SHA2-128s | 33,211 | 1,017,174 | 1,022,214 | -0.4%, -0.5% |
-| SLH-DSA-SHA2-128f | 33,211 | 2,733,280 | 2,741,097 | -0.1%, -0.3% |
-| WA-ordinary | 33,211 | 398,961 | 405,810 | -0.5%, -1.1% |
-| WA-high | 33,214 | 331,717 | 338,380 | +0.4%, -0.3% |
-| SLH-DSA-SHA2-128-24 | 33,600 (OR) | 237,633 | 244,080 | +4.1%, +3.1% |
+| Set | n | PQ (sd) | AND (sd) | Model error PQ | Model error AND |
+|---|---|---|---|---|---|
+| SLH-DSA-SHA2-128s | 30 | 1,010,409 (3.3%) | 1,015,250 (3.1%) | +0.2% [-1.0, 1.5] | +0.2% [-1.0, 1.4] |
+| SLH-DSA-SHA2-128f | 30 | 2,739,969 (1.6%) | 2,726,809 (1.9%) | -0.4% [-1.0, 0.2] | +0.3% [-0.4, 1.0] |
+| SLH-DSA-SHA2-128-24 | 10, 5 | 238,544 (1.4%) | 244,541 (0.8%) | +3.7% [2.7, 4.7] | +2.9% [1.9, 4.0] |
+| WA-ordinary | 30 | 399,629 (1.5%) | 406,369 (1.4%) | -0.7% [-1.3, -0.1] | -1.3% [-1.8, -0.8] |
+| WA-high | 30 | 331,350 (1.4%) | 336,951 (1.5%) | +0.5% [0.0, 1.0] | +0.1% [-0.4, 0.7] |
 
-PQ gas varies by up to about 5% between messages because the WOTS chain lengths depend on the
-message digest. For 128-24 the model overestimates by about 4% (conservative).
+Classical paths: wrapped ECDSA 33,214, OR classical path 33,598. The account overhead (account
+execution minus direct verifier execution for the same signature) is identical for every
+signature of a set. The 128-24 overestimate comes from the verification fit of hbs-workload,
+which predicts 6.2% more than the measured verifier for this set (other sets within 1.1%).
+
+The first, smaller run (`measure.py`, `measure_single_tree.py`, `results/summary.csv`) is kept for
+reference.
 
 ```sh
 cd gasbench
 forge build                      # offline: forge build --offline --use $(which solc-0.8.28)
 python tools/measure.py          # starts anvil; writes results/account_gas.csv, verifier_gas.csv
 python tools/sign_single_tree.py keygen && python tools/measure_single_tree.py   # 128-24, ~40 min
-cd .. && python gasbench/tools/summarize.py
+python tools/measure_many.py     # larger sample, ~1 h (128-24 signing dominates)
+cd .. && python gasbench/tools/summarize.py && python gasbench/tools/summarize_many.py
 ```
 
 ## Validation (`tests/`)

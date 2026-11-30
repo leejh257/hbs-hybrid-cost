@@ -62,6 +62,7 @@ Verification gas uses the fit measured in hbs-workload `main/gasbench`
 pip install -r requirements.txt
 python run.py            # writes results/*.csv
 python run_transition.py # migration-period economics
+python figures/make_figures.py   # figures of the manuscript
 python -m pytest -q      # consistency checks
 ```
 

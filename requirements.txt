@@ -1,2 +1,4 @@
 pandas>=2.0
 pytest>=7
+embit>=0.8
+scipy>=1.10

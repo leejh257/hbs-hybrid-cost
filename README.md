@@ -157,6 +157,23 @@ python tools/measure_many.py     # larger sample, ~1 h (128-24 signing dominates
 cd .. && python gasbench/tools/summarize.py && python gasbench/tools/summarize_many.py
 ```
 
+## Bitcoin size check (`btcbench/verify_sizes.py`)
+
+The Bitcoin model counts bytes. `btcbench/verify_sizes.py` builds every priced transaction
+explicitly and serializes it with an independent library (`embit`): the Taproot key-path
+baseline with a valid BIP-341 signature, a P2WPKH spend with a real DER signature, and every P2MR
+spend (wrapped, PQ only, AND, OR on both paths, the backlog input) for all parameter sets and the
+lattice comparators. P2MR leaves, trees and control blocks are first checked against the official
+BIP-360 construction test vectors. All 37 serialized sizes equal the model to the quarter vbyte
+(`results/btc_sizes.csv`). Bitcoin Core does not implement P2MR, so this checks the byte
+accounting, not consensus validity.
+
+```sh
+git clone --depth 1 https://github.com/bitcoin/bips
+pip install embit
+python btcbench/verify_sizes.py bips/bip-0360
+```
+
 ## Lattice comparators (`run_lattice.py`)
 
 Falcon-512 and ML-DSA-44 priced with the same model (`results/lattice.csv`): only sizes and

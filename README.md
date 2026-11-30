@@ -51,7 +51,7 @@ Verification gas uses the fit measured in hbs-workload `main/gasbench`
   per signature byte for the verifier call. ERC-4337 EntryPoint and bundler overhead and the call
   payload are excluded because they are the same for every smart-account mode; add them to
   `cost` if needed. Calldata counts signature bytes only (treated as nonzero); ABI framing adds
-  about 0.3k gas to every smart-account mode.
+  about 1k gas to every smart-account mode (about 13.6k and 20.4k gas where the EIP-7976 and EIP-8311 floors bind).
 * Dormant mode on the EVM: a one-time 32-byte commitment (new storage slot) and, at activation,
   one migration transaction that opens the commitment and verifies one PQ signature.
 * Prices: p10, p50 and p90 of the observation window in hbs-workload v1.5 (`data/`).

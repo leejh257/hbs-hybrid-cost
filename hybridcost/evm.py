@@ -18,7 +18,7 @@ G0 was measured with the public key and the message passed in calldata.
 The smart-account overhead (nonce, message hash, decoding, the call to a shared verifier) is
 measured with gasbench/src/HybridAccount.sol. Not included (identical across smart-account
 modes): the ERC-4337 EntryPoint and bundler overhead and the call payload. Calldata counts the
-signature bytes only; ABI framing adds about 230 mostly-zero bytes (about 0.3k gas) to every
+signature bytes only; ABI framing adds about 200 mostly-zero bytes (about 1k gas) to every
 smart-account mode.
 """
 from .schemes import Scheme

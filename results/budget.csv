@@ -1,0 +1,7 @@
+chain,metric,exponent,keys_over,active_keys
+ethereum,annual_rate,20,26,42410432
+ethereum,annual_rate,24,0,42410432
+ethereum,lifetime,20,98,42410432
+ethereum,lifetime,24,3,42410432
+bitcoin,annual_rate,20,18,47526346
+bitcoin,annual_rate,24,0,47526346

@@ -118,3 +118,26 @@ def spend_or(c: Scheme, q: Scheme, path: str) -> float:
     if path == "classical":
         return p2mr_spend([c.sig], leaf_classical(c), 1)
     return p2mr_spend([q.sig], leaf_pq(q), 1)
+
+
+# ---------------------------------------------------------------- weight sensitivity
+# No post-quantum opcode is specified yet, so its weight accounting is an assumption. Two
+# alternatives scale the post-quantum terms:
+#   pq_wu_per_byte   weight of each post-quantum signature byte (1 = ordinary witness discount,
+#                    4 = no discount, as for non-witness data)
+#   wu_per_compression  extra weight per SHA-256 compression of verification, a validation
+#                    charge in the spirit of the BIP-342 signature-operation budget
+def pq_extra_vbytes(q: Scheme, pq_wu_per_byte: float = 1.0,
+                    wu_per_compression: float = 0.0) -> float:
+    """vB added to any spend that carries one post-quantum signature of q."""
+    return ((pq_wu_per_byte - 1.0) * q.sig + wu_per_compression * q.sv) / WU_PER_VB
+
+
+def spend_and_weighted(c: Scheme, q: Scheme, pq_wu_per_byte: float = 1.0,
+                       wu_per_compression: float = 0.0) -> float:
+    return spend_and(c, q) + pq_extra_vbytes(q, pq_wu_per_byte, wu_per_compression)
+
+
+def migration_input_weighted(c: Scheme, q: Scheme, pq_wu_per_byte: float = 1.0,
+                             wu_per_compression: float = 0.0) -> float:
+    return migration_input_vbytes(c, q) + pq_extra_vbytes(q, pq_wu_per_byte, wu_per_compression)

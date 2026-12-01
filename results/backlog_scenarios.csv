@@ -1,0 +1,61 @@
+chain,scenario,accounts,share,set,years
+bitcoin,conservative,163986105,1.0000,classical move,0.2120
+bitcoin,conservative,163986105,1.0000,SLH-DSA-SHA2-128s,6.3082
+bitcoin,conservative,163986105,1.0000,SLH-DSA-SHA2-128f,13.5042
+bitcoin,conservative,163986105,1.0000,SLH-DSA-SHA2-128-24,3.1903
+bitcoin,conservative,163986105,1.0000,WA-ordinary,5.2107
+bitcoin,conservative,163986105,1.0000,WA-high,4.4125
+bitcoin,conservative,163986105,0.2500,classical move,0.8481
+bitcoin,conservative,163986105,0.2500,SLH-DSA-SHA2-128s,25.2327
+bitcoin,conservative,163986105,0.2500,SLH-DSA-SHA2-128f,54.0166
+bitcoin,conservative,163986105,0.2500,SLH-DSA-SHA2-128-24,12.7613
+bitcoin,conservative,163986105,0.2500,WA-ordinary,20.8428
+bitcoin,conservative,163986105,0.2500,WA-high,17.6501
+bitcoin,moderate,58510000,1.0000,classical move,0.0756
+bitcoin,moderate,58510000,1.0000,SLH-DSA-SHA2-128s,2.2507
+bitcoin,moderate,58510000,1.0000,SLH-DSA-SHA2-128f,4.8183
+bitcoin,moderate,58510000,1.0000,SLH-DSA-SHA2-128-24,1.1383
+bitcoin,moderate,58510000,1.0000,WA-ordinary,1.8592
+bitcoin,moderate,58510000,1.0000,WA-high,1.5744
+bitcoin,moderate,58510000,0.2500,classical move,0.3026
+bitcoin,moderate,58510000,0.2500,SLH-DSA-SHA2-128s,9.0030
+bitcoin,moderate,58510000,0.2500,SLH-DSA-SHA2-128f,19.2731
+bitcoin,moderate,58510000,0.2500,SLH-DSA-SHA2-128-24,4.5532
+bitcoin,moderate,58510000,0.2500,WA-ordinary,7.4367
+bitcoin,moderate,58510000,0.2500,WA-high,6.2975
+bitcoin,optimistic,29255000,1.0000,classical move,0.0378
+bitcoin,optimistic,29255000,1.0000,SLH-DSA-SHA2-128s,1.1254
+bitcoin,optimistic,29255000,1.0000,SLH-DSA-SHA2-128f,2.4091
+bitcoin,optimistic,29255000,1.0000,SLH-DSA-SHA2-128-24,0.5692
+bitcoin,optimistic,29255000,1.0000,WA-ordinary,0.9296
+bitcoin,optimistic,29255000,1.0000,WA-high,0.7872
+bitcoin,optimistic,29255000,0.2500,classical move,0.1513
+bitcoin,optimistic,29255000,0.2500,SLH-DSA-SHA2-128s,4.5015
+bitcoin,optimistic,29255000,0.2500,SLH-DSA-SHA2-128f,9.6365
+bitcoin,optimistic,29255000,0.2500,SLH-DSA-SHA2-128-24,2.2766
+bitcoin,optimistic,29255000,0.2500,WA-ordinary,3.7183
+bitcoin,optimistic,29255000,0.2500,WA-high,3.1488
+ethereum,conservative,200000000,1.0000,classical move,0.0266
+ethereum,conservative,200000000,1.0000,SLH-DSA-SHA2-128s,1.2872
+ethereum,conservative,200000000,1.0000,SLH-DSA-SHA2-128f,3.4638
+ethereum,conservative,200000000,1.0000,SLH-DSA-SHA2-128-24,0.3168
+ethereum,conservative,200000000,1.0000,WA-ordinary,0.5065
+ethereum,conservative,200000000,1.0000,WA-high,0.4256
+ethereum,conservative,200000000,0.2500,classical move,0.1065
+ethereum,conservative,200000000,0.2500,SLH-DSA-SHA2-128s,5.1490
+ethereum,conservative,200000000,0.2500,SLH-DSA-SHA2-128f,13.8553
+ethereum,conservative,200000000,0.2500,SLH-DSA-SHA2-128-24,1.2673
+ethereum,conservative,200000000,0.2500,WA-ordinary,2.0262
+ethereum,conservative,200000000,0.2500,WA-high,1.7023
+ethereum,optimistic,100000000,1.0000,classical move,0.0133
+ethereum,optimistic,100000000,1.0000,SLH-DSA-SHA2-128s,0.6436
+ethereum,optimistic,100000000,1.0000,SLH-DSA-SHA2-128f,1.7319
+ethereum,optimistic,100000000,1.0000,SLH-DSA-SHA2-128-24,0.1584
+ethereum,optimistic,100000000,1.0000,WA-ordinary,0.2533
+ethereum,optimistic,100000000,1.0000,WA-high,0.2128
+ethereum,optimistic,100000000,0.2500,classical move,0.0532
+ethereum,optimistic,100000000,0.2500,SLH-DSA-SHA2-128s,2.5745
+ethereum,optimistic,100000000,0.2500,SLH-DSA-SHA2-128f,6.9276
+ethereum,optimistic,100000000,0.2500,SLH-DSA-SHA2-128-24,0.6336
+ethereum,optimistic,100000000,0.2500,WA-ordinary,1.0131
+ethereum,optimistic,100000000,0.2500,WA-high,0.8511

@@ -1,0 +1,21 @@
+rule,pq_wu_per_byte,wu_per_compression,set,and_vbytes,and_multiple,backlog_years_utxos
+witness discount (baseline),1.0000,0.0000,SLH-DSA-SHA2-128s,2101.5000,18.9324,6.3082
+witness discount (baseline),1.0000,0.0000,SLH-DSA-SHA2-128f,4409.5000,39.7252,13.5042
+witness discount (baseline),1.0000,0.0000,SLH-DSA-SHA2-128-24,1101.5000,9.9234,3.1903
+witness discount (baseline),1.0000,0.0000,WA-ordinary,1749.5000,15.7613,5.2107
+witness discount (baseline),1.0000,0.0000,WA-high,1493.5000,13.4550,4.4125
+validation charge 1 WU/compression,1.0000,1.0000,SLH-DSA-SHA2-128s,2649.7500,23.8716,8.0175
+validation charge 1 WU/compression,1.0000,1.0000,SLH-DSA-SHA2-128f,6011.2500,54.1554,18.4982
+validation charge 1 WU/compression,1.0000,1.0000,SLH-DSA-SHA2-128-24,1176.0000,10.5946,3.4226
+validation charge 1 WU/compression,1.0000,1.0000,WA-ordinary,1891.5000,17.0405,5.6534
+validation charge 1 WU/compression,1.0000,1.0000,WA-high,1606.2500,14.4707,4.7641
+no discount,4.0000,0.0000,SLH-DSA-SHA2-128s,7993.5000,72.0135,24.6785
+no discount,4.0000,0.0000,SLH-DSA-SHA2-128f,17225.5000,155.1847,53.4624
+no discount,4.0000,0.0000,SLH-DSA-SHA2-128-24,3993.5000,35.9775,12.2071
+no discount,4.0000,0.0000,WA-ordinary,6585.5000,59.3288,20.2886
+no discount,4.0000,0.0000,WA-high,5561.5000,50.1036,17.0959
+no discount + validation charge,4.0000,1.0000,SLH-DSA-SHA2-128s,8541.7500,76.9527,26.3879
+no discount + validation charge,4.0000,1.0000,SLH-DSA-SHA2-128f,18827.2500,169.6149,58.4565
+no discount + validation charge,4.0000,1.0000,SLH-DSA-SHA2-128-24,4068.0000,36.6486,12.4394
+no discount + validation charge,4.0000,1.0000,WA-ordinary,6727.5000,60.6081,20.7313
+no discount + validation charge,4.0000,1.0000,WA-high,5674.2500,51.1194,17.4475

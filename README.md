@@ -62,6 +62,7 @@ Verification gas uses the fit measured in hbs-workload `main/gasbench`
 pip install -r requirements.txt
 python run.py            # writes results/*.csv
 python run_transition.py # migration-period economics
+python run_sensitivity.py # sensitivity analyses (needs results/transition_fees.csv)
 python figures/make_figures.py   # figures of the manuscript
 python -m pytest -q      # consistency checks
 ```
@@ -181,6 +182,15 @@ verification gas change. Verification gas is taken from Sie, arXiv:2611.08108, T
 Solidity verifiers, NIST and EVM-friendly, and the EIP-8051/8052 precompile prices). Lattice keys
 are carried in the transaction and checked against a stored 32-byte hash.
 
+## Sensitivity analyses (`run_sensitivity.py`, v1.1)
+
+| File | Content |
+|---|---|
+| `results/btc_weight.csv` | Bitcoin AND cost and backlog when post-quantum signature bytes lose the witness discount (4 WU per byte) or carry a validation charge (1 WU per SHA-256 compression of verification) |
+| `results/backlog_scenarios.csv` | backlog for conservative (all UTXOs), moderate (one output per address with a balance) and optimistic (half of those addresses) populations, block-space shares 1 and 1/4 |
+| `results/breakeven_product.csv` | break-even value against the product p_q * pi, the only way the two probabilities enter V* |
+| `results/budget.csv` | keys whose annual signing rate or lifetime count exceeds 2^20 or 2^24 (input: `data/bigquery/`, copied from hbs-workload v1.5 `main/results/bigquery/`) |
+
 ## Validation (`tests/`)
 
 * PQ-only gas equals the hbs-workload cost model (`main/analysis/cost_model.py`) to the gas.
@@ -189,6 +199,13 @@ are carried in the transaction and checked against a stored 32-byte hash.
 * Bitcoin reference sizes: P2WPKH 109.5 vB, P2TR key path 111 vB (1 input, 1 output).
 * Smart-account modes against `gasbench/` receipts: classical paths exact, account overhead on
   paired signatures within 1%, PQ and AND within 5%.
+
+## Versions
+
+| Version | Changes |
+|---|---|
+| v1.0 | Cost model, measurements, Bitcoin size check, transition and lattice analyses |
+| v1.1 | `run_sensitivity.py`: Bitcoin weight rules, backlog scenarios, break-even against p_q * pi, signature-budget counts; results of v1.0 unchanged |
 
 ## License
 

@@ -62,3 +62,14 @@ def test_floor_regimes_are_monotone():
     b, e = evm.account_and(ECDSA_EVM, SLH_128_24)
     g = [evm.tx_gas(b, e, r) for r in ("pectra", "glamsterdam", "eip8311")]
     assert g[0] <= g[1] <= g[2]
+
+
+def test_weight_sensitivity_baseline_and_no_discount():
+    from hybridcost import bitcoin as btc
+    from hybridcost.schemes import SCHNORR_BTC, SLH_128S
+    base = btc.spend_and(SCHNORR_BTC, SLH_128S)
+    assert btc.spend_and_weighted(SCHNORR_BTC, SLH_128S) == base
+    # removing the witness discount adds 3 WU per signature byte
+    assert abs(btc.spend_and_weighted(SCHNORR_BTC, SLH_128S, 4.0) - base - 3 * 7856 / 4) < 1e-9
+    # validation charge: 1 WU per SHA-256 compression
+    assert abs(btc.spend_and_weighted(SCHNORR_BTC, SLH_128S, 1.0, 1.0) - base - 2193 / 4) < 1e-9

@@ -189,6 +189,7 @@ are carried in the transaction and checked against a stored 32-byte hash.
 | `results/btc_weight.csv` | Bitcoin AND cost and backlog when post-quantum signature bytes lose the witness discount (4 WU per byte) or carry a validation charge (1 WU per SHA-256 compression of verification) |
 | `results/backlog_scenarios.csv` | backlog for conservative (all UTXOs), moderate (one output per address with a balance) and optimistic (half of those addresses) populations, block-space shares 1 and 1/4 |
 | `results/breakeven_product.csv` | break-even value against the product p_q * pi, the only way the two probabilities enter V* |
+| `results/refit.csv` | verifier fit refitted by least squares on our own direct-verifier measurements of all five sets (`gasbench/results/many_verifier_gas.csv`, steady state) and its effect on the Ethereum AND cost |
 | `results/budget.csv` | keys whose annual signing rate or lifetime count exceeds 2^20 or 2^24 (input: `data/bigquery/`, copied from hbs-workload v1.5 `main/results/bigquery/`) |
 
 ## Validation (`tests/`)
@@ -206,6 +207,7 @@ are carried in the transaction and checked against a stored 32-byte hash.
 |---|---|
 | v1.0 | Cost model, measurements, Bitcoin size check, transition and lattice analyses |
 | v1.1 | `run_sensitivity.py`: Bitcoin weight rules, backlog scenarios, break-even against p_q * pi, signature-budget counts; results of v1.0 unchanged |
+| v1.2 | Refit of the verifier constants on our own measurements (`results/refit.csv`); plain tick labels in `fig_breakeven.pdf`; other results unchanged |
 
 ## License
 

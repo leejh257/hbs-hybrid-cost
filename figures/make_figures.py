@@ -7,6 +7,7 @@ import pathlib
 import sys
 
 import matplotlib
+import matplotlib.ticker
 import pandas as pd
 
 matplotlib.use("Agg")
@@ -104,6 +105,11 @@ def fig_breakeven() -> None:
         ax.set_xticks([0.1, 0.2, 0.3])
         ax.set_ylabel(f"Break-even value ({unit})")
         ax.set_yscale("log")
+        # plain-number ticks; minor ticks stay unlabeled
+        ticks = [0.003, 0.01, 0.03] if ch == "bitcoin" else [0.03, 0.1, 0.3, 1]
+        ax.yaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
+        ax.set_yticks(ticks)
+        ax.set_yticklabels([f"{t:g}" for t in ticks])
     axes[0].legend(fontsize=6.5, loc="upper right")
     fig.tight_layout()
     fig.savefig(OUT / "fig_breakeven.pdf")

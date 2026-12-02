@@ -6,7 +6,7 @@ authors:
     given-names: Jaeheung
     affiliation: "Kyonggi University"
     email: jhlee@kyonggi.ac.kr
-version: "1.1"
+version: "1.2"
 license: MIT
 repository-code: "https://github.com/leejh257/hbs-hybrid-cost"
 keywords:

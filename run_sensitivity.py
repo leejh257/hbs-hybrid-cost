@@ -10,6 +10,9 @@ Output (results/):
                           only way the two probabilities enter V*
   budget.csv              keys whose signing rate or lifetime count exceeds 2^20 or 2^24
                           (hbs-workload v1.5, results/bigquery)
+  refit.csv               verifier gas fit refitted on our own direct-verifier measurements of
+                          all five sets (gasbench/results/many_verifier_gas.csv) and its effect
+                          on the Ethereum AND cost under the three calldata rules
 """
 import pathlib
 
@@ -97,6 +100,33 @@ def budget() -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def refit() -> tuple[pd.DataFrame, tuple[float, float, float]]:
+    import numpy as np
+    from hybridcost import evm
+    from hybridcost.schemes import ECDSA_EVM
+    v = pd.read_csv(pathlib.Path(__file__).resolve().parent / "gasbench" / "results"
+                    / "many_verifier_gas.csv")
+    # steady state as in the account measurements: the first transaction of each run is excluded
+    mean = v[(v.status == 1) & (v.nonce > 0)].groupby("set").exec_gas.mean()
+    x = np.array([[1.0, q.sv, q.chains] for q in PQ_SETS])
+    y = np.array([mean[q.name] for q in PQ_SETS])
+    coef = tuple(float(c) for c in np.linalg.lstsq(x, y, rcond=None)[0])
+    published = evm.SHA256_FIT
+    rows = []
+    for fit_name, fit in (("published", published), ("refit", coef)):
+        evm.SHA256_FIT = fit
+        for q in PQ_SETS:
+            row = {"fit": fit_name, "set": q.name, "verifier_measured": mean[q.name],
+                   "verifier_model": fit[0] + fit[1] * q.sv + fit[2] * q.chains}
+            for reg in ("pectra", "glamsterdam", "eip8311"):
+                row[f"and_{reg}"] = evm.tx_gas(*evm.account_and(ECDSA_EVM, q), reg)
+            rows.append(row)
+    evm.SHA256_FIT = published
+    d = pd.DataFrame(rows)
+    d["verifier_error_pct"] = 100 * (d.verifier_model / d.verifier_measured - 1)
+    return d, coef
+
+
 def main() -> None:
     w = btc_weight()
     w.to_csv(OUT / "btc_weight.csv", index=False, float_format="%.4f")
@@ -106,6 +136,10 @@ def main() -> None:
     b.to_csv(OUT / "breakeven_product.csv", index=False, float_format="%.6g")
     k = budget()
     k.to_csv(OUT / "budget.csv", index=False)
+    r, coef = refit()
+    r.to_csv(OUT / "refit.csv", index=False, float_format="%.2f")
+    print("refit G0, g, gamma:", [round(c, 1) for c in coef])
+    print(r.round(2).to_string())
     pd.set_option("display.width", 220)
     print(w.pivot_table(index="rule", columns="set", values="and_multiple", sort=False).round(2))
     print(w.pivot_table(index="rule", columns="set", values="backlog_years_utxos",
